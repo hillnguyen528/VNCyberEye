@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mikrotik-gui-syslog
+expected_outcome: |
+  Bật SYSLOG_ALLOWED_IPS (dải hoặc IP router), chạy manager_conf.py, tạo lại wazuh.manager, mở 514/udp chỉ nội bộ, lệnh MikroTik /system logging với remote=192.168.10.5, gửi dòng vncybereye-test, kiểm tra bảng thiết bị.

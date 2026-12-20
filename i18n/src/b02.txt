@@ -1,0 +1,160 @@
+1	You can resize the editor and output panes by dragging the separator between them.
+2	Submit requests to OpenSearch using the green triangle button.
+3	Use the wrench menu for other useful things.
+4	A few quick tips, while I have your attention
+5	While typing a request, Console will make suggestions which you can then accept by hitting Enter/Tab. These suggestions are made based on the request structure as well as your indices and types.
+6	Console understands requests in a compact format, similar to cURL:
+7	Card container
+8	Card
+9	Content
+10	Selected
+11	Unavailable
+12	Copy
+13	Press Enter to start interacting with the code.
+14	When you're done, press Escape to stop editing.
+15	When you're done, press Escape to stop interacting with the code.
+16	All actions
+17	A popup with a range of selectable colors opened. Tab forward to cycle through colors choices or press escape to close this popup.
+18	A popup with a range of selectable colors opened. Tab forward to cycle through colors choices or press escape to close this popup.
+19	Select {swatch} as the color
+20	Remove this stop
+21	A popup with a color stop edit form opened. Tab forward to cycle through form controls or press escape to close this popup.
+22	{label}: {readOnly} {disabled} Color stop picker. Each stop consists of a number and corresponding color value. Use the Down and Up arrow keys to select individual stops. Press the Enter key to create a new stop.
+23	Open navigation menu
+24	Select the HSV color mode "hue" value
+25	Close full screen {alt} image
+26	Open full screen {alt} image
+27	External link
+28	Use the arrow keys to navigate the square color gradient. The coordinates resulting from each key press will be used to calculate HSV color mode "saturation" and "value" numbers, in the range of 0 to 1. Left and right decrease and increase (respectively) the "saturation" value. Up and down decrease and increase (respectively) the "value" value.
+29	Use the arrow keys to navigate the square color gradient. The coordinates resulting from each key press will be used to calculate HSV color mode "saturation" and "value" numbers, in the range of 0 to 1. Left and right decrease and increase (respectively) the "saturation" value. Up and down decrease and increase (respectively) the "value" value.
+30	{stepStatus}
+31	Step {step}: {title}{titleAppendix}
+32	Step
+33	has warnings
+34	complete
+35	Density
+36	{nodeLabel} child of {ariaLabel}
+37	You can quickly navigate this list using arrow keys.
+38	Green
+39	Red
+40	Yellow
+41	Failed to request server status. Perhaps your server is down?
+42	Failed to request server status with status code {responseStatus}
+43	Heap total
+44	Load
+45	Response time avg
+46	Requests per second
+47	Response time max
+48	Requests per second
+49	OpenSearch Dashboards status is {opensearchDashboardsStatus}
+50	An error occurred loading the status
+51	BUILD {buildNum}
+52	COMMIT {buildSha}
+53	Plugin status
+54	ID
+55	Status
+56	Dark mode
+57	Day of week
+58	format
+59	ISO8601 intervals
+60	Values that define the format used in situations where time-based 
+61	Scaled date format
+62	Invalid timezone: {timezone}
+63	Timezone for date formatting
+64	Date format
+65	Date with nanoseconds format
+66	date_nanos
+67	Invalid day of week: {dayOfWeek}
+68	Must be a relative URL.
+69	This setting specifies the default route when opening OpenSearch Dashboards, 
+70	Default route
+71	Disable Animations
+72	Maximum table cell height
+73	Markdown supported
+74	Banner notification lifetime
+75	Custom banner notification
+76	Error notification lifetime
+77	Info notification lifetime
+78	Warning notification lifetime
+79	Modern
+80	Side nav style
+81	Store URLs in session storage
+82	<p>Switch between the themes used for the current and next versions of OpenSearch Dashboards. A page refresh is required for the setting to be applied.</p><p><a href="{href}">{linkText}</a></p>
+83	Theme version
+84	Associated detectors
+85	Add anomaly detector
+86	Documentation
+87	Add alerting monitor
+88	Associated monitors
+89	Documentation
+90	Minimize
+91	Maximize panel
+92	Add an existing visualization
+93	Create new
+94	No matching objects found.
+95	{savedObjectName} was added
+96	or new object to this dashboard
+97	An error occurred while saving. Error: {errorMessage}
+98	Discard changes to dashboard?
+99	Continue editing
+100	Once you discard your changes, there's no getting them back.
+101	Discard changes to dashboard?
+102	Cloned Dashboard Title
+103	Failed to load the dashboard
+104	Create new visualization button
+105	Dashboards
+106	Dashboards
+107	Unable to load dashboard.
+108	Error deleting dashboard
+109	Dashboard '{dashTitle}' was not saved. Error: {errorMessage}
+110	Dashboard '{dashTitle}' was saved
+111	Filter bar
+112	Include
+113	Time filter
+114	Filter bar
+115	Top menu
+116	This dashboard is empty. Let’s fill it up!
+117	This dashboard is empty.
+118	dashboard
+119	Display and share a collection of visualizations and saved searches.
+120	Display and share a collection of visualizations and saved searches.
+121	Dashboard
+122	Click
+123	Dashboards
+124	in the menu bar above to start adding panels.
+125	Edit
+126	Add an existing
+127	Edit dashboard
+128	Create
+129	You can combine data views from any {appName} app into one dashboard and see everything in one place.
+130	Create new dashboard
+131	New to {appName}? {sampleDataInstallLink} to take a test drive.
+132	Install some sample data
+133	Create your first dashboard
+134	Dashboards
+135	Looks like you don't have any dashboards.
+136	Last update of the saved object
+137	Last update of the saved object
+138	Last updated
+139	dashboard
+140	Dashboards
+141	Title
+142	Type
+143	Add to library
+144	Library
+145	Clone panel
+146	Cloned panel
+147	Invalid data in url
+148	This panel is linked to a Library item. Editing the panel might affect other dashboards.
+149	Replace panel
+150	copy
+151	Unable to migrate panel data for "6.1.0" backwards compatibility, panel does not contain expected col and/or row fields
+152	Unable to migrate panel data for "6.3.0" backwards compatibility, panel does not contain expected field: {key}
+153	Unlink from library item
+154	placeholder
+155	New dashboard
+156	Editing {title}
+157	Editing {title}
+158	{title}
+159	Editing New Dashboard
+160	Editing New Dashboard

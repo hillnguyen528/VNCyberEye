@@ -1,0 +1,39 @@
+# Bản dựng thử VNCyberEye trên Docker local (Mac/Docker Desktop) — KHÔNG dùng trên máy chủ thật.
+# Một địa chỉ, giống máy chủ: https://vncybereye.localhost  (Traefik local → dashboard / SSO qua mạng traefik_proxy).
+# Dashboard dùng ĐÚNG cấu hình mẫu của máy chủ (i18n/opensearch_dashboards.yml.deployed: HTTP nội bộ, TLS ở Traefik).
+# Gọn bộ nhớ: indexer 512 MB heap, Suricata tắt mặc định (bật: thêm "suricata" vào COMPOSE_PROFILES).
+# Cổng agent 1514/1515 chỉ mở trên 127.0.0.1 (setup.sh --local đặt AGENT_BIND=127.0.0.1 trong .env).
+services:
+  traefik:
+    image: traefik:v3.5
+    restart: unless-stopped
+    command:
+      - --entrypoints.web.address=:80
+      - --entrypoints.web.http.redirections.entrypoint.to=websecure
+      - --entrypoints.web.http.redirections.entrypoint.scheme=https
+      - --entrypoints.websecure.address=:443
+      - --providers.file.filename=/etc/traefik/dynamic.yml
+      - --log.level=WARN
+    ports: ["127.0.0.1:80:80", "127.0.0.1:443:443"]
+    volumes:
+      - ./local/traefik/dynamic.yml:/etc/traefik/dynamic.yml:ro
+      - ./local/tls/soc.pem:/certs/soc.pem:ro          # local/tls.sh (CA local chỉ ký cho localhost)
+      - ./local/tls/soc-key.pem:/certs/soc-key.pem:ro
+    mem_limit: 96m
+    networks: [traefik_proxy]
+  wazuh.indexer:
+    environment:
+      - "OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m"
+  wazuh.dashboard:
+    volumes:
+      - ./i18n/opensearch_dashboards.yml.deployed:/usr/share/wazuh-dashboard/config/opensearch_dashboards.yml:ro
+  sso:
+    ports: ["127.0.0.1:18080:8080"]   # thử SSO trực tiếp (bình thường đi qua https://vncybereye.localhost/sso?t=…)
+  suricata:
+    profiles: [suricata]
+  # Thử extension trình duyệt trên máy này: gateway mô phỏng mở ở http://127.0.0.1:18443 (mạng mophong là internal nên cần thêm default)
+  ai-gateway:
+    ports: ["127.0.0.1:18443:8443"]
+    networks:
+      default:
+      mophong: { ipv4_address: 10.66.0.40 }

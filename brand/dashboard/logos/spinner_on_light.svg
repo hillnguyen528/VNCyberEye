@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 128" role="img" aria-label="VNCyberEye">
+  <defs><linearGradient id="cy2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A84FF"/><stop offset="1" stop-color="#22C7F0"/></linearGradient></defs>
+  <svg x="0" y="0" width="128" height="128" viewBox="0 0 128 128"><defs>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123A6B"/><stop offset="1" stop-color="#071A33"/></linearGradient>
+    <linearGradient id="cy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38E1FF"/><stop offset="1" stop-color="#0A84FF"/></linearGradient>
+    <radialGradient id="ir" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#F0342B"/><stop offset="1" stop-color="#B3140D"/></radialGradient>
+  </defs>
+  <!-- khiên -->
+  <path d="M64 6 112 22v38c0 30.5-20.3 53.6-48 62C36.3 113.6 16 90.5 16 60V22L64 6Z" fill="url(#sh)"/>
+  <path d="M64 13.5 105 27.2V60c0 26.6-17.4 47-41 54.6C40.4 107 23 86.6 23 60V27.2L64 13.5Z" fill="none" stroke="url(#cy)" stroke-width="2.5" opacity=".9"/>
+  <!-- mắt -->
+  <path d="M22 64c11.5-17.8 25.5-26.7 42-26.7S94.5 46.2 106 64c-11.5 17.8-25.5 26.7-42 26.7S33.5 81.8 22 64Z" fill="#071A33" stroke="url(#cy)" stroke-width="4" stroke-linejoin="round"/>
+  <!-- mống mắt: vòng radar -->
+  <circle cx="64" cy="64" r="21" fill="none" stroke="url(#cy)" stroke-width="2" stroke-dasharray="3 4" opacity=".85"/>
+  <path d="M64 43a21 21 0 0 1 18.2 10.5" fill="none" stroke="#38E1FF" stroke-width="3.5" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 64 64" to="360 64 64" dur="1.2s" repeatCount="indefinite"/></path>
+  <!-- con ngươi: sao vàng nền đỏ -->
+  <circle cx="64" cy="64" r="15" fill="url(#ir)"/>
+  <path d="m64 53.2 2.55 7.84h8.24l-6.67 4.85 2.55 7.84L64 68.88l-6.67 4.85 2.55-7.84-6.67-4.85h8.24Z" fill="#FFD500"/>
+  <circle cx="75" cy="54" r="2.4" fill="#fff" opacity=".85"/>
+</svg>
+  <text x="144" y="84" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2"><tspan fill="#DA251D">VN</tspan><tspan fill="#0B2545">Cyber</tspan><tspan fill="url(#cy2)">Eye</tspan></text>
+</svg>

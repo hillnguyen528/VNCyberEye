@@ -1,0 +1,117 @@
+1	overall average
+2	overall max
+3	overall min
+4	overall sum
+5	per day
+6	per hour
+7	per minute
+8	per second
+9	per {unitValue} {unitString}
+10	percent
+11	place legend in north east corner
+12	place legend in south east corner
+13	place legend in south west corner
+14	properties
+15	quandl() unsupported interval: {interval}. quandl() supports: {intervals}
+16	request time
+17	screenshot of new theme in dark mode
+18	screenshot of new theme in light mode
+19	screenshot of primary dashboard.
+20	script fields
+21	scripts in aggregations
+22	seconds
+23	serial diff
+24	source filter, accepts wildcards (e.g., `user*` to filter fields starting with 'user')
+25	start time
+26	syntax
+27	text
+28	toggle command parameters visibility
+29	unsaved
+30	visualization
+31	weeks
+32	workspace name has already been used, try with a different name
+33	years
+34	{aggTitle} help
+35	{applicationTitle} did not load properly. Check the server output for more information.
+36	{autoSizeParam} is enabled, it can only be disabled by setting {autoSizeParam} to {noneParam}
+37	{autointerval} must be either {trueValue} or a number
+38	{badVar} is an unknown variable
+39	{chartName} {chartType} visualization
+40	{configName} is expected to be a number
+41	{configName} is expected to be {trueValue}, {falseValue}, or a number
+42	{configName} is not valid
+43	{configName} must be a boolean value
+44	{configName} must be an object
+45	{conflictFieldsLength, plural, one {A field is} other {# fields are}} defined as several types (string, integer, etc) across the indices that match this pattern. You may still be able to use these conflict fields in parts of OpenSearch Dashboards, but they will be unavailable for functions that require OpenSearch Dashboards to know their type. Correcting this issue will require reindexing your data.
+46	{copiedCount} Successful
+47	{createdCount} new
+48	{dataUrlParam} must have query specified
+49	{dataUrlParam} must not have legacy {legacyContext} and {bodyQueryConfigName} values at the same time
+50	{dataUrlParam} must not have {legacyContext} together with {context} or {timefield}
+51	{dataUrlParam} requires a {urlParam} parameter in a form "{formLink}"
+52	{dataUrlParam} with {dataUrlParamValue} requires {nameParam} parameter (name of the file)
+53	{deprecatedConfigName} has been deprecated. Use {newConfigName} instead.
+54	{emsfile} {emsfileName} does not exist
+55	{errorCount} Error copying file
+56	{errorCount} error
+57	{errorMessage}
+58	{experimentalLabel} The URL of your graphite host
+59	{failureName} at {failureDetails}
+60	{featureTitle}{detailsCount, plural, =0 {} other {: }}
+61	{fieldParameter} is a required parameter
+62	{funcName} is not defined for this graph
+63	{functionName}({argumentName}) must be one of {requiredTypes}. Got: {actualType}
+64	{importCount} {useUpdatedUX, select, true {assets} other {objects}} imported
+65	{indicesLength, plural, one {# index} other {# indices} }
+66	{itemsCount, plural, one {# {useUpdatedUX, select, true {asset} other {saved object}}}  other {# {useUpdatedUX, select, true {assets} other {saved objects}}}} copied
+67	{language} is deprecated and support will be removed in the next major version of OpenSearch Dashboards and OpenSearch. We recommend using {painlessLink} for new scripted fields.
+68	{language} query generated. If there are any issues with the response, try adding more context to the question or a new question to submit.
+69	{leftCharacters} characters left.
+70	{legendDataLabel}, filter options
+71	{legendDataLabel}, toggle options
+72	{lookupMetricType} of {metricField}
+73	{lookupMetricType} of {targetLabel}
+74	{lookupMetricType} of {targetLabel} ({additionalLabel})
+75	{mapStyleConfigName} may either be {mapStyleConfigFirstAllowedValue} or {mapStyleConfigSecondAllowedValue}
+76	{mapStyleParam} was not found
+77	{mapType} mapType not recognized
+78	{mappingConflict} You already have a field with the name {fieldName}. Naming your scripted field with the same name means you won't be able to query both fields at the same time.
+79	{matchedIndicesLength, plural, one {index} other {# indices} }
+80	{maxBoundsConfigName} must be an array with four numbers
+81	{minZoomPropertyName} and {maxZoomPropertyName} have been swapped
+82	{name} data grid
+83	{name} installed
+84	{name} uninstalled
+85	{numberOfChanges} Unsaved change(s)
+86	{numberOfChanges} error(s)
+87	{originVerb} to {origin} after saving
+88	{overwriteErrorsLength} of {savedObjectsLength} objects already exist. Click 'Confirm overwrite' to import and overwrite existing objects. Any changes to the objects will be lost.
+89	{overwrittenCount} overwritten
+90	{percentile} percentile of {label}
+91	{requestTime}ms
+92	{requestsCount, plural, one {# request was} other {# requests were} } made{failedRequests}
+93	{resultCount} {resultCount, plural, one {type} other {types} } found
+94	{saveText}
+95	{savedObjectsLength} saved objects successfully added
+96	{savedQueryName} description
+97	{selectedCount, plural, one {Delete # workspace} other {Delete # workspaces}}
+98	{selectionSize, plural, one {Delete # connection} other {Delete # connections}}
+99	{selectionSize, plural, one {Remove # association} other {Remove # associations}}
+100	{shardsFailed} of {shardsTotal} shards failed
+101	{shiftParam} must be a numeric value
+102	{succeedCount, plural, one {# data source} other {# data sources}} been associated to the workspace
+103	{targetWorkspace}
+104	{timefilter} property must be set to {trueValue}, {minValue}, or {maxValue}
+105	{title} ({description})
+106	{title} is an experimental visualization.
+107	{title} percentages
+108	{type} [id={id}] could not locate {refType} [id={refId}]
+109	{type} [id={id}] unsupported type
+110	{type} details
+111	{units} is not a supported unit type.
+112	{urlContext} and {timefield} must not be used when {queryParam} is set
+113	{urlObject} is not supported
+114	{useUpdatedUX, select, true {Assets} other {Saved objects}} file format is invalid and cannot be imported.
+115	{version}
+116	{widthParam} and {heightParam} params are ignored because {autoSizeParam} is enabled. Set {autoSizeParam}: {noneParam} to disable
+117	≥

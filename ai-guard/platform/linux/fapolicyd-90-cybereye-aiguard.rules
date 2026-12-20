@@ -1,0 +1,16 @@
+# CyberEye-aiguard — chặn TRƯỚC khi chạy bằng fapolicyd (RHEL/Rocky/Fedora; Ubuntu cần cài thêm gói)
+# Copy vào /etc/fapolicyd/rules.d/ rồi: fagenrules --load && systemctl restart fapolicyd
+# Chạy `fapolicyd --debug-deny` để thử ở máy kiểm thử trước. CHƯA kiểm thử trên máy thật.
+#
+# 1) Gói npm của AI Agent: chặn node đọc file trong thư mục gói (vô hiệu hoá cả bản cài toàn cục lẫn cục bộ)
+deny_audit perm=open exe=/usr/bin/node : dir=/usr/lib/node_modules/@anthropic-ai/
+deny_audit perm=open exe=/usr/bin/node : dir=/usr/local/lib/node_modules/@anthropic-ai/
+deny_audit perm=open exe=/usr/bin/node : dir=/usr/lib/node_modules/@openai/codex/
+deny_audit perm=open exe=/usr/local/bin/node : dir=/usr/local/lib/node_modules/@openai/codex/
+deny_audit perm=open exe=/usr/bin/node : dir=/usr/lib/node_modules/@google/gemini-cli/
+deny_audit perm=open exe=/usr/bin/node : dir=/usr/lib/node_modules/opencode-ai/
+#
+# 2) Bản native tải về thư mục người dùng (claude, opencode, cursor-agent, goose...):
+#    trên máy chủ / máy cần bảo vệ cao — cấm thực thi mọi file chưa tin cậy trong /home và /tmp.
+deny_audit perm=execute all : dir=/home/ trust=0
+deny_audit perm=execute all : dir=/tmp/ trust=0

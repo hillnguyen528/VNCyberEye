@@ -1,0 +1,223 @@
+1	Describe this report (e.g Morning daily reports for log traffic)
+2	Report name (e.g Log Traffic Daily Report)
+3	Select a saved search
+4	Select a visualization
+5	Report settings
+6	Report source
+7	Generating reports with a large number of records can cause memory issues
+8	Record limit
+9	Select saved search
+10	Select visualization
+11	Header
+12	Report header and footer
+13	Select a dashboard
+14	Select dashboard
+15	custom cron expression
+16	Ex: 0 12 * * * (Fire at 12:00 PM (noon) every day)
+17	request time
+18	Report trigger
+19	on the
+20	Day of month
+21	every
+22	Interval must be a number.
+23	Must be a number
+24	start time
+25	request time
+26	request time
+27	frequency
+28	Timezone
+29	every
+30	Mon
+31	Days
+32	Hours
+33	Day
+34	Minutes
+35	Daily
+36	Cron based
+37	Cron based
+38	On demand
+39	Recurring
+40	Sat
+41	Tue
+42	Sun
+43	Day
+44	Fri
+45	Wed
+46	Thu
+47	Create a report definition, or share/download a report from a dashboard, saved search or visualization.
+48	Get started with OpenSearch Dashboards reporting
+49	No reports to display
+50	To learn more, see
+51	State
+52	Type
+53	0 reports match the search criteria. Search again
+54	Generate
+55	Name
+56	Source
+57	State
+58	Type
+59	Creation time
+60	Year to date
+61	Today so far
+62	Month to date
+63	Year to date
+64	Add footer
+65	Add header
+66	Dashboard
+67	Saved search
+68	Saved search
+69	Invalid time range selected.
+70	Invalid time range selected.
+71	Time range
+72	Timed out generating report ID {reportId}. Try again later.
+73	Error generating report.
+74	Explore these apps
+75	OpenSearch Dashboards empowers you to visualize your data, your way.  Start with one question, and see where the answer leads you.
+76	Getting started with OpenSearch Dashboards
+77	OpenSearch Dashboards
+78	Manage your data
+79	Do more with OpenSearch
+80	What's new
+81	Search and find insights.
+82	Design pixel-perfect presentations.
+83	Plot geographic data.
+84	Model, predict, and detect.
+85	Reveal patterns and relationships.
+86	Reveal patterns and relationships.
+87	Analyze data in dashboards.
+88	OpenSearch Dashboards
+89	At
+90	Time
+91	Hour
+92	Minute
+93	At
+94	Minute
+95	Date
+96	At
+97	Time
+98	Hour
+99	Minute
+100	On the
+101	Day
+102	At
+103	Time
+104	Hour
+105	Minute
+106	On
+107	On the
+108	Date
+109	At
+110	In
+111	Month
+112	Time
+113	Hour
+114	Minute
+115	Friday
+116	Wednesday
+117	January
+118	Sunday
+119	Saturday
+120	Thursday
+121	Friday
+122	Frequency
+123	June
+124	October
+125	December
+126	April
+127	February
+128	September
+129	August
+130	May
+131	July
+132	November
+133	December
+134	November
+135	Every
+136	Back
+137	Next
+138	Saving...
+139	Saving...
+140	Type and then hit "ENTER"
+141	The index name contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.
+142	The index name cannot contain spaces.
+143	The index name cannot start with a dot (.).
+144	The index pattern contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.
+145	The index pattern cannot contain spaces.
+146	Invalid JSON
+147	Error: {errorMessage}\n      {errorStack}
+148	Error {errStatus} {errStatusText}: {errMessage}
+149	An HTTP request has failed to connect. 
+150	Saved object is missing
+151	Unable to completely restore the URL, be sure to use the share functionality.
+152	OpenSearch Dashboards is unable to store history items in your session 
+153	Error restoring state from URL
+154	Error saving state in URL
+155	Loading ...
+156	{applicationTitle} did not load properly. Check the server output for more information.
+157	New!
+158	Use natural language to explore your data with 
+159	Natural Language Query Generation for {languages}
+160	Select a data source or index to ask a question.
+161	Enter a natural language question to automatically generate a query to view results.
+162	I am unable to respond to this query. Try another question.
+163	{language} query generated. If there are any issues with the response, try adding more context to the question or a new question to submit.
+164	Query assist is available
+165	PPL documentation
+166	Click to show details
+167	Error
+168	Details
+169	Reason
+170	Status
+171	Error
+172	Type
+173	View Less
+174	View More
+175	Ask a natural language question about {selectedIndex} to generate a query
+176	Select an index to ask a question
+177	Thank you for the feedback. Try again by adjusting your question so that I have the opportunity to better assist you.
+178	Bad response
+179	Copy to clipboard
+180	I am unable to respond to this query. Try another question.
+181	Generating response...
+182	Good response
+183	Response
+184	Ask a question to generate summary.
+185	Summary based on first {sampleSize} records
+186	PPL
+187	here
+188	Piped Processing Language ({pplDocsLink}) is a query language that focuses on processing data in a sequential, step-by-step manner. OpenSearch SQL/PPL language limitations can be found {limitationDocsLink}.
+189	SQL
+190	here
+191	OpenSearch {sqlDocsLink}. OpenSearch SQL/PPL language limitations can be found {limitationDocsLink}.
+192	Sample query for PPL
+193	Sample query for SQL
+194	Documents in which the field description exists.
+195	The title field contains the phrase wind rises.
+196	The title field contains the word wind.
+197	The title field contains the word wind or the word windy.
+198	The title.keyword field exactly matches The wind rises.
+199	Any field that starts with title (for example, title and title.keyword) contains the word wind
+200	SQL documentation
+201	Custom vector map size
+202	Show region map warning
+203	Server responding with '404' when attempting to fetch {name}. Make sure the file exists at that location.
+204	The vector map {name} is not available. Please ensure the CORS configuration of the server permits requests from the OpenSearch Dashboards application on this host.
+205	Error downloading vector data
+206	Unrecognized format {formatType}
+207	Regionmap visualization
+208	Show metrics on a thematic map. Use one of the provided base maps, or add your own. Darker colors represent higher values.
+209	Import Vector Map
+210	Layer Options
+211	Value
+212	Shape field
+213	Region Map
+214	Color schema
+215	Display warnings
+216	Join field
+217	Layer settings
+218	Border thickness
+219	Show all shapes
+220	Style settings
+221	Turns on/off warnings. When turned on, warning will be shown for each term that cannot be matched to a shape in the vector layer based on the join field. When turned off, these warnings will be turned off.
+222	Turning this off only shows the shapes that were matched with a corresponding term.
+223	Vector map

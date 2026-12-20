@@ -1,0 +1,117 @@
+1	trung bình toàn bộ
+2	lớn nhất toàn bộ
+3	nhỏ nhất toàn bộ
+4	tổng toàn bộ
+5	mỗi ngày
+6	mỗi giờ
+7	mỗi phút
+8	mỗi giây
+9	mỗi {unitValue} {unitString}
+10	phần trăm
+11	đặt chú giải ở góc đông bắc
+12	đặt chú giải ở góc đông nam
+13	đặt chú giải ở góc tây nam
+14	thuộc tính
+15	quandl() không hỗ trợ khoảng: {interval}. quandl() hỗ trợ: {intervals}
+16	thời gian request
+17	ảnh chụp giao diện mới ở chế độ tối
+18	ảnh chụp giao diện mới ở chế độ sáng
+19	ảnh chụp dashboard chính.
+20	trường script
+21	script trong phép gộp
+22	giây
+23	hiệu nối tiếp
+24	bộ lọc nguồn, chấp nhận ký tự đại diện (ví dụ `user*` để lọc các trường bắt đầu bằng 'user')
+25	thời điểm bắt đầu
+26	cú pháp
+27	văn bản
+28	ẩn/hiện tham số lệnh
+29	chưa lưu
+30	biểu đồ
+31	tuần
+32	tên workspace đã được dùng, hãy thử tên khác
+33	năm
+34	Trợ giúp {aggTitle}
+35	{applicationTitle} không tải đúng. Kiểm tra đầu ra của máy chủ để biết thêm.
+36	{autoSizeParam} đang bật, chỉ tắt được bằng cách đặt {autoSizeParam} thành {noneParam}
+37	{autointerval} phải là {trueValue} hoặc một số
+38	{badVar} là biến không xác định
+39	Biểu đồ {chartName} {chartType}
+40	{configName} phải là số
+41	{configName} phải là {trueValue}, {falseValue} hoặc một số
+42	{configName} không hợp lệ
+43	{configName} phải là giá trị logic
+44	{configName} phải là một đối tượng
+45	{conflictFieldsLength, plural, one {Một trường được} other {# trường được}} định nghĩa với nhiều kiểu (string, integer, v.v.) trên các index khớp pattern này. Bạn vẫn có thể dùng các trường xung đột này ở một số nơi trong OpenSearch Dashboards, nhưng không dùng được cho các hàm cần biết kiểu của trường. Để khắc phục cần đánh chỉ mục lại dữ liệu.
+46	{copiedCount} thành công
+47	{createdCount} mới
+48	{dataUrlParam} phải có query
+49	{dataUrlParam} không được có đồng thời {legacyContext} kiểu cũ và {bodyQueryConfigName}
+50	{dataUrlParam} không được có {legacyContext} cùng với {context} hoặc {timefield}
+51	{dataUrlParam} cần tham số {urlParam} dạng "{formLink}"
+52	{dataUrlParam} với {dataUrlParamValue} cần tham số {nameParam} (tên tệp)
+53	{deprecatedConfigName} đã ngừng hỗ trợ. Hãy dùng {newConfigName}.
+54	{emsfile} {emsfileName} không tồn tại
+55	{errorCount} lỗi khi sao chép tệp
+56	{errorCount} lỗi
+57	{errorMessage}
+58	{experimentalLabel} URL của máy chủ graphite
+59	{failureName} tại {failureDetails}
+60	{featureTitle}{detailsCount, plural, =0 {} other {: }}
+61	{fieldParameter} là tham số bắt buộc
+62	{funcName} không được định nghĩa cho biểu đồ này
+63	{functionName}({argumentName}) phải là một trong {requiredTypes}. Nhận được: {actualType}
+64	Đã nhập {importCount} {useUpdatedUX, select, true {tài nguyên} other {đối tượng}}
+65	{indicesLength, plural, one {# index} other {# index} }
+66	Đã sao chép {itemsCount, plural, one {# {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}}  other {# {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}}}
+67	{language} đã ngừng hỗ trợ và sẽ bị gỡ trong phiên bản chính tiếp theo của OpenSearch Dashboards và OpenSearch. Nên dùng {painlessLink} cho trường scripted mới.
+68	Đã sinh truy vấn {language}. Nếu kết quả có vấn đề, hãy bổ sung ngữ cảnh cho câu hỏi hoặc gửi câu hỏi mới.
+69	Còn {leftCharacters} ký tự.
+70	{legendDataLabel}, tùy chọn lọc
+71	{legendDataLabel}, tùy chọn bật/tắt
+72	{lookupMetricType} của {metricField}
+73	{lookupMetricType} của {targetLabel}
+74	{lookupMetricType} của {targetLabel} ({additionalLabel})
+75	{mapStyleConfigName} có thể là {mapStyleConfigFirstAllowedValue} hoặc {mapStyleConfigSecondAllowedValue}
+76	Không tìm thấy {mapStyleParam}
+77	Không nhận diện được mapType {mapType}
+78	{mappingConflict} Bạn đã có trường tên {fieldName}. Đặt trùng tên cho trường scripted nghĩa là không truy vấn được cả hai trường cùng lúc.
+79	{matchedIndicesLength, plural, one {index} other {# index} }
+80	{maxBoundsConfigName} phải là mảng gồm bốn số
+81	{minZoomPropertyName} và {maxZoomPropertyName} đã bị đổi chỗ
+82	Bảng dữ liệu {name}
+83	Đã cài {name}
+84	Đã gỡ {name}
+85	{numberOfChanges} thay đổi chưa lưu
+86	{numberOfChanges} lỗi
+87	{originVerb} tới {origin} sau khi lưu
+88	{overwriteErrorsLength} / {savedObjectsLength} đối tượng đã tồn tại. Bấm 'Xác nhận ghi đè' để nhập và ghi đè đối tượng có sẵn. Mọi thay đổi trên các đối tượng đó sẽ mất.
+89	{overwrittenCount} bị ghi đè
+90	Phân vị {percentile} của {label}
+91	{requestTime}ms
+92	Đã gửi {requestsCount, plural, one {# request} other {# request} }{failedRequests}
+93	Tìm thấy {resultCount} {resultCount, plural, one {loại} other {loại} }
+94	{saveText}
+95	Đã thêm {savedObjectsLength} đối tượng đã lưu
+96	Mô tả {savedQueryName}
+97	{selectedCount, plural, one {Xóa # workspace} other {Xóa # workspace}}
+98	{selectionSize, plural, one {Xóa # kết nối} other {Xóa # kết nối}}
+99	{selectionSize, plural, one {Gỡ # liên kết} other {Gỡ # liên kết}}
+100	{shardsFailed} / {shardsTotal} shard bị lỗi
+101	{shiftParam} phải là giá trị số
+102	{succeedCount, plural, one {# nguồn dữ liệu} other {# nguồn dữ liệu}} đã được liên kết với workspace
+103	{targetWorkspace}
+104	Thuộc tính {timefilter} phải là {trueValue}, {minValue} hoặc {maxValue}
+105	{title} ({description})
+106	{title} là biểu đồ thử nghiệm.
+107	Tỉ lệ phần trăm {title}
+108	{type} [id={id}] không tìm thấy {refType} [id={refId}]
+109	{type} [id={id}] kiểu không được hỗ trợ
+110	Chi tiết {type}
+111	{units} không phải đơn vị được hỗ trợ.
+112	Không được dùng {urlContext} và {timefield} khi đã đặt {queryParam}
+113	Không hỗ trợ {urlObject}
+114	Định dạng tệp {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}} không hợp lệ, không nhập được.
+115	{version}
+116	Bỏ qua tham số {widthParam} và {heightParam} vì {autoSizeParam} đang bật. Đặt {autoSizeParam}: {noneParam} để tắt
+117	≥

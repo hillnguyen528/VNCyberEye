@@ -1,0 +1,156 @@
+1	Font settings.
+2	Font size range in pixels
+3	Footer
+4	For many uses, lexical and semantic search are complementary: lexical search performs better on highly specific queries, while semantic search performs better on broader queries. Hybrid search runs both search types and combines the results, generally producing better results than either one separately.
+5	For the table visualization you need to define a field to group by using a terms aggregation.
+6	Format
+7	Format (Default: {defaultFormat})
+8	Format params
+9	Format string
+10	Format used for the field
+11	Formatted CSV
+12	Formatting allows you to control the way that specific values are displayed. It can also cause values to be completely changed and prevent highlighting in Discover from working.
+13	Frequency
+14	Fri
+15	Friday
+16	From
+17	From/to
+18	Frozen
+19	Full
+20	Function
+21	Gain deeper insights by visualizing and aggregating your data.
+22	Gain visibility into your application and infrastructure
+23	Gamma
+24	Gathering data
+25	Gauge
+26	Gauge line width
+27	Gauge max (empty for auto)
+28	Gauge style
+29	Gauge type
+30	Gauges indicate the status of a metric. Use it to show how a metric's value relates to reference threshold values.
+31	Generate
+32	Generate CSV
+33	Generate XLSX
+34	Generate and download
+35	Generate report
+36	Generate the link as
+37	Generates a serialized agg config for a Avg Bucket agg
+38	Generates a serialized agg config for a Avg agg
+39	Generates a serialized agg config for a Cardinality agg
+40	Generates a serialized agg config for a Count agg
+41	Generates a serialized agg config for a Cumulative Sum agg
+42	Generates a serialized agg config for a Date Range agg
+43	Generates a serialized agg config for a Derivative agg
+44	Generates a serialized agg config for a Filter agg
+45	Generates a serialized agg config for a Geo Bounds agg
+46	Generates a serialized agg config for a Geo Centroid agg
+47	Generates a serialized agg config for a Geo Hash agg
+48	Generates a serialized agg config for a Geo Tile agg
+49	Generates a serialized agg config for a Histogram agg
+50	Generates a serialized agg config for a Ip Range agg
+51	Generates a serialized agg config for a Max Bucket agg
+52	Generates a serialized agg config for a Max agg
+53	Generates a serialized agg config for a Median agg
+54	Generates a serialized agg config for a Min Bucket agg
+55	Generates a serialized agg config for a Min agg
+56	Generates a serialized agg config for a Moving Average agg
+57	Generates a serialized agg config for a Percentile Ranks agg
+58	Generates a serialized agg config for a Percentiles agg
+59	Generates a serialized agg config for a Range agg
+60	Generates a serialized agg config for a Serial Differencing agg
+61	Generates a serialized agg config for a Shard Delay agg
+62	Generates a serialized agg config for a Significant Terms agg
+63	Generates a serialized agg config for a Standard Deviation agg
+64	Generates a serialized agg config for a Sum Bucket agg
+65	Generates a serialized agg config for a Sum agg
+66	Generates a serialized agg config for a Terms agg
+67	Generates a serialized agg config for a Top Hit agg
+68	Generates range object
+69	Generates visConfig dimension object
+70	Generating report
+71	Generating reports with a large number of records can cause memory issues
+72	Generating response...
+73	Geo Bounds
+74	Geo Centroid
+75	Geo coordinates
+76	Get familiar with Discover
+77	Get familiar with Log Explorer
+78	Get help with the syntax and preview the results of your script.
+79	Get start with just the basics
+80	Get started by ingesting data to access robust and visual data exploration capabilities. Not ready to ingest data yet? Use our sample data to explore and get familiar with OpenSearch capabilities.
+81	Get started with OpenSearch Dashboards reporting
+82	Get started with sample data, visualizations, and dashboards.
+83	Gets OpenSearch Dashboards global context
+84	Getting started
+85	Getting started with OpenSearch Dashboards
+86	Getting the latest news...
+87	Go back to homepage
+88	Go to existing pattern
+89	Go to the API configuration page for details
+90	Goal
+91	Good response
+92	Gradient
+93	Graphite URL
+94	Graphite metric to pull, e.g., {metricExample}
+95	Grid
+96	Group
+97	Group ID
+98	Group by
+99	Group by field
+100	Group other values in separate bucket
+101	Half Circle
+102	Header
+103	Heart
+104	Heat Map
+105	Heatmap
+106	Heatmap maximum buckets
+107	Heatmap settings
+108	Height
+109	Hello from {name}!
+110	Help us improve the OpenSearch Stack by providing usage statistics for basic features. We will not share this data outside of OpenSearch.
+111	Here are all the operations available to lucene expressions:
+112	Here are the saved objects related to {title}. 
+113	Hidden
+114	Hide 'Time' column
+115	Hide Get started with Search
+116	Hide Get started with {useCaseName}
+117	Hide advanced settings
+118	Hide in legend
+119	Hide or unhide the series
+120	Highlight hovered range in the chart and corresponding label in the legend.
+121	Highlight range
+122	Histogram of found documents
+123	Hits
+124	Hits (total)
+125	Holt-Linear
+126	Holt-Winters
+127	Horizontal
+128	Horizontal Bar
+129	How long is the season, e.g., 1w if your pattern repeats weekly. (Only useful with gamma)
+130	How many affected {useUpdatedUX, select, true {assets} other {objects}}
+131	Human readable
+132	Hybrid search
+133	I am unable to respond to this query. Try another question.
+134	IP range from: {value}
+135	IP range to: {value}
+136	IP ranges
+137	Icon (required)
+138	Id for finding agg config to use for building parent pipeline aggregations
+139	If a field is sparse (only some documents contain a value), documents missing the field will have a value of 0
+140	If a field only contains part of a URL then a {strongUrlTemplate} can be used to format the value as a complete URL. The format is a string which uses double curly brace notation {doubleCurlyBraces} to inject values. The following values can be accessed:
+141	If present, {configName} must be an object
+142	If the URL in this field is large, it might be useful to provide an alternate template for the text version of the URL. This will be displayed instead of the url, but will still link to the URL. The format is a string which uses double curly brace notation {doubleCurlyBraces} to inject values. The following values can be accessed:
+143	If the access link generator is marked as deprecated, you must provide a migration function.
+144	If this parameter is incorrect, maps will fail to load.
+145	If you know what this error means, go ahead and fix it — otherwise click the delete button above.
+146	If you provide a migration function, you must mark this generator as deprecated
+147	If you select a manual minimum interval and a larger interval will be used, enabling this will 
+148	If your OpenSearch Dashboards instance doesn’t have internet access, ask your administrator to disable this feature. Otherwise, we’ll keep trying to fetch the news.
+149	Ignore global filter?
+150	Ignore global filters?
+151	Ignore panel filters?
+152	Import Vector Map
+153	Import failed
+154	Import successful
+155	Import to VisBuilder
+156	Import {useUpdatedUX, select, true {assets} other {saved objects}}

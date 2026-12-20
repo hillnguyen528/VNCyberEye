@@ -1,0 +1,137 @@
+1	Cài agent bằng thẻ Script
+2	Thêm đoạn này vào ĐẦU TIÊN của tệp đầu tiên được nạp trong ứng dụng
+3	Dùng khi APM Server yêu cầu token
+4	Ghi đè tên dịch vụ trong package.json
+5	Đặt URL APM Server tùy chỉnh (mặc định: {defaultApmServerUrl})
+6	Xem [tài liệu]({documentationLink}) để dùng nâng cao, gồm cả cách dùng với \n[Babel/ES Modules]({babelEsModulesLink}).
+7	Agent là thư viện chạy bên trong tiến trình ứng dụng. \nDịch vụ APM được tạo tự động dựa trên `serviceName`. \nAgent này hỗ trợ nhiều framework và cũng dùng được với hệ thống tự xây dựng.
+8	Cấu hình agent
+9	Cài đặt agent APM
+10	bắt buộc
+11	Với Rack hoặc framework tương thích (ví dụ Sinatra), thêm middleware vào ứng dụng và khởi động agent.
+12	Mặc định là tên lớp của ứng dụng Rack.
+13	Đặt URL APM Server tùy chỉnh (mặc định: {defaultServerUrl})
+14	Đặt tên dịch vụ - ký tự cho phép: a-z, A-Z, 0-9, -, _ và khoảng trắng
+15	Dùng khi APM Server yêu cầu token
+16	Xem [tài liệu]({documentationLink}) để biết tùy chọn cấu hình và cách dùng nâng cao.\n\n
+17	Tạo tệp cấu hình
+18	Cấu hình agent
+19	Cài đặt agent APM
+20	Xem [tài liệu]({documentationLink}) để biết tùy chọn cấu hình và cách dùng nâng cao.\n\n
+21	APM tự khởi động khi ứng dụng chạy. Cấu hình agent bằng cách tạo tệp cấu hình {configFile}
+22	Cấu hình agent
+23	Cài đặt agent APM
+24	Dashboard APM
+25	Giám sát hiệu năng ứng dụng (APM) thu thập chi tiết \nsố liệu hiệu năng và lỗi từ bên trong ứng dụng. \nNó cho phép theo dõi hiệu năng của hàng nghìn ứng dụng theo thời gian thực. \n[Tìm hiểu thêm]({learnMoreLink}).
+26	Một số tính năng trong giao diện APM cần index pattern APM.
+27	Khởi động APM Server
+28	Lưu ý: nếu hệ thống tắt chạy script, \nbạn cần đặt execution policy cho phiên hiện tại \nđể cho phép chạy script. Ví dụ: {command}.
+29	1. Tải tệp zip APM Server cho Windows từ \n[trang tải về]({downloadPageLink}).\n2. Giải nén nội dung \ntệp zip vào {zipFileExtractFolder}.\n3. Đổi tên thư mục {apmServerDirectory} \nthành `APM-Server`.\n4. Mở PowerShell với quyền Administrator \n(chuột phải vào biểu tượng PowerShell và chọn \n**Run As Administrator**). Nếu dùng Windows XP, có thể bạn cần tải và cài \nPowerShell.\n5. Tại PowerShell, chạy các lệnh sau để cài APM Server thành dịch vụ Windows:
+30	Nhật ký kiểm toán giúp theo dõi truy cập của người dùng vào cụm OpenSearch, hữu ích cho mục đích tuân thủ.
+31	Cấu hình nơi ghi và kiểu lưu trữ trong {opensearchCode}. Nơi lưu mặc định là {internalOpenSearchCode}, ghi log vào một index trên chính cụm này.
+32	Ánh xạ giá trị sang màu cụ thể trong biểu đồ
+33	Ánh xạ màu
+34	Xanh dương
+35	Xanh lá đến đỏ
+36	Xanh lá
+37	Xám
+38	Đỏ
+39	Vàng đến đỏ
+40	Mỗi khoảng phải lớn hơn khoảng trước.
+41	Bảng màu
+42	Có thể đổi từng màu trong chú giải.
+43	Đặt lại màu
+44	Đảo bảng màu
+45	Giá trị phải nằm trong khoảng {min} đến {max}
+46	Vị trí chú giải
+47	Hiện tooltip
+48	Không xử lý được tệp do lỗi: "{error}"
+49	Tệp đã chọn không hợp lệ. Hãy chọn tệp JSON hợp lệ.
+50	Nhập
+51	Nhập truy vấn
+52	Chọn tệp để nhập
+53	phương thức
+54	Console
+55	Đã sao chép request dạng cURL
+56	Tương tác với OpenSearch API
+57	Ví dụ trình soạn Dev Tools Console
+58	Tự căn lề request hiện tại
+59	Đóng menu gợi ý
+60	Thu gọn mọi khối trừ khối hiện tại. Giữ Shift để mở rộng.
+61	Thu gọn/mở rộng khối hiện tại.
+62	Nhảy tới đầu/cuối request trước/sau.
+63	Mở gợi ý tự động (kể cả khi không gõ)
+64	Mở tài liệu cho request hiện tại
+65	Chọn mục đang chọn hoặc mục đầu tiên trong menu gợi ý
+66	Gửi request
+67	Chuyển tới menu gợi ý. Dùng phím mũi tên để chọn
+68	Phím tắt
+69	Trợ giúp
+70	Bạn có thể gõ một hoặc nhiều request trong khung soạn thảo. Console hiểu request ở dạng rút gọn:
+71	Định dạng request
+72	Áp dụng
+73	Xóa
+74	Đóng
+75	Request: {historyItem}
+76	Chưa có lịch sử
+77	Lịch sử
+78	Lịch sử request đã gửi
+79	Rất tiếc, đã xảy ra lỗi
+80	Hủy
+81	Nhập
+82	Tùy chọn nhập
+83	Tùy chọn nhập
+84	Ghi đè truy vấn đang có
+85	Dev Tools Console
+86	Tải lại Console
+87	Hãy tải lại để lấy dữ liệu mới nhất.
+88	Không tải được Console
+89	Không lưu được request vào lịch sử.
+90	Chưa chọn request. Hãy đặt con trỏ bên trong một request để chọn.
+91	Lỗi request không xác định
+92	Kết quả Dev Tools Console
+93	Bạn có chắc muốn ghi đè các truy vấn đang có? Không thể hoàn tác. Mọi truy vấn hiện có sẽ bị xóa và thay bằng truy vấn được nhập. Nếu chưa chắc, hãy chọn tùy chọn "{option}"
+94	Ghi đè
+95	Ghi đè
+96	Xác nhận ghi đè
+97	Console
+98	Đang gửi request
+99	Tự căn lề
+100	Sao chép dạng cURL
+101	Mở tài liệu
+102	Tùy chọn request
+103	Thời gian thực hiện
+104	Chọn nguồn dữ liệu
+105	Gợi ý tự động
+106	Hủy
+107	Trường
+108	Cỡ chữ
+109	Mẫu
+110	Cú pháp JSON
+111	Cài đặt Console
+112	Tự động làm mới gợi ý
+113	Làm mới gợi ý
+114	Console làm mới gợi ý bằng cách truy vấn OpenSearch. Tự động làm mới có thể gây vấn đề với cụm lớn hoặc mạng bị giới hạn.
+115	Đang làm mới gợi ý
+116	Lưu
+117	Mẫu
+118	Dùng ba dấu nháy trong khung kết quả
+119	Xuống dòng với dòng dài
+120	Xuất
+121	Xuất
+122	Trợ giúp
+123	Trợ giúp
+124	Lịch sử
+125	Lịch sử
+126	Nhập truy vấn
+127	Nhập
+128	Nhập
+129	Cài đặt
+130	Cài đặt
+131	Cài đặt Console
+132	Bỏ qua
+133	Chào mừng đến với Console
+134	Giao diện Console chia làm hai khung: khung soạn thảo (trái) và khung kết quả (phải). Dùng khung soạn thảo để gõ request và gửi tới OpenSearch. Kết quả sẽ hiện ở khung bên phải.
+135	Giới thiệu nhanh giao diện
+136	Bạn có thể dán request dạng cURL, Console sẽ tự chuyển sang cú pháp của nó.
+137	Xem các phím tắt trong nút Trợ giúp. Rất hữu ích!

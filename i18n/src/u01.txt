@@ -1,0 +1,179 @@
+1	Analyzers prepare text for indexing. For example, HTML text typically has its tags removed. English text typically treats paint, painted, and painting as equivalent by mapping them all to the token paint. You can use OpenSearch’s extensive library of standard analyzers or create your own.
+2	Angled
+3	Annotations
+4	Any JSON formatted properties you add here will be merged with the opensearch aggregation definition for this section. For example 'shard_size' on a terms aggregation.
+5	Any objects created using data from these sources, including Index Patterns, Visualizations, and Observability Panels, will be impacted.
+6	Any unsaved changes will be lost.
+7	Anyone can edit
+8	Anyone can view
+9	Apply changes
+10	Apply filter
+11	Apply geo_bounding_box filter aggregation to narrow the subject area to the map view box with collar
+12	Apply global filters
+13	Apply or Discard your changes before finishing
+14	Apply or Discard your changes before saving
+15	April
+16	Arc
+17	Are you sure you want to delete "{name}"?
+18	Are you sure you want to overwrite '{title}'?
+19	Are you sure you want to overwrite {title}?
+20	Area
+21	Argument type not supported: {argument}
+22	Arithmetic operators: {operators}
+23	Asc
+24	Ask a natural language question about {selectedIndex} to generate a query
+25	Ask a question to generate summary.
+26	Assign a continuous variable to each axis
+27	Associate OpenSearch data sources
+28	Associate data source
+29	Associate data sources
+30	Associate direct query data sources
+31	Associated data sources will appear here
+32	Associated objects
+33	Associations
+34	Asterisk
+35	At
+36	At least one data source is required to create a workspace.
+37	Attribution string for the lower right corner.
+38	August
+39	Authentication
+40	Authentication Method
+41	Auto apply
+42	Auto apply editor changes
+43	Auto apply is on
+44	Auto extend range
+45	Auto updates the visualization on every change.
+46	Automate periodic administrative tasks.
+47	Automatic
+48	Automatically overwrite conflicts
+49	Average
+50	Average Bucket
+51	Average {field}
+52	Avg
+53	Axis max
+54	Axis min
+55	Axis position
+56	Axis scale
+57	Back to top.
+58	Back up and restore your cluster's indexes and state. Setup a policy to automate snapshot creation and deletion.
+59	Back up your indexes.
+60	Background
+61	Background color
+62	Background color:
+63	Bad response
+64	Band
+65	Bar
+66	Base font size in points
+67	Base layer settings
+68	Basic settings
+69	Best match
+70	Beta
+71	Bitwise operators: {operators}
+72	Bolt
+73	Bomb
+74	Boolean operators (including the ternary operator): {operators}
+75	Border color
+76	Border thickness
+77	Both lower and upper values must be set
+78	Bottom
+79	Bottom left
+80	Bounds Band
+81	Bounds margin
+82	Bounds margin must be greater than or equal to 0.
+83	Bucket
+84	Bucket Script
+85	Buckets to trim from the beginning of the series. Default: 1
+86	Bug
+87	Build time-series using a visual pipeline interface
+88	Build time-series using functional expressions
+89	Building data visualizations
+90	By
+91	By changing the last administrator to a lesser access, only application administrators will be able to manage this workspace
+92	By default, OpenSearch Dashboards scripted fields use {painless}, a simple and secure scripting language designed specifically for use with OpenSearch, to access values in the document use the following format:
+93	By interval, every  {period} {unit}, starting @ {time}
+94	By removing the last administrator, only application administrators will be able to manage this workspace
+95	CIDR mask: {mask}
+96	CIDR masks
+97	CSV separator
+98	Calculate the moving average over a given window. Nice for smoothing noisy series
+99	Calculate the moving standard deviation over a given window. Uses naive two-pass algorithm. 
+100	Can not find target saved objects.
+101	Can't share as saved object until the {objectType} has been saved.
+102	Can't typecast "{string}" string to number
+103	Cannot fetch data sources
+104	Cannot fetch direct query connections
+105	Cannot update workspace
+106	Cardinality
+107	Certain field configurations may be lost when changing visualization types and you may need to reconfigure those fields. Do you want to continue?
+108	Chainable
+109	Change access level
+110	Change precision on map zoom
+111	Change the color of the series
+112	Change the ratio of the radius of the smallest point to the largest point.
+113	Change visualization type
+114	Change workspace privacy successfully.
+115	Changes the max and min of a series while keeping the same shape
+116	Chart type
+117	Check for existing {useUpdatedUX, select, true {assets} other {objects}}
+118	Check for new data
+119	Check if {useUpdatedUX, select, true {assets} other {objects}} were previously copied or imported.
+120	Check status
+121	Checking for OpenSearch data
+122	Checking if cluster is enabled and running...
+123	Child
+124	Child should implement this method to respond to data-update
+125	Choose a source
+126	Choose a strategy for combining multiple hits or a multi-valued field into a single metric.
+127	Choose a valid color.
+128	Circle
+129	Clean up all augment-vis saved objects associated to the deleted visualization
+130	Clear current saved query
+131	Clear form
+132	Click here for documentation
+133	Click or drop to add
+134	Click the button below to create an annotation data source.
+135	Click to show details
+136	Click to start shape. Click for vertex. Double click to finish.
+137	Click to start shape. Double click to finish.
+138	Clone Series
+139	Clone series
+140	Close Inspector
+141	Close tooltip
+142	Cluster size
+143	Collaborate on use-case based projects with workspaces. {hasWorkspace, select, true { Select a workspace to get started.} false {}}
+144	Collaborator
+145	Collaborators
+146	Collaborators added successfully
+147	Collapse {rowDescription}
+148	Color as html hex code (#123456), html color (red, blue) or rgba value (rgba(255,255,255,1)).
+149	Color is invalid. Choose a valid color.
+150	Color of axis label
+151	Color of series, as hex, e.g., #c6c6c6 is a lovely light grey. If you specify multiple \ncolors, and have multiple series, you will get a gradient, e.g., "#00B1CC:#00FF94:#FF3A39:#CC1A6F"
+152	Color picker ({value}), not accessible
+153	Color picker, not accessible
+154	Color rules
+155	Color scale
+156	Color schema to use
+157	Color with which to fill point
+158	Color:
+159	Column in your dataset to use (either column index or column name)
+160	Column label
+161	Column name provided is invalid
+162	Columns
+163	Coming from an older version of OpenSearch Dashboards? The {lucene} you know and love are still available. Lucene expressions are a lot like JavaScript, but limited to basic arithmetic, bitwise and comparison operations.
+164	Comment
+165	Common mathematic functions: {operators}
+166	Compare parts of a whole
+167	Compares each point to a number, or the same point in another series using an operator, 
+168	Comparison operators: {operators}
+169	Concatenate
+170	Configure and evaluate search
+171	Configure and manage indexes.
+172	Configure automation and access control policies to manage your data.
+173	Configure how users access data in OpenSearch with authentication, access control and audit logging.
+174	Configure remote storage for snapshots.
+175	Confirm Updated password
+176	Confirm all changes
+177	Confirm overwrite
+178	Conflict management
+179	Connect Amazon S3

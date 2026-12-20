@@ -1,0 +1,171 @@
+1	Unable to show {mismatchesLength} {oneMismatch, plural, one {result} other {results}} on map
+2	Unable to uninstall sample data set: {name}
+3	Unable to verify dataset status, error: {statusMsg}
+4	Underline the text?
+5	Unexpected Vega expression: {reason}
+6	Unexpected status check state {statusCheckState}
+7	Unexpected value for the {configurationName} configuration
+8	Unhandled instruction type {visibleInstructions}
+9	Unique Count
+10	Unique count of {field}
+11	Units (1s, 1m, etc)
+12	Unknown
+13	Unknown argument to {functionName}: {argumentName}
+14	Unknown interval
+15	Unknown operator
+16	Unknown {unitParamName} value. Must be one of: [{unitParamValues}]
+17	Unlinked from saved search '{searchTitle}'
+18	Unnamed request #{index}
+19	Unrecognized format {formatType}
+20	Unrecognized {controlsLocationParam} value. Expecting one of [{locToDirMap}]
+21	Unrecognized {dirParam} value. Expecting one of [{expectedValues}]
+22	Unsaved changes
+23	Unsupported Language Selected
+24	Unsupported object type
+25	Update OpenSearch Dashboards filters on each change
+26	Update access key and secret key to reflect accurate aws credential to gain access to the endpoint.
+27	Update credential password to reflect accurate password to gain access to the endpoint.
+28	Update options in response to user input
+29	Update stored AWS credential
+30	Update stored password
+31	Update unapplied aggregation changes before saving.
+32	Update workspace successfully
+33	Updated
+34	Updated access key
+35	Updated password
+36	Updated secret key
+37	Updates opensearch dashboards global context
+38	Updates the OpenSearch Dashboards global context.
+39	Updating the Data Source failed with some errors.
+40	Updating the stored password failed with some errors.
+41	Upper Bound
+42	Upper value must be greater or equal to lower value
+43	Upper {label}
+44	Url Template
+45	Use New Home Page
+46	Use WMS compliant map tile server. For advanced users only.
+47	Use a unique name for the workspace. Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space).
+48	Use a unique name for the workspace. Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space). You can also select a color for the workspace icon.
+49	Use an asterisk (*) to match multiple indices. Spaces and the characters , /, ?, ", <, >, | are not allowed.
+50	Use an asterisk ({asterisk}) to match multiple indices.
+51	Use at your own risk, sets arbitrary properties on the series. For example {example}
+52	Use auto interval
+53	Use case
+54	Use case and features
+55	Use case is required. Select a use case.
+56	Use case:
+57	Use cases
+58	Use color for
+59	Use custom ranges
+60	Use default data source
+61	Use external data source connection
+62	Use natural language to explore your data with 
+63	Use our updated export to generate NDJSON files, and you'll be all set.
+64	Use the console to set up and troubleshoot your OpenSearch environment with the REST API.
+65	Use this option to create one or more copies of the {useUpdatedUX, select, true {asset} other {object}}.
+66	Use time filter
+67	User
+68	User #{value}
+69	User ID
+70	Username
+71	Username & Password
+72	Username to connect to data source
+73	Using a {urlObject} should have a {subObjectName} sub-object
+74	Using semantic vector search, you can search for documents similar to your query in a vector space. With OpenSearch’s neural search capability, you specify an embedding model, and OpenSearch manages the operational complexity for you.
+75	Usually image/png or image/jpeg. Use png if the server will return transparent layers.
+76	Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space).
+77	Valid positions are: {validPositions}
+78	Valid symbols are: {validSymbols}
+79	Value Count
+80	Value axis
+81	Value for unknown key
+82	Value is not in ascending order.
+83	Value:
+84	Values not in the top N are grouped in this bucket. 
+85	Variable name
+86	Variables
+87	Variables are keys on the {params} object, i.e. {paramsName}. To access the bucket interval (in milliseconds) use {paramsInterval}.
+88	Variance
+89	Vector map
+90	Vega debug
+91	Vega documentation
+92	Vega editor options
+93	Vega error
+94	Vega help
+95	Vega visualization
+96	Vega-Lite documentation
+97	Vertical
+98	Vertical Bar
+99	Vertical alignment:
+100	View
+101	View Asset
+102	View Events
+103	View Less
+104	View More
+105	View all
+106	View all on OpenSearch.org
+107	View all workspaces
+108	View app directory
+109	View associated data sources for {name}.
+110	View data
+111	View exported fields
+112	View not found
+113	View reports
+114	View the data behind the visualization
+115	View the relationships this saved object has to other saved objects
+116	View the requests that collected the data
+117	View this search in Discover
+118	View {datasetName}
+119	View {title}
+120	View: {viewName}
+121	Viewed
+122	Viewed {timeLabel}
+123	Vislib visualization
+124	Visualization
+125	Visualization of type {chartType} embedded into {originatingApp} app
+126	Visualize application doesn't recognize this route: {route}.
+127	Visualize field
+128	WMS attribution
+129	WMS format
+130	WMS is an {wmsLink} for map image services.
+131	WMS layers
+132	WMS map server
+133	WMS styles
+134	WMS url
+135	WMS version
+136	Want to learn more?
+137	We recommend sharing shortened snapshot URLs for maximum compatibility. Internet Explorer has URL length restrictions, and some wiki and markup parsers don't do well with the full-length version of the snapshot URL, but the short URL should work great.
+138	Wed
+139	Wednesday
+140	Welcome to Dashboards Management
+141	Welcome to OpenSearch
+142	What's New
+143	What's new
+144	What's new at OpenSearch
+145	When OpenSearch Dashboards filter is applied. Could be a single value or a range filter.
+146	When all steps are complete, you're ready to explore your data.
+147	When set to true, groups together any buckets with missing fields
+148	Where to start calculating from the beginning or end. For example -10 would start 
+149	Where to stop calculating from the beginning or end. For example -10 would stop 
+150	Which part of metric to color
+151	Who has access to the workspace
+152	Width
+153	Width of bars in pixels
+154	Wiggle
+155	Window Size
+156	Window must always be at least twice the size of your period
+157	Working with indexes
+158	Workspace
+159	Workspace Detail
+160	Workspace ID copied
+161	Workspace Initial
+162	Workspace access
+163	Workspace assets
+164	Workspace collaborators include individual users and user groups who have been granted permission to access and interact with the workspace. The collaborators can have Read-only, Read and write, and Admin permission levels within the workspace. Access level to the workspace is defined by each collaborator's individual permission level, their group participation access level, and workspace privacy level. The least restrictive access permission will take precedence.
+165	Workspace description
+166	Workspace details
+167	Workspace icon color
+168	Workspace index patterns
+169	Workspace name
+170	Workspace overview
+171	Workspace privacy

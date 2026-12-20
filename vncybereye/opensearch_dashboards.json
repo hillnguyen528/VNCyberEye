@@ -1,0 +1,9 @@
+{
+  "id": "vncybereye",
+  "version": "2.19.7",
+  "opensearchDashboardsVersion": "2.19.7",
+  "server": true,
+  "ui": true,
+  "requiredPlugins": ["wazuhCore"],
+  "optionalPlugins": []
+}

@@ -1,0 +1,218 @@
+1	Chọn số liệu…
+2	Chọn tìm kiếm đã lưu
+3	Chọn thang...
+4	Chọn kích thước
+5	Chọn mục đích sử dụng
+6	Chọn biểu đồ
+7	Chọn các loại cần xuất
+8	Chọn...
+9	Ngôn ngữ {currentLanguage} đã chọn không được hỗ trợ. Dùng mặc định {defaultLanguage}.
+10	Tự quản lý
+11	Tìm kiếm vector ngữ nghĩa
+12	Trục riêng?
+13	Tháng 9
+14	Hiệu nối tiếp
+15	Hiệu nối tiếp
+16	Gộp chuỗi
+17	Gộp chuỗi ({metricFunction})
+18	Gộp chuỗi không tương thích với biểu đồ bảng.
+19	Máy chủ trả về '404' khi lấy {name}. Hãy kiểm tra tệp có tồn tại ở vị trí đó.
+20	Tên dịch vụ
+21	Đặt N nhóm ở đầu hoặc cuối chuỗi thành null để xử lý "vấn đề nhóm chưa đầy đủ"
+22	Đặt làm nguồn dữ liệu mặc định.
+23	Đặt làm mặc định
+24	Đặt làm index mặc định
+25	Đặt làm index mặc định.
+26	Đặt làm mặc định của tôi
+27	Đặt làm workspace mặc định của tôi
+28	Đặt giới hạn trục
+29	Đặt màu cho giá trị {legendDataLabel}
+30	Đặt thông báo mặc định về trạng thái thao tác index.
+31	Đặt cơ số logarit, mặc định là 10
+32	Đặt thuộc tính trên seriesList hay trên từng chuỗi
+33	Đặt vị trí và kiểu của chú giải trên biểu đồ
+34	Thiết lập snapshot dữ liệu tự động.
+35	Thiết lập quyền riêng tư
+36	Thiết lập tìm kiếm
+37	Đặt {primaryName} thành
+38	Đặt điểm bằng giá trị lớn hơn giữa giá trị hiện có và giá trị truyền vào. Xem ifelse để so sánh tinh tế hơn.
+39	Đặt điểm bằng giá trị nhỏ hơn giữa giá trị hiện có và giá trị truyền vào. Xem ifelse để so sánh tinh tế hơn.
+40	Tổng quan cài đặt và thiết lập
+41	Độ tô (0 đến 1):
+42	Tô màu các ô trong ma trận
+43	Điểm tròn tô màu
+44	Lưới geohash tô màu
+45	Trường hình dạng
+46	Shard
+47	Lỗi shard
+48	Chia sẻ biểu đồ
+49	Chia sẻ {objectType} này
+50	URL rút gọn
+51	Hiện mục Bắt đầu với Tìm kiếm
+52	Hiện mục Bắt đầu với {useCaseName}
+53	Hiện đường trục X
+54	Hiện thiết lập nâng cao
+55	Hiện mọi nhóm, không chỉ nhóm có kết quả
+56	Hiện mọi hình
+57	Hiện mọi giá trị
+58	Hiện đường trục và nhãn
+59	Hiện chi tiết
+60	Hiện điểm
+61	Hiện nhóm rỗng
+62	Hiện giá trị đang chọn
+63	Hiện nhãn
+64	Hiện nhãn
+65	Hiện chú giải
+66	Hiện chú giải?
+67	Thu gọn
+68	Hiện đường
+69	Hiện số liệu cho mọi nhóm/mức
+70	Hiện số liệu trên bản đồ chuyên đề. Dùng một bản đồ nền có sẵn hoặc tự thêm. Màu càng đậm giá trị càng cao.
+71	Hiện giá trị thiếu
+72	Hiện hoặc ẩn đường
+73	Hiện viền
+74	Hiện tiêu đề panel
+75	Hiện dòng thiếu dữ liệu
+76	Có hiện điểm hay không
+77	Hiện cảnh báo bản đồ vùng
+78	Hiện các dòng chỉ có một phần dữ liệu. Số liệu vẫn được tính cho mọi nhóm/mức kể cả khi không hiển thị.
+79	Hiện thang
+80	Hiện thanh cuộn?
+81	Hiện hậu tố
+82	Hiện seriesList dạng cột
+83	Hiện seriesList dạng đường
+84	Hiện đường ngưỡng
+85	Hiện tiêu đề
+86	Chỉ hiện cấp cao nhất
+87	Hiện tổng
+88	Hiện mũi tên xu hướng?
+89	Hiện giá trị
+90	Hiện giá trị trên biểu đồ
+91	Hiện nhãn dưới giá trị số liệu.
+92	Hiện số liệu ở chế độ phần trăm. Cần đặt colorRange.
+93	Phép gộp pipeline anh em
+94	Phép gộp pipeline anh em
+95	Sigma
+96	Tín hiệu
+97	Bảng dữ liệu giá trị tín hiệu
+98	Bóng
+99	Đơn giản
+100	Đơn giản hóa quản lý dữ liệu chuỗi thời gian.
+101	Đơn
+102	Bấm một lần
+103	Kích thước
+104	Kích thước điểm
+105	Kích thước lát
+106	Nhỏ
+107	Snapshot
+108	URL snapshot mã hóa trạng thái hiện tại của {objectType} ngay trong URL. Thay đổi trên {objectType} đã lưu sẽ không thấy được qua URL này.
+109	Một số index có thể bị ẩn. Thử {link} xem sao.
+110	Một số nguồn quandl trả về nhiều chuỗi, dùng chuỗi nào? Chỉ số bắt đầu từ 1.
+111	Đã xảy ra lỗi khi sửa phép gộp nhóm
+112	Đã xảy ra lỗi khi tải đối tượng đã lưu. Đối tượng có thể bị hỏng hoặc không khớp schema mới nhất
+113	Sắp xếp
+114	Sắp xếp tăng
+115	Sắp xếp giảm
+116	Sắp xếp theo
+117	Nguồn
+118	Bộ lọc nguồn
+119	Bộ lọc nguồn dùng để loại một hoặc nhiều trường khi lấy nguồn tài liệu. Điều này xảy ra khi xem tài liệu trong Discover, hoặc khi bảng hiển thị kết quả của tìm kiếm đã lưu trong Dashboard. Mỗi dòng được dựng từ nguồn của một tài liệu, nên nếu tài liệu có trường lớn hoặc không quan trọng, lọc bỏ chúng ở mức này sẽ có lợi.
+120	Không được dùng khoảng trắng và các ký tự {characterList}.
+121	Tham số bộ lọc không gian
+122	Đặc tả
+123	Phép gộp đặc biệt
+124	Chỉ định truy vấn văn bản tự do của OpenSearch Dashboards
+125	Chỉ định bộ lọc chung của OpenSearch Dashboards
+126	Chỉ định bộ lọc khoảng thời gian của OpenSearch Dashboards
+127	Chỉ định nguồn dữ liệu để truy vấn. Chỉ hoạt động khi bật nhiều nguồn dữ liệu
+128	Chỉ định ID tìm kiếm đã lưu dùng cho truy vấn và bộ lọc
+129	Đặt thiết lập cho {indexPattern} {indexPatternName}.
+130	Chỉ định tên biến.
+131	Chỉ định giá trị biến. Nếu không chỉ định, dùng ngữ cảnh đầu vào.
+132	Không hỗ trợ tách theo {modelType}.
+133	Tách biểu đồ
+134	Tách biểu đồ theo dòng hoặc cột.
+135	Tách biểu đồ phải đứng đầu trong cấu hình.
+136	Chủ đề màu khi tách
+137	Tách nhóm
+138	Tách dòng
+139	Tách chuỗi
+140	Tách lát
+141	Tách bảng
+142	Tách bảng theo cột
+143	Tách bảng theo dòng
+144	Căn bậc hai
+145	Xếp chồng
+146	Xếp chồng đường, thường gây hiểu nhầm. Nếu dùng, ít nhất hãy tô màu.
+147	Xếp chồng
+148	Xếp chồng trong chuỗi
+149	Độ lệch chuẩn
+150	Độ lệch chuẩn của {fieldDisplayName}
+151	Độ lệch chuẩn của {field}
+152	Ngôi sao
+153	Bắt đầu bằng việc thêm dữ liệu
+154	Bắt đầu tạo biểu đồ bằng cách chọn kiểu biểu đồ.
+155	Bắt đầu tạo biểu đồ bằng cách chọn kiểu biểu đồ. Nhấn Escape để đóng cửa sổ. Nhấn Tab để tiếp tục.
+156	Bắt đầu tìm kiếm
+157	Trạng thái
+158	Giá trị tĩnh
+159	Giá trị tĩnh {metricValue}
+160	Thống kê chưa sẵn sàng. Hãy thử lại sau.
+161	Kiểm tra trạng thái
+162	Độ lệch chuẩn
+163	Kích thước bước
+164	Bước {currentStepNumber}/{totalStepNumber}: Cấu hình nguồn dữ liệu
+165	Bước {currentStepNumber}/{totalStepNumber}: Cấu hình thiết lập
+166	Bước {currentStepNumber}/{totalStepNumber}: Định nghĩa index pattern
+167	Bậc thang
+168	Các bước
+169	Không có trường lưu trữ (stored fields)
+170	Thẳng
+171	Kiểu
+172	Thiết lập kiểu
+173	Phép gộp con
+174	Nhãn phụ
+175	Các thay đổi sau này của tìm kiếm đã lưu sẽ được phản ánh trong biểu đồ. Để tắt tự cập nhật, hãy gỡ liên kết.
+176	Thành công
+177	Đã tạo định nghĩa báo cáo.
+178	Đã xóa định nghĩa báo cáo.
+179	Đã tắt lịch.
+180	Đã tải báo cáo.
+181	Đã bật lịch.
+182	Đã tạo báo cáo.
+183	Đã nhập {importCount} {useUpdatedUX, select, true {tài nguyên} other {đối tượng}}.
+184	Đã cập nhật định nghĩa báo cáo.
+185	Tổng
+186	Nhóm tổng
+187	Tổng bình phương
+188	Tổng bình phương
+189	Tổng {field}
+190	Tóm tắt dựa trên {sampleSize} bản ghi đầu
+191	CN
+192	Chủ Nhật
+193	Sắp bỏ hỗ trợ tệp JSON
+194	Cú pháp
+195	TSVB
+196	Biểu đồ TSVB
+197	Biểu đồ bảng
+198	Thẻ
+199	Đám mây từ
+200	Kích thước thẻ
+201	Biểu đồ đám mây từ
+202	Thẻ
+203	Số nhóm mục tiêu
+204	Workspace đích
+205	Mẫu
+206	Tạm tắt
+207	Terms
+208	Danh sách term có thể chưa đầy đủ vì request mất quá nhiều thời gian. Điều chỉnh thiết lập autocomplete trong opensearch_dashboards.yml để có kết quả đầy đủ.
+209	Kiểm tra kết nối
+210	Màu chữ
+211	Tỉ lệ chữ
+212	Tìm kiếm văn bản
+213	Cảm ơn góp ý. Hãy thử lại bằng cách điều chỉnh câu hỏi để tôi hỗ trợ tốt hơn.
+214	URL Graphite bạn cung cấp không hợp lệ. Hãy cập nhật cấu hình trong Thiết lập nâng cao của OpenSearch Dashboards.
+215	ID trong index {opensearchDashboardsIndexPattern}.
+216	Giá trị đã mã hóa URI
+217	URL của dịch vụ web WMS.
+218	Đã đổi mức truy cập

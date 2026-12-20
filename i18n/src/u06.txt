@@ -1,0 +1,188 @@
+1	Name conflicts with an existing saved query
+2	Name is invalid. Enter a valid name.
+3	Name is required
+4	Name is required and must be unique without leading or trailing spaces.
+5	Name is required. Enter a name.
+6	Name of the field
+7	Name:
+8	Namespaces
+9	Natural Language Query Generation for {languages}
+10	Navigate away?
+11	Neural sparse search
+12	Neural sparse search combines many of the advantages of lexical and semantic search.
+13	New Scripted Field
+14	New Visualization
+15	New axis…
+16	New index pattern
+17	New minimum value
+18	New release is available!
+19	New scripted field
+20	New visualization
+21	New {visTypeName}
+22	New!
+23	Newsfeed
+24	Newsfeed menu - all items read
+25	Newsfeed menu - unread items available
+26	Next step
+27	No
+28	No Data Source Connections have been created yet.
+29	No OpenSearch indices match your pattern.
+30	No OpenSearch indices match your pattern. To view the matching system indices, toggle the switch above.
+31	No assets to display
+32	No authentication
+33	No compatible data sources are available.
+34	No compatible data sources are available. Add a compatible data source.
+35	No data available
+36	No data found
+37	No data sources connected yet.
+38	No data to display for the selected metrics
+39	No default data source has been set. Please select a new default data source.
+40	No documents match the selected query and filters. Try increasing time range or removing filters.
+41	No generator found with id {id}
+42	No matching indices or saved searches found.
+43	No news?
+44	No report definitions to display
+45	No reports to display
+46	No requests logged
+47	No results available.
+48	No results available. You must choose a group by field for this visualization.
+49	No results found
+50	No such function: {name}
+51	No values found
+52	No variables available for the selected data metrics.
+53	No workspace available
+54	No workspaces
+55	No {entityNamePlural} available.
+56	No {entityNamePlural} matched your search.
+57	No {useUpdatedUX, select, true {assets} other {objects}} imported
+58	Node
+59	Normal
+60	Not visited recently
+61	Note that multi-fields will incorrectly appear as matches in the table below. These filters only actually apply to fields in the original source document, so matching multi-fields are not actually being filtered.
+62	November
+63	Now, create an index pattern.
+64	Number between 0 and 10 representing opacity of fill
+65	Number of colors
+66	Number of columns to divide the legend into
+67	Number of options
+68	Number of points to compute the standard deviation over.
+69	Number of points, or a date math expression (eg 1d, 1M) to average over. If a date math expression 
+70	Number of rows
+71	Number of terms
+72	Number or series by which to multiply. SeriesList with multiple series will be applied label-wise.
+73	Number or series to divide by. SeriesList with multiple series will be applied label-wise.
+74	Number or series to subtract from input. SeriesList with multiple series will be applied label-wise.
+75	Number or series to sum with the input series. SeriesList with multiple series will be applied label-wise.
+76	Number to start at. Basically just adds this to the beginning of the series
+77	Numeral.js format pattern (Default: {defaultPattern})
+78	Numerator
+79	OGC standard
+80	Object Details
+81	Object ID
+82	Objects listing limit
+83	Objects per page
+84	October
+85	Offset series time by (1m, 1h, 1w, 1d)
+86	Offset the series retrieval by a date expression, e.g., -1M to make events from 
+87	On demand
+88	On the
+89	One of {functions}
+90	One or more fields have an error. Please check and try again.
+91	Only available for "string" fields
+92	Only collaborators can access the workspace.
+93	Only numeric, boolean, date, and geo_point fields may be accessed
+94	Only request data around map extent
+95	Only works for fields of type "string". When enabled, include documents with missing 
+96	Open Inspector for visualization
+97	Open Search
+98	Open in a new tab
+99	Open links in new tab
+100	Open links in new tab?
+101	OpenSearch Dashboards
+102	OpenSearch Dashboards Vega help
+103	OpenSearch Dashboards can't load "{type}" visualizations. Check for a missing plugin or an incompatible visualization type.
+104	OpenSearch Dashboards currently imposes one special limitation on the painless scripts you write. They cannot contain named functions.
+105	OpenSearch Dashboards empowers you to visualize your data, your way.  Start with one question, and see where the answer leads you.
+106	OpenSearch Dashboards is unable to store history items in your session 
+107	OpenSearch Dashboards quickstart
+108	OpenSearch Dashboards requires an index pattern to identify which indices you want to explore. An index pattern can point to a specific index, for example, your log data from yesterday, or all indices that contain your log data.
+109	OpenSearch Dashboards will provide a unique identifier for each index pattern. If you do not want to use this unique ID, enter a custom one.
+110	OpenSearch Documentation
+111	OpenSearch data sources
+112	OpenSearch index not found: {index}
+113	OpenSearch index to query
+114	OpenSearch searchAPI size parameter
+115	OpenSearch {sqlDocsLink}. OpenSearch SQL/PPL language limitations can be found {limitationDocsLink}.
+116	Opens links in new tab
+117	Options are based on the value of parent control. Disabled if parent is not set.
+118	Options list
+119	Order
+120	Order buckets by sum
+121	Order by
+122	Organize collaborative projects in use-case-specific workspaces.
+123	Organize collaborative projects with use-case-specific workspaces.
+124	Organize multiple indexes under virtual index names.
+125	Orientation of words inside tagcloud
+126	Orientations
+127	Output
+128	Output format
+129	Overall Average
+130	Overall Avg
+131	Overall Max
+132	Overall Min
+133	Overall Std. Deviation
+134	Overall Sum
+135	Overall Sum of Sq.
+136	Overall Sum of Squares
+137	Overall Variance
+138	Override Index Pattern?
+139	Overwrite automatic color
+140	Overwrite confirmation was rejected
+141	Overwrite {type}?
+142	Overwritten
+143	PPL
+144	PPL documentation
+145	Page not found
+146	Page settings
+147	Painless
+148	Painless Script
+149	Painless is powerful but easy to use. It provides access to many {javaAPIs}. Read up on its {syntax} and you'll be up to speed in no time!
+150	Panel filter
+151	Panel not found
+152	Panel options
+153	Panel options for {title}
+154	Panel settings
+155	Panel title
+156	Parent
+157	Parent Pipeline Aggregations
+158	Parent control
+159	Password
+160	Password to connect to data source
+161	Password updated successfully.
+162	Passwords do not match
+163	Path to the metric of interest
+164	Pattern (regular expression)
+165	Percent
+166	Percentage column
+167	Percentage mode
+168	Percentage of {label}
+169	Percentile
+170	Percentile Rank
+171	Percentile Ranks
+172	Percentile rank {format} of "{label}"
+173	Percentile ranks of {field}
+174	Percentiles
+175	Percentiles of {field}
+176	Percents
+177	Perform additional actions after deleting a saved object
+178	Perform full aggregations against any data
+179	Period
+180	Permalink
+181	Permalinks
+182	Pick a data source within which to configure index patterns.
+183	Pick your solution
+184	Picoseconds
+185	Pie
+186	Pie settings
+187	Pie visualization
+188	Pin filters for all applications

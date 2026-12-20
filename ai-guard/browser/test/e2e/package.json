@@ -1,0 +1,7 @@
+{
+  "name": "cybereye-aiguard-browser-e2e",
+  "private": true,
+  "description": "Kiểm thử đầu-cuối extension CyberEye-aiguard trên Chromium thật + CyberEye-aiguard Gateway thật",
+  "scripts": { "test": "node e2e.mjs" },
+  "devDependencies": { "playwright-core": "1.66.0" }
+}

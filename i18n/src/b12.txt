@@ -1,0 +1,206 @@
+1	Painless is powerful but easy to use. It provides access to many {javaAPIs}. Read up on its {syntax} and you'll be up to speed in no time!
+2	syntax
+3	Syntax
+4	There's an error in your script
+5	Additional fields
+6	Select...
+7	Run your script to preview the first 10 results. You can also select some additional fields to include in your results to gain more context or add a query to filter on specific documents.
+8	First 10 results
+9	Preview results
+10	Run script
+11	Field length
+12	Type
+13	Height
+14	Label template help
+15	Label template
+16	Off
+17	On
+18	Open in a new tab
+19	URL template help
+20	Type
+21	URL template
+22	Width
+23	Examples
+24	Input
+25	Output
+26	The unescaped value
+27	Output
+28	The URI-escaped value
+29	Url Template
+30	If a field only contains part of a URL then a {strongUrlTemplate} can be used to format the value as a complete URL. The format is a string which uses double curly brace notation {doubleCurlyBraces} to inject values. The following values can be accessed:
+31	Url Template
+32	Scripted fields can be used to display and aggregate calculated values. As such, they can be very slow, and if done incorrectly, can cause OpenSearch Dashboards to be unusable. There's no safety net here. If you make a typo, unexpected exceptions will be thrown all over the place!
+33	Proceed with caution
+34	Please familiarize yourself with {scripFields} and with {scriptsInAggregation} before using scripted fields.
+35	script fields
+36	scripts in aggregations
+37	Deprecation Warning:
+38	Painless
+39	{language} is deprecated and support will be removed in the next major version of OpenSearch Dashboards and OpenSearch. We recommend using {painlessLink} for new scripted fields.
+40	Could not locate index-pattern id: {indexPatternId}.
+41	Filtering occurs on the "{fieldName}" field, which doesn't exist on any documents in the "{indexPatternName}" index pattern. Choose a different field or index documents that contain values for this field.
+42	Control has not been initialized
+43	Control Label
+44	Move control down
+45	Move control up
+46	Remove control
+47	Add
+48	Add control
+49	Select control type
+50	Options list
+51	Range slider
+52	Field
+53	Select field...
+54	Index Pattern
+55	Select index pattern...
+56	Only available for "string" fields
+57	Update options in response to user input
+58	Dynamic Options
+59	Allow multiple selection
+60	Multiselect
+61	Options are based on the value of parent control. Disabled if parent is not set.
+62	Parent control
+63	Number of options
+64	Size
+65	Pin filters for all applications
+66	Update OpenSearch Dashboards filters on each change
+67	Use time filter
+68	Decimal Places
+69	Step Size
+70	Input control visualization
+71	Disabled until '{label}' is set.
+72	Unable to fetch terms, error: {errorMessage}
+73	Unable to fetch range min and max, error: {errorMessage}
+74	Create interactive controls for easy dashboard manipulation.
+75	Controls
+76	Controls
+77	Options
+78	Apply changes
+79	Cancel changes
+80	Clear form
+81	Terms list might be incomplete because the request is taking too long. 
+82	Select...
+83	Select...
+84	Close Inspector
+85	View the data behind the visualization
+86	Data
+87	Download CSV
+88	Download CSV
+89	unsaved
+90	Filter for value
+91	Filter for value
+92	Filter out value
+93	Filter out value
+94	Formatted CSV
+95	Download the data in table format
+96	Gathering data
+97	The element did not provide any data.
+98	No data available
+99	Raw CSV
+100	Download the data as provided, for example, dates as timestamps
+101	Time when the start of the request has been logged
+102	Request timestamp
+103	Description
+104	 (failed)
+105	The element hasn't logged any requests (yet).
+106	This usually means that there was no need to fetch any data or that the element has not yet started fetching data.
+107	No requests logged
+108	Request failed
+109	Request in progress
+110	Request:
+111	Request succeeded
+112	Response
+113	{requestTime}ms
+114	The total time the request took.
+115	{requestsCount, plural, one {# request was} other {# requests were} } made{failedRequests}
+116	, {failedCount} had a failure
+117	View the requests that collected the data
+118	Requests
+119	Response
+120	Statistics
+121	Inspector
+122	View: {viewName}
+123	Dashboards Management
+124	Manage Dashboards saved objects and data source connections. You can also modify advanced settings for Dashboards.
+125	Dashboards Management
+126	Configure automation and access control policies to manage your data.
+127	Configure automation and access control policies to manage your data.
+128	Overview
+129	Welcome to Dashboards Management
+130	Manage your index patterns, saved objects, Wazuh dashboard settings, and more.
+131	A complete list of apps is in the menu on the left.
+132	Management
+133	Management menu
+134	Experimental
+135	Overview
+136	Alerts and Insights
+137	Manage your cluster data and backups
+138	Data
+139	Ingest
+140	Security
+141	Manage how to detect changes in your data
+142	Stack
+143	Customize OpenSearch Dashboards and manage saved objects
+144	Dashboards Management
+145	Control access to features and data
+146	Manage your license and upgrade the Stack
+147	Manage your license and upgrade the Stack
+148	Settings
+149	Overview
+150	Data administration overview
+151	Settings and setup overview
+152	Your center location for managing the OpenSearch Stack.
+153	Management
+154	Error deleting map
+155	Saved {newTitle}
+156	Create
+157	Must between 1 and 10000
+158	Label border width
+159	Select index pattern field
+160	None
+161	Label color
+162	Fixed
+163	Large
+164	Large
+165	Small
+166	Must be between {min} and {max}
+167	Must be between {min} and {max}
+168	Select size
+169	Medium
+170	Label text
+171	Enter label text
+172	must be between {min} and {max}
+173	Border color
+174	Border thickness
+175	Fill color
+176	Marker size
+177	Label text cannot be empty
+178	Click to start shape. Double click to finish.
+179	Click to start shape. Click for vertex. Double click to finish.
+180	Click to start shape. Double click to finish.
+181	Change all filters
+182	Disabled
+183	Edit filter
+184	Filter actions
+185	Delete
+186	Exclude results
+187	Filter: {valueLabel}. Select for more filter actions.
+188	Custom label
+189	Spatial filter parameters
+190	Change all filters
+191	Remove all
+192	Invert inclusion
+193	Enable all
+194	Remove all
+195	Invert enabled/disabled
+196	Layer is hidden
+197	Layer is hidden outside of zoom range {min}–{max}
+198	Maps
+199	Maps
+200	Description
+201	map
+202	maps
+203	Maps
+204	Title
+205	Last updated
+206	Close tooltip

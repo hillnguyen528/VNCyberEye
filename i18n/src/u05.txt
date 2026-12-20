@@ -1,0 +1,225 @@
+1	Import, export, and manage your saved searches, visualizations, and dashboards.
+2	Imports index pattern, visualizations and pre-defined dashboards.
+3	In
+4	In full screen mode, press ESC to exit.
+5	Include filters
+6	Include related {useUpdatedUX, select, true {assets} other {objects}}
+7	Include system and hidden indices
+8	Include time filter
+9	Index
+10	Index Pattern Conflicts
+11	Index name
+12	Index name (required)
+13	Index pattern
+14	Index pattern ID
+15	Index pattern details
+16	Index pattern name
+17	Index pattern: {title}
+18	Index to query, wildcards accepted. Provide Index Pattern name for scripted fields and 
+19	Index {index} not found
+20	Ingest
+21	Ingest data
+22	Ingest your data
+23	Ingestion Documentation
+24	Inner color:
+25	Inner line width
+26	Input
+27	Input control visualization
+28	Input format
+29	Inspect this saved object
+30	Inspector
+31	Install sample data to experiment with OpenSearch.
+32	Instructions Type
+33	Insufficient permissions. Reach out to your OpenSearch Dashboards administrator.
+34	Internal error: Vega-Lite compiler should have generated a single projection object
+35	Interval
+36	Interval must be a number.
+37	Interval will be automatically scaled in the event that the provided value creates more buckets than specified by Advanced Setting's {histogramMaxBars}
+38	Interval: {panelInterval}
+39	Intervals will be selected automatically based on the available data. The maximum number of bars can never be greater than the Advanced Setting's {histogramMaxBars}
+40	Introducing new OpenSearch Dashboards look & feel
+41	Invalid JSON
+42	Invalid Vega specification
+43	Invalid data source
+44	Invalid font weight: '{weight}'
+45	Invalid interval format.
+46	Invalid permission, please contact OSD admin
+47	Invalid text alignment: '{align}'
+48	Invalid time range selected.
+49	Invalid visualization type "{visType}"
+50	Invalid workspace permission
+51	Invalid {inputLabel} format
+52	Inverts the color ranges
+53	Is aggregatable
+54	Is excluded
+55	Is searchable
+56	Italicize the text?
+57	Item url
+58	JSON input
+59	January
+60	Join field
+61	July
+62	June
+63	Key
+64	Label
+65	Label Template
+66	Label border width
+67	Label color
+68	Label for axis
+69	Label for missing values
+70	Label for other bucket
+71	Label template
+72	Label template help
+73	Label text
+74	Label text cannot be empty
+75	Labels
+76	Labels settings
+77	Lag
+78	Landing page updated
+79	Lang
+80	Language used for the field
+81	Large
+82	Last Updated
+83	Last bucket aggregation must be "Date Histogram" or "Histogram" when using "{type}" metric aggregation.
+84	Last value
+85	Latitude
+86	Layer Options
+87	Layer is hidden
+88	Layer is hidden outside of zoom range {min}–{max}
+89	Layer settings
+90	Layers
+91	Learn more
+92	Learn more from documentation
+93	Learn more in Documentation
+94	Learn more in documentation
+95	Learn more.
+96	Leave
+97	Leave Visualize editor with unsaved changes?
+98	Leave blank to keep value as-is
+99	Leave workspace
+100	Leaving this field empty means it will use number of buckets from the response.
+101	Left
+102	Legacy {legacyContext} can either be {trueValue} (ignores time range picker), or it can be the name of the time field, e.g. {timestampParam}
+103	Legacy {urlParam}: {legacyUrl} should change to {result}
+104	Legend value for series. You can use $1, $2, etc, in the string to match up with the regex capture groups
+105	Less than
+106	Lexical or keyword search matches documents based on exact words or phrases. Search the text using human-friendly query string query syntax or create complex, customizable queries using Query DSL—the OpenSearch query language.
+107	Line
+108	Line color
+109	Line mode
+110	Line style
+111	Line thickness
+112	Line width
+113	Linear
+114	Link to saved search. Click to learn more or break link.
+115	Linked to saved search
+116	Listing limit exceeded
+117	Load OpenSearch Dashboards objects
+118	Loading ...
+119	Local cluster
+120	Log
+121	Longitude
+122	Looking for matching indices…
+123	Lower Bound
+124	Lower {label}
+125	Lucene Expressions
+126	Make this my landing page
+127	Manage Dashboards saved objects and data source connections. You can also modify advanced settings for Dashboards.
+128	Manage and share assets for {workspace}.
+129	Manage and share your assets.
+130	Manage and share your global assets.
+131	Manage and share your saved objects. To edit the underlying data of an object, go to its associated application.
+132	Manage assets
+133	Manage direct query data source connections.
+134	Manage how to detect changes in your data
+135	Manage index patterns to retrieve data from OpenSearch.
+136	Manage objects associated with this data sources.
+137	Manage sample data
+138	Manage who can view or edit workspace and assign workspace administrators on the {collaboratorsLink} page.
+139	Manage workspace access and permissions.
+140	Manage workspaces
+141	Manage your cluster data and backups
+142	Manage your data
+143	Manage your index patterns, saved objects, Wazuh dashboard settings, and more.
+144	Manage your indexes with state polices, templates and aliases. You can also roll up or transform your indexes.
+145	Manage your license and upgrade the Stack
+146	Management
+147	Management menu
+148	Map Marker
+149	Map Pin
+150	Map type
+151	Mapping API
+152	Mapping Conflict:
+153	Maps
+154	Markdown visualization
+155	Marker size
+156	Matches
+157	Math
+158	Max
+159	Max Bucket
+160	Max bars
+161	Max buckets exceeded: {bucketCount} of {maxBuckets} allowed. 
+162	Max number of associated augmentations
+163	Max rows per page
+164	Max {field}
+165	Maximum buckets
+166	Maximum number of workspaces ({length}) reached
+167	Maximum tile map precision
+168	Maximum values of one or more series in a seriesList to each position, in each series, of the input seriesList
+169	May
+170	Median
+171	Median {field}
+172	Medium
+173	Metric
+174	Metric Aggregation
+175	Metric Aggregations
+176	Metric font size in points
+177	Metric missing {field}
+178	Metric visualization
+179	Metric: {metric}
+180	Metrics
+181	Metrics & axes
+182	Middle
+183	Min
+184	Min Bucket
+185	Min and Max do not filter the results, but rather extend the bounds of the result set.
+186	Min must exceed 0 when a log scale is selected.
+187	Min should be less than Max.
+188	Min should be less than or equal to Max.
+189	Min value
+190	Min {field}
+191	Minimum interval
+192	Minimum values of one or more series in a seriesList to each position, in each series, of the input seriesList
+193	Miscellaneous functions: {operators}
+194	Missing Data Source
+195	Missing Series component for panel type: {panelType}
+196	Missing data source: {ds}
+197	Missing panel config for “{modelType}”
+198	Missing references.
+199	Mode
+200	Mode:
+201	Model
+202	Model, predict, and detect.
+203	Modify columns when changing index patterns
+204	Modify priority by dragging
+205	Modifying objects is for advanced users only. Object properties are not validated and invalid objects could cause errors, data loss, or worse. Unless someone with intimate knowledge of the code told you to be in here, you probably shouldn’t be.
+206	Moment.js format pattern (Default: {defaultPattern})
+207	Mon
+208	Monitor and explore your data using dynamic data visualization tools.
+209	Month to date
+210	More
+211	Move control down
+212	Move control up
+213	Moving Average
+214	Moving Avg
+215	Multiple
+216	Multiple type field
+217	Multiplicative
+218	Multiselect
+219	Must be a multiple of configuration interval: {interval}
+220	Must be a number
+221	Must be between {min} and {max}
+222	Must between 1 and 10000
+223	Must specify a season length and a sample size >= 2
+224	My workspaces
+225	Name

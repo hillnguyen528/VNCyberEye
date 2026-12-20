@@ -1,0 +1,137 @@
+1	Set up the Agent with Script Tags
+2	Add this to the VERY top of the first file loaded in your app
+3	Use if APM Server requires a token
+4	Override service name from package.json
+5	Set custom APM Server URL (default: {defaultApmServerUrl})
+6	See [the documentation]({documentationLink}) for advanced usage, including how to use with \n[Babel/ES Modules]({babelEsModulesLink}).
+7	Agents are libraries that run inside of your application process. \nAPM services are created programmatically based on the `serviceName`. \nThis agent supports a variety of frameworks but can also be used with your custom stack.
+8	Configure the agent
+9	Install the APM agent
+10	required
+11	For Rack or a compatible framework (e.g. Sinatra), include the middleware in your app and start the agent.
+12	Defaults to the name of your Rack app's class.
+13	Set custom APM Server URL (default: {defaultServerUrl})
+14	Set service name - allowed characters: a-z, A-Z, 0-9, -, _ and space
+15	Use if APM Server requires a token
+16	See the [documentation]({documentationLink}) for configuration options and advanced usage.\n\n
+17	Create config file
+18	Configure the agent
+19	Install the APM agent
+20	See the [documentation]({documentationLink}) for configuration options and advanced usage.\n\n
+21	APM is automatically started when your app boots. Configure the agent, by creating the config file {configFile}
+22	Configure the agent
+23	Install the APM agent
+24	APM dashboard
+25	Application Performance Monitoring (APM) collects in-depth \nperformance metrics and errors from inside your application. \nIt allows you to monitor the performance of thousands of applications in real time. \n[Learn more]({learnMoreLink}).
+26	An APM index pattern is required for some features in the APM UI.
+27	Start APM Server
+28	Note: If script execution is disabled on your system, \nyou need to set the execution policy for the current session \nto allow the script to run. For example: {command}.
+29	1. Download the APM Server Windows zip file from the \n[Download page]({downloadPageLink}).\n2. Extract the contents of \nthe zip file into {zipFileExtractFolder}.\n3. Rename the {apmServerDirectory} \ndirectory to `APM-Server`.\n4. Open a PowerShell prompt as an Administrator \n(right-click the PowerShell icon and select \n**Run As Administrator**). If you are running Windows XP, you might need to download and install \nPowerShell.\n5. From the PowerShell prompt, run the following commands to install APM Server as a Windows service:
+30	Audit logs let you track user access to your OpenSearch cluster and are useful for compliance purposes.
+31	Configure the output location and storage types in {opensearchCode}. The default storage location is {internalOpenSearchCode}, which stores the logs in an index on this cluster.
+32	Maps values to specified colors within visualizations
+33	Color mapping
+34	Blues
+35	Green to Red
+36	Greens
+37	Greys
+38	Reds
+39	Yellow to Red
+40	Each range should be greater than previous.
+41	Color schema
+42	Individual colors can be changed in the legend.
+43	Reset colors
+44	Reverse schema
+45	Values must be on or between {min} and {max}
+46	Legend position
+47	Show tooltip
+48	The file could not be processed due to error: "{error}"
+49	The selected file is not valid. Please select a valid JSON file.
+50	Import
+51	Import queries
+52	Select a file to import
+53	method
+54	Console
+55	Request copied as cURL
+56	Interact with the OpenSearch API
+57	Dev Tools Console editor example
+58	Auto indent current request
+59	Close auto-complete menu
+60	Collapse all scopes but the current one. Expand by adding a shift.
+61	Collapse/expand current scope.
+62	Jump to the previous/next request start or end.
+63	Open Auto complete (even if not typing)
+64	Open documentation for current request
+65	Select the currently selected or the top most term in auto-complete menu
+66	Submit request
+67	Switch focus to auto-complete menu. Use arrows to further select a term
+68	Keyboard commands
+69	Help
+70	You can type one or more requests in the white editor. Console understands requests in a compact format:
+71	Request format
+72	Apply
+73	Clear
+74	Close
+75	Request: {historyItem}
+76	No history available
+77	History
+78	History of sent requests
+79	Sorry, there was an error
+80	Cancel
+81	Import
+82	Import options
+83	Import options
+84	Overwrite existing queries
+85	Dev Tools Console
+86	Reload Console
+87	Try reloading to get the latest data.
+88	Cannot load Console
+89	Could not save request to history.
+90	No request selected. Select a request by placing the cursor inside it.
+91	Unknown Request Error
+92	Dev Tools Console output
+93	Are you sure you want to overwrite the existing queries? This action cannot be undone. All existing queries will be deleted and replaced with the imported queries. If you are unsure, please choose the "{option}" option instead
+94	Overwrite
+95	Overwrite
+96	Confirm Overwrite
+97	Console
+98	Request in progress
+99	Auto indent
+100	Copy as cURL
+101	Open documentation
+102	Request options
+103	Time Elapsed
+104	Select a data source
+105	Autocomplete
+106	Cancel
+107	Fields
+108	Font Size
+109	Templates
+110	JSON syntax
+111	Console Settings
+112	Automatically refresh autocomplete suggestions
+113	Refresh autocomplete suggestions
+114	Console refreshes autocomplete suggestions by querying OpenSearch. Automatic refreshes may be an issue if you have a large cluster or if you have network limitations.
+115	Refreshing autocomplete suggestions
+116	Save
+117	Templates
+118	Use triple quotes in output pane
+119	Wrap long lines
+120	Export
+121	Export
+122	Help
+123	Help
+124	History
+125	History
+126	Import query
+127	Import
+128	Import
+129	Settings
+130	Settings
+131	Console settings
+132	Dismiss
+133	Welcome to Console
+134	The Console UI is split into two panes: an editor pane (left) and a response pane (right). Use the editor to type requests and submit them to OpenSearch. The results will be displayed in the response pane on the right side.
+135	Quick intro to the UI
+136	You can paste requests in cURL format and they will be translated to the Console syntax.
+137	Study the keyboard shortcuts under the Help button. Good stuff in there!

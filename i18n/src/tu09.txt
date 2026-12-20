@@ -1,0 +1,86 @@
+1	Đã đổi mức truy cập thành {level} cho {num} cộng tác viên{pluralSuffix, select, true {} other {}}.
+2	Phản hồi thiếu khóa aggregations, hãy kiểm tra quyền của request này.
+3	Thuật toán dùng để khớp chuỗi với đích. Một trong: {fitFunctions}
+4	Thuật toán dùng để tạo đường xu hướng. Một trong: {validRegressions}
+5	Màu nền của biểu tượng đại diện workspace.
+6	Khung vẽ đang trống. Hãy thêm phép gộp trước khi lưu.
+7	Các thay đổi của biểu đồ này chưa được áp dụng.
+8	Các thay đổi sẽ được tự áp dụng.
+9	Trường đã chọn không có phép gộp nào tương thích.
+10	Khung chứa quá nhỏ để hiện cả đám mây. Một số thẻ có thể bị cắt hoặc bỏ qua.
+11	Dữ liệu bạn đang xem có thể chưa đầy đủ hoặc sai.
+12	Phần tử không cung cấp dữ liệu nào.
+13	Phần tử chưa ghi nhận request nào.
+14	Giá trị của trường
+15	Không xử lý được tệp.
+16	Đang dùng các ngôn ngữ sắp ngừng hỗ trợ sau: {deprecatedLangsInUse}. Hỗ trợ cho chúng sẽ bị bỏ trong phiên bản chính tiếp theo của OpenSearch Dashboards và OpenSearch. Hãy chuyển trường scripted sang {link} để tránh sự cố.
+17	Có thể dùng các biến sau trong Markdown bằng cú pháp Handlebar (mustache). {handlebarLink} về các biểu thức có sẵn.
+18	Không sao chép được các {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}} sau vì một số nguồn dữ liệu chúng dùng chưa liên kết với {targetWorkspaceDataSourceLink}.
+19	Các {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}} sau dùng index pattern không tồn tại. Hãy chọn index pattern muốn liên kết lại. Có thể tạo index pattern mới nếu cần.
+20	Các {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}} sau dùng index pattern không tồn tại. Hãy chọn index pattern muốn liên kết lại. Bạn có thể {indexPatternLink} nếu cần.
+21	Cỡ chữ (pixel)
+22	Độ đậm chữ. Ví dụ {list}, hoặc {end}.
+23	URL đã định dạng
+24	Hàm dùng để định dạng nhãn trục y. Một trong: {formatters}
+25	Tên index không được chứa khoảng trắng.
+26	Tên index không được bắt đầu bằng dấu chấm (.).
+27	Tên index chứa {characterListLength, plural, one {ký tự} other {ký tự}} không hợp lệ { characterList }.
+28	Index pattern gắn với đối tượng này không còn tồn tại.
+29	Index pattern không được chứa khoảng trắng.
+30	Index pattern chứa {characterListLength, plural, one {ký tự} other {ký tự}} không hợp lệ { characterList }.
+31	Index pattern kết nối tới các index OpenSearch.
+32	Index pattern bạn nhập không khớp index nào. Bạn có thể khớp {indicesLength, plural, one {} other {một trong} } {strongIndices} dưới đây.
+33	Index pattern {indexPatternTitle} không có trường nào thuộc các kiểu tương thích sau: {fieldTypes}
+34	Index pattern {indexPatternTitle} không có trường nào gộp nhóm được.
+35	Mã chỉ số cần dùng. Bạn cần tra cứu trên {worldbankUrl}. 
+36	Các index khớp index pattern này không có trường thời gian nào.
+37	Đặc tả đầu vào dùng {schemaLibrary} {schemaVersion}, nhưng phiên bản {schemaLibrary} hiện tại là {libraryVersion}.
+38	Đã áp dụng các thay đổi mới nhất.
+39	Chiều cao dòng (pixel)
+40	Khoảng mới theo ký hiệu date math, ví dụ 1s là 1 giây. 1m, 5m, 1M, 1w, 1y, v.v.
+41	Số chữ số thập phân cho nhãn vạch trục y.
+42	Số chữ số giữ lại khi cắt mỗi giá trị
+43	Số tài liệu truy vấn trả về.
+44	Số thẻ đã bị cắt bớt để tránh vẽ quá lâu.
+45	Số thứ tự trục y để vẽ chuỗi này, ví dụ .yaxis(2) cho trục y thứ hai.
+46	Mã quandl cần vẽ. Có thể tìm trên quandl.com.
+47	Tài nguyên gần đây sẽ hiện ở đây.
+48	Request cho panel này thất bại
+49	Đối tượng đã lưu thiếu index pattern
+50	Tìm kiếm đã lưu gắn với đối tượng này không còn tồn tại.
+51	Giá trị duy nhất cần hiển thị; bạn cũng có thể truyền nhiều giá trị và chúng sẽ được nội suy đều trên khoảng thời gian.
+52	Kích thước cửa sổ "trượt" trên histogram.
+53	Bộ lọc nguồn không khớp trường nào đã biết.
+54	Màu chữ.
+55	Thời gian xử lý truy vấn. Không gồm thời gian gửi request hay phân tích nó trên trình duyệt.
+56	Thời gian request đi từ trình duyệt tới OpenSearch và quay lại. Không gồm thời gian request chờ trong hàng đợi trên trình duyệt.
+57	Trường title chứa từ wind hoặc windy.
+58	Tổng thời gian của request.
+59	Kiểu của trường này khác nhau giữa các index. Nhiều hàm phân tích không dùng được.
+60	Kiểu của trường này khác nhau giữa các index. Nhiều hàm phân tích không dùng được. Các index theo từng kiểu như sau:
+61	Giá trị chưa mã hóa
+62	Mục đích sử dụng xác định tập tính năng có trong workspace. Sau này chỉ có thể đổi sang mục đích có nhiều tính năng hơn hiện tại.
+63	Giá trị phải nằm trong khoảng {min} đến {max}.
+64	Giá trị gán cho điểm nếu so sánh sai. Nếu truyền seriesList thì dùng chuỗi đầu tiên
+65	Giá trị gán cho điểm nếu so sánh đúng. Nếu truyền seriesList thì dùng chuỗi đầu tiên
+66	Giá trị để so sánh với điểm. Nếu truyền seriesList thì dùng chuỗi đầu tiên
+67	Bản đồ vector {name} không khả dụng. Hãy kiểm tra cấu hình CORS của máy chủ cho phép request từ OpenSearch Dashboards trên máy này.
+68	Phiên bản WMS máy chủ hỗ trợ.
+69	Khung nhìn bạn muốn truy cập không tồn tại. Hãy kiểm tra URL và thử lại.
+70	Không tìm thấy workspace bạn muốn truy cập. Hãy quay về trang chủ và thử lại.
+71	Không lấy được danh sách {entityName}: {message}.
+72	Phép gộp {modelType} hiện chưa được hỗ trợ.
+73	Phép gộp {modelType} không còn được hỗ trợ.
+74	Có một số giới hạn khi dùng biểu thức Lucene:
+75	Chưa có workspace nào để hiển thị. Hãy tạo workspace để bắt đầu.
+76	Có quá nhiều chuỗi ({nr}). Giới hạn đã cấu hình là {max}.
+77	Đối tượng đã lưu này có vấn đề
+78	Còn có biến đặc biệt tên {all} để truy cập toàn bộ cây dữ liệu. Hữu ích khi tạo danh sách từ dữ liệu của phép nhóm:
+79	Mỗi request chỉ nên có một chuỗi.
+80	Đã xảy ra lỗi khi tạo báo cáo này.
+81	Đã có index pattern tên {query}
+82	Script của bạn có lỗi
+83	Đây là {sampleSize} tài liệu đầu tiên khớp tìm kiếm, hãy thu hẹp tìm kiếm để xem các tài liệu khác.
+84	Có thể dùng các trường này trong thanh bộ lọc
+85	Có thể dùng các trường này trong phép gộp của biểu đồ
+86	Các bộ dữ liệu mẫu này giúp khám phá dashboard, biểu đồ và tính năng mà không cần nạp dữ liệu riêng.

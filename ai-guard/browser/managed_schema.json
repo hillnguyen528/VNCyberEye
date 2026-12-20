@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "gatewayUrl": {
+      "title": "Địa chỉ CyberEye-aiguard Gateway",
+      "description": "Ví dụ https://aigw.example.com:8443",
+      "type": "string"
+    },
+    "apiKey": {
+      "title": "Khoá gateway của người dùng (vce-…)",
+      "description": "Cấp bằng: cybereye-aiguard gateway-key -user TÊN -dept PHÒNG",
+      "type": "string"
+    }
+  }
+}

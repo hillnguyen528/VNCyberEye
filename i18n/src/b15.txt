@@ -1,0 +1,144 @@
+1	Ensure that each of these term matches a shape on that shape's join field: {mismatches}
+2	Unable to show {mismatchesLength} {oneMismatch, plural, one {result} other {results}} on map
+3	Error loading report definition details.
+4	Error generating report definitions table.
+5	Error generating reports table.
+6	Objects listing limit
+7	Objects per page
+8	Cancel
+9	Overwrite
+10	Are you sure you want to overwrite {title}?
+11	Overwrite
+12	Save {name}
+13	A {name} with the title '{title}' already exists. Would you like to save anyway?
+14	Types
+15	Search…
+16	Ascending
+17	Best match
+18	Sort
+19	Descending
+20	Overwrite confirmation was rejected
+21	Save with duplicate title confirmation was rejected
+22	Cancel
+23	Description
+24	Saving '{title}' creates a duplicate title.
+25	This {objectType} already exists
+26	Save as new {objectType}
+27	Save
+28	Save {objectType}
+29	Title
+30	Add
+31	{originVerb} to {origin} after saving
+32	Return
+33	Save and return
+34	Manage and share your global assets.
+35	Assets
+36	Edit {savedObjectType}
+37	Edit {savedObjectType}
+38	Assets
+39	Close
+40	{copiedCount} Successful
+41	copied
+42	Copy remaining {itemsCount, plural, one {# {useUpdatedUX, select, true {asset} other {saved object}}}  other {# {useUpdatedUX, select, true {assets} other {saved objects}}}}
+43	{errorCount} Error copying file
+44	{errorMessage}
+45	{itemsCount, plural, one {# {useUpdatedUX, select, true {asset} other {saved object}}}  other {# {useUpdatedUX, select, true {assets} other {saved objects}}}} copied
+46	Copy {useUpdatedUX, select, true {assets} other {saved objects}} to {workspaceName}
+47	Delete '{title}'?
+48	This action permanently removes the object from OpenSearch Dashboards.
+49	Delete '{title}'?
+50	This action will delete the following assets:
+51	Off
+52	On
+53	{createdCount} new
+54	Created
+55	{errorCount} error
+56	{errorMessage}
+57	{importCount} {useUpdatedUX, select, true {assets} other {objects}} imported
+58	1 {useUpdatedUX, select, true {asset} other {object}} imported
+59	{overwrittenCount} overwritten
+60	Overwritten
+61	Overwrite
+62	Are you sure you want to overwrite '{title}'?
+63	Overwrite
+64	Saved objects
+65	Assets
+66	Import, export, and manage your saved searches, visualizations, and dashboards.
+67	Saved Objects
+68	Assets
+69	The following {useUpdatedUX, select, true {assets} other {saved objects}} use index patterns that do not exist. Please select the index patterns you'd like re-associated with them. You can create a new index pattern if necessary.
+70	Index Pattern Conflicts
+71	{targetWorkspace}
+72	The following {useUpdatedUX, select, true {assets} other {saved objects}} can not be copied, some of the data sources they use are not associated with {targetWorkspaceDataSourceLink}.
+73	Missing data source: {ds}
+74	Missing Data Source
+75	Missing references.
+76	Unsupported object type
+77	Cancel
+78	Delete
+79	Deleting…
+80	ID
+81	Title
+82	Type
+83	Delete assets
+84	Unable to copy {useUpdatedUX, select, true {{errorCount, plural, one {# asset} other {# assets}}} other {{errorCount, plural, one {# saved object} other {# saved objects}}}}.
+85	Copy
+86	Cancel
+87	Copy the selected {useUpdatedUX, select, true {asset} other {object}} and any related {useUpdatedUX, select, true {assets} other {objects}} (recommended).
+88	Copy related {useUpdatedUX, select, true {assets} other {objects}}
+89	Target workspace
+90	Copy {objectCount, plural, =1 {{objectName}} other {# {useUpdatedUX, select, true {assets} other {objects}}}} to another workspace?
+91	Unable to generate export
+92	Your file is downloading in the background
+93	Your file is downloading in the background. 
+94	Cancel
+95	Export all
+96	Options
+97	Include related {useUpdatedUX, select, true {assets} other {objects}}
+98	Select which types to export
+99	Export {useUpdatedUX, select, true {{filteredItemCount, plural, one{# asset} other {# assets}}} other {{filteredItemCount, plural, one{# object} other {# objects}}}}
+100	Resolving conflicts…
+101	Retrying failed {useUpdatedUX, select, true {assets} other {objects}}…
+102	Ensure saved searches are linked properly…
+103	Saving conflicts…
+104	Sorry, there was an error
+105	Cancel
+106	Import
+107	Failed to import {failedImportCount} of {totalImportCount} {useUpdatedUX, select, true {assets} other {objects}}. Import failed
+108	{type} [id={id}] could not locate {refType} [id={refId}]
+109	Import failed
+110	{type} [id={id}] unsupported type
+111	The file could not be processed due to error: "{error}"
+112	The file could not be processed.
+113	Import
+114	Import {useUpdatedUX, select, true {assets} other {saved objects}}
+115	Confirm all changes
+116	Done
+117	No {useUpdatedUX, select, true {assets} other {objects}} imported
+118	Successfully imported {importCount} {useUpdatedUX, select, true {assets} other {objects}}.
+119	Import successful
+120	create a new index pattern
+121	The following {useUpdatedUX, select, true {assets} other {saved objects}} use index patterns that do not exist. Please select the index patterns you'd like re-associated with them. You can {indexPatternLink} if necessary.
+122	Index Pattern Conflicts
+123	{useUpdatedUX, select, true {Assets} other {Saved objects}} file format is invalid and cannot be imported.
+124	Use our updated export to generate NDJSON files, and you'll be all set.
+125	Support for JSON files is going away
+126	How many affected {useUpdatedUX, select, true {assets} other {objects}}
+127	How many affected {useUpdatedUX, select, true {assets} other {objects}}
+128	Count
+129	ID
+130	New index pattern
+131	Sample of affected {useUpdatedUX, select, true {assets} other {objects}}
+132	Sample of affected {useUpdatedUX, select, true {assets} other {objects}}
+133	Select file
+134	Copy all assets to...
+135	Copy all objects to...
+136	Export all assets
+137	Export all objects
+138	Import
+139	Refresh
+140	Saved Objects
+141	Manage and share your saved objects. To edit the underlying data of an object, go to its associated application.
+142	Conflict management
+143	Check if {useUpdatedUX, select, true {assets} other {objects}} were previously copied or imported.
+144	Check for existing {useUpdatedUX, select, true {assets} other {objects}}

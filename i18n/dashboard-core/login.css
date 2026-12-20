@@ -1,0 +1,23 @@
+
+/* ===== VNCyberEye: trang đăng nhập (ghi đè giao diện Wazuh; ghép bởi i18n/dashboard_core.py) ===== */
+.wz-login { background: #050E1C url("./wazuh_login_bg.svg") center / cover no-repeat !important; min-height: 100vh; }
+.wz-login .login-wrapper { width: 380px !important; margin: 0 auto !important; top: 0 !important; padding: 20vh 0 0 !important; }
+.wz-login .login-wrapper > .euiImage { width: 290px; margin: 0 auto 32px; }
+/* tiêu đề/phụ đề để trống → ẩn luôn khoảng trống của chúng */
+.wz-login .login-wrapper > .euiText:not(:has(#error)), .wz-login .login-wrapper > .euiSpacer { display: none; }
+.wz-login .login-wrapper > .euiForm { background: #fff !important; border: 0 !important; border-radius: 12px !important;
+  padding: 28px !important; box-shadow: 0 24px 56px -16px rgba(0, 0, 0, .6) !important; text-align: left; }
+.wz-login .euiForm .euiFormRow + .euiFormRow { margin-top: 14px !important; }
+.wz-login .euiFormControlLayout--compressed { height: 42px !important; border-radius: 8px; }
+.wz-login .euiFormControlLayout--compressed .euiFormControlLayout__childrenWrapper { height: 100% !important; }
+.wz-login .euiFormControlLayout--compressed .euiFieldText,
+.wz-login .euiFormControlLayout--compressed .euiFieldPassword { height: 42px !important; border-radius: 8px; font-size: 14px; }
+.wz-login .euiFormControlLayout--group .euiFieldPassword { border-radius: 8px 0 0 8px; }
+.wz-login .euiFormControlLayout__append { height: 42px !important; border-radius: 0 8px 8px 0; }
+.wz-login .btn-login { height: 42px !important; margin-top: 6px; border-radius: 8px !important; font-weight: 600; font-size: 14px;
+  background-color: #0A6CFF !important; border-color: #0A6CFF !important; }
+.wz-login .btn-login:hover { background-color: #0058D6 !important; border-color: #0058D6 !important; }
+.wz-login::after { content: "© 2026 VNCyberEye"; position: fixed; left: 0; right: 0; bottom: 20px; text-align: center;
+  font-size: 12px; letter-spacing: .3px; color: rgba(190, 210, 235, .45); }
+.wz-login #error { margin-top: 14px; font-size: 13px; }
+.wz-login #error b { font-weight: 500; }

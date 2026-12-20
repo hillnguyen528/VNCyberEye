@@ -1,0 +1,171 @@
+1	Không hiện được {mismatchesLength} {oneMismatch, plural, one {kết quả} other {kết quả}} trên bản đồ
+2	Không gỡ được bộ dữ liệu mẫu: {name}
+3	Không kiểm tra được trạng thái tập dữ liệu, lỗi: {statusMsg}
+4	Gạch chân chữ?
+5	Biểu thức Vega không mong đợi: {reason}
+6	Trạng thái kiểm tra không mong đợi {statusCheckState}
+7	Giá trị không mong đợi cho cấu hình {configurationName}
+8	Kiểu hướng dẫn chưa được xử lý {visibleInstructions}
+9	Số giá trị duy nhất
+10	Số giá trị duy nhất của {field}
+11	Đơn vị (1s, 1m, v.v.)
+12	Không rõ
+13	Đối số không xác định cho {functionName}: {argumentName}
+14	Khoảng không xác định
+15	Toán tử không xác định
+16	Giá trị {unitParamName} không xác định. Phải là một trong: [{unitParamValues}]
+17	Đã bỏ liên kết với tìm kiếm đã lưu '{searchTitle}'
+18	Request chưa đặt tên #{index}
+19	Định dạng không nhận diện được {formatType}
+20	Giá trị {controlsLocationParam} không nhận diện được. Cần một trong [{locToDirMap}]
+21	Giá trị {dirParam} không nhận diện được. Cần một trong [{expectedValues}]
+22	Thay đổi chưa lưu
+23	Đã chọn ngôn ngữ không được hỗ trợ
+24	Loại đối tượng không được hỗ trợ
+25	Cập nhật bộ lọc OpenSearch Dashboards mỗi khi thay đổi
+26	Cập nhật access key và secret key cho đúng thông tin AWS để truy cập endpoint.
+27	Cập nhật mật khẩu cho đúng để truy cập endpoint.
+28	Cập nhật tùy chọn theo dữ liệu người dùng nhập
+29	Cập nhật thông tin AWS đã lưu
+30	Cập nhật mật khẩu đã lưu
+31	Hãy cập nhật các thay đổi phép gộp chưa áp dụng trước khi lưu.
+32	Đã cập nhật workspace
+33	Đã cập nhật
+34	Đã cập nhật access key
+35	Đã cập nhật mật khẩu
+36	Đã cập nhật secret key
+37	Cập nhật ngữ cảnh chung của opensearch dashboards
+38	Cập nhật ngữ cảnh chung của OpenSearch Dashboards.
+39	Cập nhật nguồn dữ liệu thất bại với một số lỗi.
+40	Cập nhật mật khẩu đã lưu thất bại với một số lỗi.
+41	Cận trên
+42	Giá trị trên phải lớn hơn hoặc bằng giá trị dưới
+43	{label} trên
+44	Mẫu URL
+45	Dùng trang chủ mới
+46	Dùng máy chủ ô bản đồ tuân thủ WMS. Chỉ dành cho người dùng nâng cao.
+47	Đặt tên workspace duy nhất. Ký tự hợp lệ: a-z, A-Z, 0-9, (), [], _ (gạch dưới), - (gạch ngang) và khoảng trắng.
+48	Đặt tên workspace duy nhất. Ký tự hợp lệ: a-z, A-Z, 0-9, (), [], _ (gạch dưới), - (gạch ngang) và khoảng trắng. Bạn cũng có thể chọn màu cho biểu tượng workspace.
+49	Dùng dấu sao (*) để khớp nhiều index. Không được dùng khoảng trắng và các ký tự , /, ?, ", <, >, |.
+50	Dùng dấu sao ({asterisk}) để khớp nhiều index.
+51	Tự chịu rủi ro: đặt thuộc tính tùy ý cho chuỗi. Ví dụ {example}
+52	Dùng khoảng tự động
+53	Mục đích sử dụng
+54	Mục đích sử dụng và tính năng
+55	Bắt buộc chọn mục đích sử dụng.
+56	Mục đích sử dụng:
+57	Mục đích sử dụng
+58	Tô màu cho
+59	Dùng khoảng tùy chỉnh
+60	Dùng nguồn dữ liệu mặc định
+61	Dùng kết nối nguồn dữ liệu bên ngoài
+62	Dùng ngôn ngữ tự nhiên để khám phá dữ liệu với
+63	Dùng chức năng xuất mới để tạo tệp NDJSON là xong.
+64	Dùng console để thiết lập và xử lý sự cố môi trường OpenSearch bằng REST API.
+65	Dùng tùy chọn này để tạo một hoặc nhiều bản sao của {useUpdatedUX, select, true {tài nguyên} other {đối tượng}}.
+66	Dùng bộ lọc thời gian
+67	Người dùng
+68	Người dùng #{value}
+69	ID người dùng
+70	Tên đăng nhập
+71	Tên đăng nhập và mật khẩu
+72	Tên đăng nhập để kết nối nguồn dữ liệu
+73	Khi dùng {urlObject} cần có đối tượng con {subObjectName}
+74	Với tìm kiếm vector ngữ nghĩa, bạn có thể tìm tài liệu tương tự truy vấn trong không gian vector. Với khả năng neural search của OpenSearch, bạn chỉ định mô hình embedding, OpenSearch lo phần vận hành phức tạp.
+75	Thường là image/png hoặc image/jpeg. Dùng png nếu máy chủ trả về lớp trong suốt.
+76	Ký tự hợp lệ: a-z, A-Z, 0-9, (), [], _ (gạch dưới), - (gạch ngang) và khoảng trắng.
+77	Vị trí hợp lệ: {validPositions}
+78	Ký hiệu hợp lệ: {validSymbols}
+79	Số giá trị
+80	Trục giá trị
+81	Giá trị cho khóa không xác định
+82	Giá trị không theo thứ tự tăng dần.
+83	Giá trị:
+84	Các giá trị không thuộc top N được gộp vào nhóm này.
+85	Tên biến
+86	Biến
+87	Biến là các khóa trong đối tượng {params}, tức {paramsName}. Để lấy khoảng của nhóm (mili giây) dùng {paramsInterval}.
+88	Phương sai
+89	Bản đồ vector
+90	Gỡ lỗi Vega
+91	Tài liệu Vega
+92	Tùy chọn trình soạn Vega
+93	Lỗi Vega
+94	Trợ giúp Vega
+95	Biểu đồ Vega
+96	Tài liệu Vega-Lite
+97	Dọc
+98	Cột dọc
+99	Căn dọc:
+100	Xem
+101	Xem tài nguyên
+102	Xem sự kiện
+103	Thu gọn
+104	Xem thêm
+105	Xem tất cả
+106	Xem tất cả trên OpenSearch.org
+107	Xem mọi workspace
+108	Xem danh mục ứng dụng
+109	Xem các nguồn dữ liệu liên kết với {name}.
+110	Xem dữ liệu
+111	Xem các trường đã xuất
+112	Không tìm thấy khung nhìn
+113	Xem báo cáo
+114	Xem dữ liệu đằng sau biểu đồ
+115	Xem quan hệ giữa đối tượng đã lưu này và các đối tượng khác
+116	Xem các request đã thu thập dữ liệu
+117	Xem tìm kiếm này trong Discover
+118	Xem {datasetName}
+119	Xem {title}
+120	Khung nhìn: {viewName}
+121	Đã xem
+122	Đã xem {timeLabel}
+123	Biểu đồ Vislib
+124	Biểu đồ
+125	Biểu đồ kiểu {chartType} nhúng trong ứng dụng {originatingApp}
+126	Ứng dụng Visualize không nhận ra đường dẫn: {route}.
+127	Trực quan hóa trường
+128	Ghi nguồn WMS
+129	Định dạng WMS
+130	WMS là {wmsLink} cho dịch vụ ảnh bản đồ.
+131	Lớp WMS
+132	Máy chủ bản đồ WMS
+133	Style WMS
+134	URL WMS
+135	Phiên bản WMS
+136	Muốn tìm hiểu thêm?
+137	Nên chia sẻ URL snapshot rút gọn để tương thích tối đa. Internet Explorer giới hạn độ dài URL, và một số trình phân tích wiki/markup không xử lý tốt URL snapshot đầy đủ, còn URL rút gọn thì dùng tốt.
+138	T4
+139	Thứ Tư
+140	Chào mừng đến Quản lý Dashboards
+141	Chào mừng đến với OpenSearch
+142	Có gì mới
+143	Có gì mới
+144	Có gì mới ở OpenSearch
+145	Khi bộ lọc OpenSearch Dashboards được áp dụng. Có thể là một giá trị hoặc bộ lọc khoảng.
+146	Khi hoàn tất mọi bước, bạn đã sẵn sàng khám phá dữ liệu.
+147	Khi bật, gộp chung mọi nhóm thiếu trường
+148	Vị trí bắt đầu tính từ đầu hoặc cuối. Ví dụ -10 sẽ bắt đầu tính từ 10 điểm trước cuối, còn 10 sẽ bắt đầu từ điểm thứ 10.
+149	Vị trí dừng tính từ đầu hoặc cuối. Ví dụ -10 sẽ dừng ở 10 điểm trước cuối, còn 10 sẽ dừng ở điểm thứ 10.
+150	Phần nào của số liệu được tô màu
+151	Ai có quyền truy cập workspace
+152	Chiều rộng
+153	Độ rộng cột (pixel)
+154	Gợn sóng
+155	Kích thước cửa sổ
+156	Cửa sổ luôn phải lớn ít nhất gấp đôi chu kỳ
+157	Làm việc với index
+158	Workspace
+159	Chi tiết workspace
+160	Đã sao chép ID workspace
+161	Chữ cái đầu workspace
+162	Quyền truy cập workspace
+163	Tài nguyên workspace
+164	Cộng tác viên workspace gồm người dùng và nhóm người dùng được cấp quyền truy cập và tương tác với workspace. Cộng tác viên có thể có quyền chỉ đọc, đọc và ghi, hoặc quản trị. Mức truy cập được xác định theo quyền riêng của từng người, quyền của nhóm họ thuộc và mức riêng tư của workspace. Quyền ít hạn chế nhất sẽ được ưu tiên.
+165	Mô tả workspace
+166	Chi tiết workspace
+167	Màu biểu tượng workspace
+168	Index pattern của workspace
+169	Tên workspace
+170	Tổng quan workspace
+171	Quyền riêng tư workspace

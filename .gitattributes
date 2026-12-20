@@ -1,0 +1,8 @@
+# Bundle Wazuh đã vá: mã sinh ra, không diff/merge
+i18n/bundles/** -diff linguist-generated=true
+*.br binary
+*.gz binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary

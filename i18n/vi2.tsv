@@ -1,0 +1,170 @@
+data.queryControls.languageToggle	Đổi ngôn ngữ
+data.saved_query.copy_query_aria_label	Sao chép truy vấn gần đây
+data.saved_query.view_more_label	{viewMoreLabel}
+data.saved_query_management.open_query_item_label	Mở truy vấn
+data.saved_query_management.save_query_item_label	Lưu truy vấn
+discover.bucketIntervalTooltip.tooLargeBucketsText	nhóm quá lớn
+discover.bucketIntervalTooltip.tooManyBucketsText	quá nhiều nhóm
+discover.canvas.discoverOptionsButtonLabel	Tùy chọn Discover
+discover.context.breadcrumb	Ngữ cảnh của #{docId}
+discover.context.failedToLoadAnchorDocumentErrorDescription	Không tải được tài liệu gốc.
+discover.context.loadButtonLabel	Tải
+discover.context.newerDocumentsAriaLabel	Số tài liệu mới hơn
+discover.context.newerDocumentsDescription	tài liệu mới hơn
+discover.context.newerDocumentsWarning	Chỉ tìm thấy {docCount} tài liệu mới hơn tài liệu gốc.
+discover.context.newerDocumentsWarningZero	Không có tài liệu nào mới hơn tài liệu gốc.
+discover.context.olderDocumentsAriaLabel	Số tài liệu cũ hơn
+discover.context.olderDocumentsDescription	tài liệu cũ hơn
+discover.context.olderDocumentsWarning	Chỉ tìm thấy {docCount} tài liệu cũ hơn tài liệu gốc.
+discover.context.olderDocumentsWarningZero	Không có tài liệu nào cũ hơn tài liệu gốc.
+discover.context.unableToLoadAnchorDocumentDescription	Không lấy được tài liệu gốc
+discover.context.unableToLoadDocumentDescription	Không lấy được toàn bộ tài liệu
+discover.context.unableToLoadSurroundingDocumentDescription	Không lấy được các tài liệu xung quanh
+discover.defaultTable.docTableExpandToggleColumnLabel	Mở/đóng chi tiết dòng
+discover.defaultTable.docTableHeaderLabel	Cột bảng Discover: {name}
+discover.doc.couldNotFindDocumentsDescription	Không có tài liệu nào khớp ID này.
+discover.doc.failedToExecuteQueryDescription	Không chạy được tìm kiếm
+discover.doc.failedToLocateDocumentDescription	Không tìm thấy tài liệu
+discover.doc.failedToLocateIndexPattern	Không có index pattern nào khớp ID {indexPatternId}
+discover.doc.loadingDescription	Đang tải…
+discover.doc.somethingWentWrongDescription	Thiếu {indexName}.
+discover.doc.somethingWentWrongDescriptionAddon	Hãy kiểm tra index có tồn tại.
+discover.docTable.limitedSearchResultLabel	Giới hạn {sampleSize} kết quả. Hãy thu hẹp tìm kiếm.
+discover.docTable.pagerControl.pagesCountLabel	{startItem}–{endItem} / {totalItems}
+discover.docTable.tableHeader.moveColumnLeftButtonAriaLabel	Chuyển cột {columnName} sang trái
+discover.docTable.tableHeader.moveColumnLeftButtonTooltip	Chuyển cột sang trái
+discover.docTable.tableHeader.moveColumnRightButtonAriaLabel	Chuyển cột {columnName} sang phải
+discover.docTable.tableHeader.moveColumnRightButtonTooltip	Chuyển cột sang phải
+discover.docTable.tableHeader.removeColumnButtonAriaLabel	Bỏ cột {columnName}
+discover.docTable.tableHeader.removeColumnButtonTooltip	Bỏ cột
+discover.docTable.tableHeader.sortByColumnAscendingAriaLabel	Sắp xếp {columnName} tăng dần
+discover.docTable.tableHeader.sortByColumnDescendingAriaLabel	Sắp xếp {columnName} giảm dần
+discover.docTable.tableHeader.sortByColumnUnsortedAriaLabel	Bỏ sắp xếp theo {columnName}
+discover.docTable.tableRow.viewSingleDocumentLinkText	Xem riêng tài liệu này
+discover.docTable.tableRow.viewSurroundingDocumentsLinkText	Xem các tài liệu xung quanh
+discover.docView.flyoutTitle	Chi tiết tài liệu
+discover.docViews.json.codeEditorAriaLabel	Xem JSON (chỉ đọc) của tài liệu OpenSearch
+discover.docViews.json.jsonTitle	JSON
+discover.docViews.table.fieldNamesBeginningWithUnderscoreUnsupportedAriaLabel	Cảnh báo
+discover.docViews.table.fieldNamesBeginningWithUnderscoreUnsupportedTooltip	Không hỗ trợ tên trường bắt đầu bằng {underscoreSign}
+discover.docViews.table.filterForFieldPresentButtonAriaLabel	Lọc tài liệu có trường này
+discover.docViews.table.filterForFieldPresentButtonTooltip	Lọc tài liệu có trường này
+discover.docViews.table.filterForValueButtonAriaLabel	Lọc theo giá trị
+discover.docViews.table.filterForValueButtonTooltip	Lọc theo giá trị
+discover.docViews.table.filterOutValueButtonAriaLabel	Loại trừ giá trị
+discover.docViews.table.filterOutValueButtonTooltip	Loại trừ giá trị
+discover.docViews.table.inspectAriaLabel	Xem chi tiết tài liệu
+discover.docViews.table.noCachedMappingForThisFieldAriaLabel	Cảnh báo
+discover.docViews.table.noCachedMappingForThisFieldTooltip	Trường này chưa có mapping lưu sẵn. Hãy làm mới danh sách trường ở Dashboards Management > Index Patterns
+discover.docViews.table.tableTitle	Bảng
+discover.docViews.table.toggleColumnInTableButtonAriaLabel	Thêm/bỏ cột trong bảng
+discover.docViews.table.toggleColumnInTableButtonTooltip	Thêm/bỏ cột trong bảng
+discover.docViews.table.toggleFieldDetails	Mở/đóng chi tiết trường
+discover.docViews.table.unableToFilterForPresenceOfMetaFieldsTooltip	Không lọc được theo sự tồn tại của trường meta
+discover.docViews.table.unableToFilterForPresenceOfScriptedFieldsTooltip	Không lọc được theo sự tồn tại của trường scripted
+discover.docViews.table.unindexedFieldsCanNotBeSearchedTooltip	Không tìm kiếm được trên trường chưa đánh chỉ mục
+discover.embeddable.inspectorRequestDataTitle	Dữ liệu
+discover.embeddable.inspectorRequestDescription	Yêu cầu này truy vấn OpenSearch để lấy dữ liệu cho tìm kiếm.
+discover.embeddable.search.displayName	tìm kiếm
+discover.emptyPrompt.body	Hãy chọn nguồn dữ liệu khác, mở rộng khoảng thời gian hoặc sửa truy vấn và bộ lọc.
+discover.emptyPrompt.sampleQueries.title	Truy vấn mẫu
+discover.emptyPrompt.savedQueries.title	Truy vấn đã lưu
+discover.emptyPrompt.title	Không có kết quả
+discover.fieldChooser.dataFrame.createIndexPattern	Tạo index pattern
+discover.fieldChooser.dataFrame.normalizeIndexPattern	Chuẩn hóa
+discover.fieldChooser.detailViews.emptyStringText	Chuỗi rỗng
+discover.fieldChooser.detailViews.existsText	Có trong
+discover.fieldChooser.detailViews.filterOutValueButton	Loại trừ giá trị
+discover.fieldChooser.detailViews.filterOutValueButtonAriaLabel	Loại trừ {field}: "{value}"
+discover.fieldChooser.detailViews.filterValueButton	Lọc theo giá trị
+discover.fieldChooser.detailViews.filterValueButtonAriaLabel	Lọc theo {field}: "{value}"
+discover.fieldChooser.detailViews.recordsText	bản ghi
+discover.fieldChooser.detailViews.visualizeLinkText	Trực quan hóa
+discover.fieldChooser.discoverField.addButtonAriaLabel	Thêm {field} vào bảng
+discover.fieldChooser.discoverField.addFieldTooltip	Thêm trường thành cột
+discover.fieldChooser.discoverField.fieldTopValuesLabel	5 giá trị phổ biến nhất
+discover.fieldChooser.discoverField.infoButtonAriaLabel	Xem tóm tắt {field}
+discover.fieldChooser.discoverField.removeButtonAriaLabel	Bỏ {field} khỏi bảng
+discover.fieldChooser.discoverField.removeFieldTooltip	Bỏ trường khỏi bảng
+discover.fieldChooser.discoverField.scriptedFieldsTakeLongExecuteDescription	Trường scripted có thể chạy lâu.
+discover.fieldChooser.fieldCalculator.analysisIsNotAvailableForGeoFieldsErrorMessage	Không phân tích được trường kiểu {fieldType}.
+discover.fieldChooser.fieldCalculator.analysisIsNotAvailableForObjectFieldsErrorMessage	Không phân tích được trường kiểu object.
+discover.fieldChooser.fieldCalculator.fieldIsNotPresentInDocumentsErrorMessage	Trường này có trong mapping nhưng không có trong {hitsLength} tài liệu đang hiển thị. Bạn vẫn có thể trực quan hóa hoặc tìm kiếm theo trường này.
+discover.fieldChooser.fieldFilterFacetButtonLabel	Lọc theo kiểu
+discover.fieldChooser.filter.aggregatableLabel	Gộp nhóm được
+discover.fieldChooser.filter.availableFieldsTitle	Các trường có sẵn
+discover.fieldChooser.filter.fieldSelectorLabel	Tùy chọn bộ lọc {id}
+discover.fieldChooser.filter.filterByTypeLabel	Lọc theo kiểu
+discover.fieldChooser.filter.hideMissingFieldsLabel	Ẩn trường không có dữ liệu
+discover.fieldChooser.filter.indexAndFieldsSectionAriaLabel	Index và các trường
+discover.fieldChooser.filter.popularTitle	Trường hay dùng
+discover.fieldChooser.filter.searchableLabel	Tìm kiếm được
+discover.fieldChooser.filter.selectedFieldsTitle	Trường đã chọn
+discover.fieldChooser.filter.typeLabel	Kiểu
+discover.fieldChooser.noIndexPatternSelectedErrorMessage	Chưa chỉ định index pattern.
+discover.fieldChooser.searchPlaceHolder	Tìm tên trường
+discover.fieldChooser.toggleFieldFilterButtonHideAriaLabel	Ẩn thiết lập lọc trường
+discover.fieldChooser.toggleFieldFilterButtonShowAriaLabel	Hiện thiết lập lọc trường
+discover.fieldLinkTooltip.agent	Xem chi tiết agent
+discover.fieldLinkTooltip.mitreTechnique	Mở MITRE ATT&CK - Intelligence để xem chi tiết kỹ thuật
+discover.fieldLinkTooltip.rule	Xem chi tiết rule
+discover.fieldLinkTooltip.vulnerabilityScannerReference	Mở tham chiếu CTI của lỗ hổng
+discover.fieldNameIcons.booleanAriaLabel	Trường logic
+discover.fieldNameIcons.conflictFieldAriaLabel	Trường xung đột kiểu
+discover.fieldNameIcons.dateFieldAriaLabel	Trường ngày giờ
+discover.fieldNameIcons.geoPointFieldAriaLabel	Trường tọa độ
+discover.fieldNameIcons.geoShapeFieldAriaLabel	Trường hình địa lý
+discover.fieldNameIcons.ipAddressFieldAriaLabel	Trường địa chỉ IP
+discover.fieldNameIcons.murmur3FieldAriaLabel	Trường Murmur3
+discover.fieldNameIcons.nestedFieldAriaLabel	Trường lồng nhau
+discover.fieldNameIcons.numberFieldAriaLabel	Trường số
+discover.fieldNameIcons.sourceFieldAriaLabel	Trường nguồn
+discover.fieldNameIcons.stringFieldAriaLabel	Trường chuỗi
+discover.fieldNameIcons.unknownFieldAriaLabel	Trường không rõ kiểu
+discover.filterForValue	Lọc theo giá trị
+discover.filterForValueLabel	Lọc theo giá trị: {value}
+discover.filterOutValue	Loại trừ giá trị
+discover.filterOutValueLabel	Loại trừ giá trị: {value}
+discover.histogram.collapse	Ẩn/hiện biểu đồ
+discover.histogram.partialData.bucketTooltipText	Khoảng thời gian đã chọn không bao trọn nhóm này, dữ liệu có thể chưa đầy đủ.
+discover.hitsPluralTitle	{hits, plural, one {kết quả} other {kết quả}}
+discover.localMenu.inspectTitle	Kiểm tra
+discover.localMenu.localMenu.newSearchTitle	Mới
+discover.localMenu.newSearchDescription	Tìm kiếm mới
+discover.localMenu.openInspectorForSearchDescription	Mở Inspector cho tìm kiếm
+discover.localMenu.openSavedSearchDescription	Mở tìm kiếm đã lưu
+discover.localMenu.openTitle	Mở
+discover.localMenu.saveSaveSearchDescription	Lưu tìm kiếm Discover để dùng trong biểu đồ và dashboard
+discover.localMenu.saveSearchDescription	Lưu tìm kiếm
+discover.localMenu.saveTitle	Lưu
+discover.localMenu.shareSearchDescription	Chia sẻ tìm kiếm
+discover.localMenu.shareTitle	Chia sẻ
+discover.noIndexPatterns.learnMoreAboutQueryLanguages	Tìm hiểu về ngôn ngữ truy vấn
+discover.noIndexPatterns.selectDataDescription	Chọn nguồn dữ liệu và ngôn ngữ truy vấn để chạy truy vấn. Có thể dùng danh sách dữ liệu hoặc bộ chọn dữ liệu nâng cao.
+discover.noIndexPatterns.selectDataTitle	Chọn dữ liệu
+discover.noResults.searchExamples.noResultsMatchSearchCriteriaTitle	Không có kết quả nào khớp điều kiện tìm kiếm
+discover.notifications.invalidTimeRangeText	Khoảng thời gian không hợp lệ. (từ: '{from}', đến: '{to}')
+discover.notifications.invalidTimeRangeTitle	Khoảng thời gian không hợp lệ
+discover.notifications.notSavedSearchTitle	Chưa lưu được tìm kiếm '{savedSearchTitle}'.
+discover.notifications.savedSearchTitle	Đã lưu tìm kiếm '{savedSearchTitle}'
+discover.reloadSavedSearchButton	Đặt lại tìm kiếm
+discover.removeColumn.label	Bỏ cột
+discover.savedSearch.newTitle	Tìm kiếm mới
+discover.savedSearch.savedObjectName	Tìm kiếm đã lưu
+discover.single.breadcrumb	{index}#{docId}
+discover.timechartHeader.timeIntervalSelect.ariaLabel	Khoảng thời gian
+discover.timechartHeader.timeIntervalSelect.per	mỗi
+discover.topNav.discoverInspectorButtonLabel	Mở Inspector cho tìm kiếm
+discover.topNav.discoverNewButtonLabel	Tìm kiếm mới
+discover.topNav.discoverOpenButtonLabel	Mở tìm kiếm đã lưu
+discover.topNav.discoverSaveButtonLabel	Lưu tìm kiếm
+discover.topNav.discoverShareButtonLabel	Chia sẻ tìm kiếm
+discover.topNav.openSearchPanel.manageSearchesButtonLabel	Quản lý tìm kiếm
+discover.topNav.openSearchPanel.noSearchesFoundDescription	Không có tìm kiếm nào khớp.
+discover.topNav.openSearchPanel.openSearchTitle	Mở tìm kiếm
+security.auditLogs.description	Cấu hình ghi nhật ký kiểm toán cho hoạt động truy cập hệ thống.
+security.authenticationAndAuthorization.description	Thiết lập trình tự xác thực và phân quyền.
+security.internalUsers.description	Định nghĩa người dùng để kiểm soát truy cập dữ liệu.
+security.permissions.description	Kiểm soát quyền truy cập từng hành động và nhóm hành động.
+security.roles.description	Tạo tập quyền với đặc quyền cụ thể.
+wazuh.dataSource.checking	Đang kiểm tra nguồn dữ liệu

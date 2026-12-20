@@ -1,0 +1,113 @@
+1	Advanced settings
+2	Read only
+3	Unable to save advanced settings
+4	Be careful in here, these settings are for very advanced users only. Tweaks you make here can break large portions of Wazuh dashboard. Some of these settings may be undocumented, unsupported or experimental. If a field has a default value, blanking the field will reset it to its default which may be unacceptable given other configuration directives. Deleting a custom setting will permanently remove it from Wazuh Dashboard's config.
+5	Caution: You can break stuff here
+6	Timeline
+7	Reporting
+8	Dashboard
+9	General
+10	Visualizations
+11	Search
+12	Security Solution
+13	Security Solution
+14	Notifications
+15	Discover
+16	VisBuilder
+17	Customize the appearance and behavior of OpenSearch Dashboards.
+18	Customize your OpenSearch Dashboards experience — change the date format, turn on dark mode, and more.
+19	Change {ariaName}
+20	Change image
+21	Invalid JSON syntax
+22	Custom setting
+23	Custom setting
+24	Default: {value}
+25	Default: {value}
+26	Click to view deprecation documentation for {settingName}.
+27	This setting is overridden by the OpenSearch Dashboards server and can not be changed.
+28	Image could not be saved
+29	Image is too large, maximum size is {maxSizeDescription}
+30	Invalid
+31	Off
+32	On
+33	Reset {ariaName} to default
+34	Reset to default
+35	Setting is currently not saved.
+36	Unsaved
+37	Cancel changes
+38	(clear search)
+39	(clear search)
+40	{unsavedCount} unsaved {unsavedCount, plural, one {setting} other {settings} }{hiddenCount, plural, =0 {} other {, # hidden} }
+41	No settings found {clearSearch}
+42	Reload page
+43	One or more settings require you to reload the page to take effect.
+44	Save changes
+45	Fix invalid settings before saving.
+46	Unable to save
+47	Search terms are hiding {settingsCount} settings {clearSearch}
+48	Application settings
+49	Settings
+50	Unable to parse query
+51	Search advanced settings
+52	Configure your personal preferences.
+53	User settings
+54	Advanced Settings results info
+55	There {optionLenght, plural, one {is # option} other {are # options}} in {sectionLenght, plural, one {# section} other {# sections}}
+56	You searched for {query}. There {optionLenght, plural, one {is # option} other {are # options}} in {sectionLenght, plural, one {# section} other {# sections}}
+57	Data successfully received from one or more agents
+58	No data has been received from agents yet
+59	Check agent status
+60	Agent status
+61	APM Agents
+62	Please make sure your APM Server is updated to 7.0 or higher. \n            You can also migrate your 6.x data with the migration assistant found in OpenSearch Dashboards's management section.
+63	You have correctly setup APM Server
+64	No APM Server detected. Please make sure it is running and you have updated to 7.0 or higher.
+65	Check APM Server status
+66	APM Server status
+67	APM Server
+68	Add the agent to the installed apps
+69	To send performance metrics, add our tracing middleware:
+70	Use if APM Server requires a token
+71	Set custom APM Server URL (default: {defaultApmServerUrl})
+72	Set required service name. Allowed characters:
+73	See the [documentation]({documentationLink}) for advanced usage.
+74	Agents are libraries that run inside of your application process. \nAPM services are created programmatically based on the `SERVICE_NAME`.
+75	Configure the agent
+76	Install the APM agent
+77	In case you don’t pass an `IConfiguration` instance to the agent (e.g. in case of non ASP.NET Core applications) \n      you can also configure the agent through environment variables. \n \n      See [the documentation]({documentationLink}) for advanced usage.
+78	Sample appsettings.json file:
+79	Passing an `IConfiguration` instance is optional and by doing so, the agent will read config settings through this \n      `IConfiguration` instance (e.g. from the `appsettings.json` file).
+80	Add the agent to the application
+81	Download the APM agent
+82	Download and unpack APM Server
+83	Looking for the 32-bit packages? See the [Download page]({downloadPageLink}).
+84	Looking for the 32-bit packages? See the [Download page]({downloadPageLink}).
+85	Edit the configuration
+86	Use if APM Server requires a token
+87	or configure to use ELASTIC_APM in your application's settings
+88	initialize using environment variables
+89	Set custom APM Server URL (default: {defaultApmServerUrl})
+90	Set required service name. Allowed characters:
+91	See the [documentation]({documentationLink}) for advanced usage.
+92	Agents are libraries that run inside of your application process. \nAPM services are created programmatically based on the `SERVICE_NAME`.
+93	Configure the agent
+94	Install the APM agent
+95	Initialize using environment variables:
+96	Set custom APM Server URL (default: {defaultApmServerUrl})
+97	If ELASTIC_APM_SERVICE_NAME is not specified, the executable name will be used.
+98	Use if APM Server requires a token
+99	Agents are libraries that run inside of your application process. \nAPM services are created programmatically based on the executable \nfile name, or the `ELASTIC_APM_SERVICE_NAME` environment variable.
+100	Configure the agent
+101	Install the APM agent
+102	See the [documentation]({documentationLink}) for a detailed \nguide to instrumenting Go source code.
+103	Instrument your application
+104	Collect in-depth performance metrics and errors from inside your applications.
+105	Download the APM agent
+106	See the [documentation]({documentationLink}) for configuration options and advanced \nusage.
+107	Start your application with the javaagent flag
+108	Enable Real User Monitoring support in APM Server
+109	Set custom APM Server URL (default: {defaultApmServerUrl})
+110	Set required service name (allowed characters: a-z, A-Z, 0-9, -, _, and space)
+111	Set service version (required for source map feature)
+112	Framework integrations, like React or Angular, have custom dependencies. \nSee the [integration documentation]({docLink}) for more information.
+113	Set up the Agent as a dependency

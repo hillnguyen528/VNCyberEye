@@ -1,0 +1,187 @@
+1	The canvas is empty. Add some aggregations before saving.
+2	Update unapplied aggregation changes before saving.
+3	Update unapplied aggregation changes before saving.
+4	New visualization
+5	Metric
+6	Split group
+7	Split rows
+8	Metric
+9	Split table in columns
+10	Split table in rows
+11	Save and return
+12	Finish editing visBuilder and return to the last app
+13	Save and return
+14	Save as
+15	Error on saving '{visTitle}'
+16	Saved '{visTitle}'
+17	Save
+18	Save Visualization
+19	Save
+20	Create visualizations using the new VisBuilder
+21	Drag a field to the configuration panel to generate a visualization.
+22	Add a field to start
+23	Advanced
+24	Disable aggregation
+25	Enable aggregation
+26	Aggregation has errors
+27	Modify priority by dragging
+28	Remove dimension
+29	Toggle {schema} editor
+30	Add
+31	Add {groupNameLabel}
+32	Add sub-{groupNameLabel}
+33	bucket
+34	metric
+35	"{schema}" aggs must run before all other buckets!
+36	Aggregation
+37	{aggTitle} help
+38	The index pattern {indexPatternTitle} does not have any aggregatable fields.
+39	Select an aggregation
+40	Sub aggregation
+41	Add a bucket with "Date Histogram" or "Histogram" aggregation.
+42	- agg not valid -
+43	The chosen field has no compatible aggregations.
+44	Aggregate with
+45	Choose a strategy for combining multiple hits or a multi-valued field into a single metric.
+46	Change precision on map zoom
+47	Columns
+48	Custom metric
+49	Acceptable date formats
+50	Add range
+51	Each range should have at least one valid date.
+52	From
+53	Remove the range of {from} to {to}
+54	To
+55	Metric: {metric}
+56	Change the ratio of the radius of the smallest point to the largest point.
+57	Dot size ratio
+58	Drop partial buckets
+59	Remove buckets that span time outside the time range so the histogram doesn't start and end with incomplete buckets.
+60	Min should be less than or equal to Max.
+61	Min should be less than or equal to Max.
+62	Min
+63	Extend bounds
+64	Min and Max do not filter the results, but rather extend the bounds of the result set.
+65	Field
+66	The index pattern {indexPatternTitle} does not contain any of the following compatible field types: {fieldTypes}
+67	Select a field
+68	Add filter
+69	Filter {index} label
+70	Filter {index}
+71	Label
+72	Remove this filter
+73	Toggle filter label
+74	Add value
+75	Add range
+76	CIDR mask: {mask}
+77	CIDR masks
+78	From/to
+79	IP range from: {value}
+80	IP range to: {value}
+81	Remove the CIDR mask value of {mask}
+82	Remove the CIDR mask default value
+83	Remove the range of {from} to {to}
+84	IP ranges
+85	JSON input
+86	Any JSON formatted properties you add here will be merged with the opensearch aggregation definition for this section. For example 'shard_size' on a terms aggregation.
+87	Auto
+88	Intervals will be selected automatically based on the available data. The maximum number of bars can never be greater than the Advanced Setting's {histogramMaxBars}
+89	Max bars
+90	Metric
+91	Bucket
+92	Metric
+93	Use auto interval
+94	Minimum interval
+95	Interval will be automatically scaled in the event that the provided value creates more buckets than specified by Advanced Setting's {histogramMaxBars}
+96	Enter an interval
+97	Add {unitName}
+98	Duplicate value.
+99	Enter a value
+100	Value is not in ascending order.
+101	The value should be in the range of {min} to {max}.
+102	Remove the rank value of {value}
+103	Only request data around map extent
+104	Apply geo_bounding_box filter aggregation to narrow the subject area to the map view box with collar
+105	Alphabetical
+106	Order by
+107	Order
+108	Group other values in separate bucket
+109	Values not in the top N are grouped in this bucket. 
+110	Show missing values
+111	Only works for fields of type "string". When enabled, include documents with missing 
+112	percent
+113	value
+114	Values
+115	Percents
+116	Place markers off grid (use geocentroid)
+117	Precision
+118	Add range
+119	From
+120	≥
+121	<
+122	Less than
+123	Less than
+124	Remove the range of {from} to {to}
+125	To
+126	Rows
+127	Scale metric values (deprecated)
+128	If you select a manual minimum interval and a larger interval will be used, enabling this will 
+129	Show empty buckets
+130	Show all buckets, not only the buckets with results
+131	Size
+132	Request top-K hits. Multiple hits will be combined via 'aggregate with'.
+133	Sort on
+134	Split chart by rows or columns.
+135	This interval creates buckets that are too large to show in the selected time range, so it has been scaled down.
+136	This interval creates too many buckets to show in the selected time range, so it has been scaled up.
+137	Invalid interval format.
+138	Minimum interval
+139	Currently scaled to {bucketDescription}
+140	Select an interval
+141	Select an option or create a custom value. Examples: 30s, 20m, 24h, 2d, 1w, 1M
+142	Use auto interval
+143	Must be a multiple of configuration interval: {interval}
+144	Must be a multiple of configuration interval: {interval}
+145	Last bucket aggregation must be "Date Histogram" or "Histogram" when using "{type}" metric aggregation.
+146	Auto apply editor changes
+147	Auto updates the visualization on every change.
+148	Auto apply is on
+149	Auto updates the visualization on every change.
+150	Toggle sidebar
+151	Discard
+152	Errors in the highlighted fields need to be resolved.
+153	Index pattern: {title}
+154	View this search in Discover
+155	Link to saved search. Click to learn more or break link.
+156	Subsequent modifications to this saved search are reflected in the visualization. To disable automatic updates, remove the link.
+157	Linked to saved search
+158	Saved search: {title}
+159	Remove link to saved search
+160	Data
+161	Options
+162	Update
+163	Opens links in new tab
+164	Markdown visualization
+165	Font settings.
+166	Opens links in new tab
+167	Create a document using markdown syntax
+168	Base font size in points
+169	Help
+170	Open links in new tab
+171	Data
+172	Options
+173	Background
+174	Background
+175	None
+176	Font settings.
+177	bucket dimension configuration
+178	Which part of metric to color
+179	Enabled color ranges.
+180	Color schema to use
+181	Custom text to show under the metric
+182	Metric visualization
+183	Shows labels under the metric values.
+184	bucket dimension configuration
+185	Shows metric in percentage mode. Requires colorRange to be set.
+186	Color as html hex code (#123456), html color (red, blue) or rgba value (rgba(255,255,255,1)).
+187	metric dimension configuration

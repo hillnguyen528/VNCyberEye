@@ -1,0 +1,13 @@
+name: Báo lỗi
+description: Có gì đó không chạy đúng
+labels: [bug]
+body:
+  - type: textarea
+    attributes: {label: Mô tả lỗi, description: Chuyện gì xảy ra và bạn mong đợi điều gì?}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Các bước tái hiện, placeholder: "1. ...\n2. ..."}
+  - type: input
+    attributes: {label: Phiên bản và cách cài, placeholder: "v1.0.0, ./setup.sh trên Ubuntu 24.04"}
+  - type: textarea
+    attributes: {label: Nhật ký liên quan, description: "Không dán nội dung .env, mật khẩu hay khoá bí mật.", render: text}

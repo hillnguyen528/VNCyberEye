@@ -1,0 +1,164 @@
+1	Add data sources that will be available in the workspace. If a selected data source has related Direct Query data sources, they will also be available in the workspace.
+2	Associate data sources
+3	Search
+4	Associate direct query data sources
+5	Associate OpenSearch data sources
+6	Cannot fetch direct query connections
+7	RELATED CONNECTIONS
+8	Actions
+9	Remove association
+10	Remove association
+11	Description
+12	Related connections
+13	Title
+14	Type
+15	Default workspace
+16	Set as default
+17	Delete workspace
+18	Default
+19	Details
+20	ID
+21	Last updated
+22	Any unsaved changes will be lost.
+23	Navigate away?
+24	Cannot update workspace
+25	Set as default
+26	Set as default
+27	Workspace details
+28	Use case
+29	Copy
+30	workspace name has already been used, try with a different name
+31	You are not in any workspace yet.
+32	Monitor and explore your data using dynamic data visualization tools.
+33	Explore data to uncover and discover insights.
+34	Gain deeper insights by visualizing and aggregating your data.
+35	Go back to homepage
+36	Something went wrong
+37	The workspace you are trying to access cannot be found. Please return to the homepage and try again.
+38	Discard changes
+39	{numberOfChanges} error(s)
+40	Save
+41	{numberOfChanges} Unsaved change(s)
+42	Continue editing
+43	This will discard all changes. Are you sure?
+44	Discard changes?
+45	{title} ({description})
+46	Edit
+47	Cancel
+48	Save changes
+49	Private to collaborators
+50	This will discard all changes. Are you sure?
+51	Invalid data source
+52	{leftCharacters} characters left.
+53	Name is required. Enter a name.
+54	Name is invalid. Enter a valid name.
+55	Manage who can view or edit workspace and assign workspace administrators on the {collaboratorsLink} page.
+56	Collaborators
+57	Color:
+58	Choose a valid color.
+59	Select a use case.
+60	Name:
+61	Enter a name.
+62	Use case:
+63	Choose a valid color.
+64	Use case is required. Select a use case.
+65	Color is invalid. Choose a valid color.
+66	{leftCharacters} characters left.
+67	Learn more
+68	Who has access to the workspace
+69	Add collaborators after workspace creation.
+70	Set up privacy
+71	The use case defines the set of features that will be available in the workspace. You can change the use case later only to one with more features than the current use case.
+72	Learn more.
+73	Use case and features
+74	Duplicate data sources
+75	Access level
+76	Collaborator
+77	Select
+78	Enter user name or user ID
+79	Enter group name or group ID
+80	Type
+81	This is a access level button group
+82	Add collaborator
+83	Group
+84	User
+85	Cancel
+86	Create workspace
+87	+ {relatedConnections} related
+88	Workspace access
+89	Associate OpenSearch data sources
+90	Associate direct query data sources
+91	Remove selected
+92	+{itemsOfNumber} more
+93	Show less
+94	Workspace privacy
+95	Data sources
+96	Collaborators
+97	Use case
+98	Workspace name
+99	Workspace privacy
+100	Summary
+101	Color
+102	Name
+103	Add collaborators
+104	Workspace privacy
+105	The background color of the icon that represents the workspace.
+106	Describe the workspace
+107	Use case
+108	Enter a name
+109	Use a unique name for the workspace. Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space).
+110	Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space).
+111	Describe the workspace.
+112	Enter details
+113	Workspace icon color
+114	You can only choose use cases with more features than the current use case.
+115	Select use case
+116	Associate data source
+117	Workspace collaborators include individual users and user groups who have been granted permission to access and interact with the workspace. The collaborators can have Read-only, Read and write, and Admin permission levels within the workspace. Access level to the workspace is defined by each collaborator's individual permission level, their group participation access level, and workspace privacy level. The least restrictive access permission will take precedence.
+118	Learn more in documentation
+119	Collaborators
+120	Workspace access
+121	Workspace privacy is the default access level configured for all. Collaborators will have permissions based on their individual level access and user group participation. Workspace permissions are resolved by the least restrictive option.\n\nFor example, if workspace privacy is set to "Anyone can edit", any collaborator with "Read only" permission will also be able to edit the workspace assets as if their permission is "Read and write", since "Anyone can edit" is the least restrictive permission.\n\nSimilarly, if a workspace collaborator is added with individual permissions, but they belong to a group with less restrictive access, the least restrictive access permission will take precedence.\n\nFor example, if "userA' is added as a collaborator with "read and write" permissions, but they belong to "userGroupB", which has "Admin" permissions, the permissions granted to "userGroupB" will take precedence.
+122	Learn more in documentation
+123	Workspace privacy
+124	At least one data source is required to create a workspace.
+125	Associated data sources will appear here
+126	(all features)
+127	(all features)
+128	{featureTitle}{detailsCount, plural, =0 {} other {: }}
+129	, 
+130	Features included:
+131	Use cases
+132	Workspaces
+133	Exist invalid workspaces
+134	Saved object does not belong to the workspace
+135	View all workspaces
+136	Create Workspace
+137	Collaborate on use-case based projects with workspaces. {hasWorkspace, select, true { Select a workspace to get started.} false {}}
+138	Learn more from documentation
+139	Explore live demo environment at playground.opensearch.org
+140	Welcome to OpenSearch
+141	Create a workspace or request a workspace owner to add you as a collaborator.
+142	Create workspace
+143	Create workspace
+144	Create workspace
+145	View all
+146	Learn more
+147	Learn more
+148	Request a workspace owner to add you as a collaborator.
+149	No workspaces
+150	My workspaces
+151	Sample data
+152	Copy workspace id
+153	Copy ID
+154	Delete workspace
+155	Delete
+156	Edit workspace
+157	Edit
+158	Leave workspace
+159	Leave
+160	Set as my default workspace
+161	Set as my default
+162	Create workspace
+163	Create workspace
+164	Dedicated environments for organizing, sharing and collaborating.

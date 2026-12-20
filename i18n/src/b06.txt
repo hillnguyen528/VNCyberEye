@@ -1,0 +1,190 @@
+1	Advanced json to include when the agg is sent to OpenSearch
+2	Specifies whether this aggregation should be enabled
+3	Represents a custom label for this aggregation
+4	Field to use for this aggregation
+5	Max Bucket
+6	Max {field}
+7	Max
+8	Represents a custom label for this aggregation
+9	Schema to use for this aggregation
+10	Advanced json to include when the agg is sent to OpenSearch
+11	Specifies whether this aggregation should be enabled
+12	Represents a custom label for this aggregation
+13	Field to use for this aggregation
+14	Median {field}
+15	Median
+16	Metric Aggregations
+17	Represents a custom label for this aggregation
+18	Schema to use for this aggregation
+19	Advanced json to include when the agg is sent to OpenSearch
+20	Specifies whether this aggregation should be enabled
+21	Represents a custom label for this aggregation
+22	Field to use for this aggregation
+23	Min Bucket
+24	Min {field}
+25	Min
+26	moving avg
+27	Moving Avg
+28	Represents a custom label for this aggregation
+29	Agg config to use for building parent pipeline aggregations
+30	Schema to use for this aggregation
+31	ID for this aggregation
+32	Advanced json to include when the agg is sent to OpenSearch
+33	Agg config to use for building parent pipeline aggregations
+34	Id for finding agg config to use for building parent pipeline aggregations
+35	Advanced json to include when the agg is sent to OpenSearch
+36	The size of window to "slide" across the histogram.
+37	overall average
+38	overall max
+39	overall min
+40	overall sum
+41	Parent Pipeline Aggregations
+42	Percentile rank {format} of "{label}"
+43	Percentile ranks of {field}
+44	Percentile Ranks
+45	Represents a custom label for this aggregation
+46	Schema to use for this aggregation
+47	Field to use for this aggregation
+48	ID for this aggregation
+49	Represents a custom label for this aggregation
+50	Schema to use for this aggregation
+51	Range of percentiles ranks
+52	Represents a custom label for this aggregation
+53	Schema to use for this aggregation
+54	Range of percentiles ranks
+55	ID for this aggregation
+56	Represents a custom label for this aggregation
+57	Advanced json to include when the agg is sent to OpenSearch
+58	Field to use for this aggregation
+59	{percentile} percentile of {label}
+60	Percentiles of {field}
+61	Percentiles
+62	serial diff
+63	Serial Diff
+64	Path to the metric of interest
+65	Represents a custom label for this aggregation
+66	Agg config to use for building parent pipeline aggregations
+67	Schema to use for this aggregation
+68	ID for this aggregation
+69	Represents a custom label for this aggregation
+70	Agg config to use for building parent pipeline aggregations
+71	Id for finding agg config to use for building parent pipeline aggregations
+72	Sibling pipeline aggregations
+73	Standard Deviation of {fieldDisplayName}
+74	Lower {label}
+75	Upper {label}
+76	Standard Deviation of {field}
+77	Standard Deviation
+78	Represents a custom label for this aggregation
+79	Schema to use for this aggregation
+80	Advanced json to include when the agg is sent to OpenSearch
+81	ID for this aggregation
+82	Represents a custom label for this aggregation
+83	Field to use for this aggregation
+84	Represents a custom label for this aggregation
+85	Schema to use for this aggregation
+86	Advanced json to include when the agg is sent to OpenSearch
+87	Specifies whether this aggregation should be enabled
+88	Represents a custom label for this aggregation
+89	Field to use for this aggregation
+90	Sum Bucket
+91	Sum of {field}
+92	Sum
+93	Ascending
+94	Concatenate
+95	Concatenate
+96	Descending
+97	First
+98	First
+99	Sum
+100	Min
+101	Average
+102	Top Hit
+103	Aggregate type
+104	Represents a custom label for this aggregation
+105	Schema to use for this aggregation
+106	Aggregate type
+107	Specifies whether this aggregation should be enabled
+108	Represents a custom label for this aggregation
+109	Field to use for this aggregation
+110	Order in which to return the results: asc or desc
+111	Advanced json to include when the agg is sent to OpenSearch
+112	Order in which to return the results: asc or desc
+113	Unique count of {field}
+114	Unique Count
+115	Label for missing values
+116	Label for other bucket
+117	Saved field "{fieldParameter}" is invalid for use with the "{aggType}" aggregation. Please select a new field.
+118	{fieldParameter} is a required parameter
+119	Percentage of {label}
+120	Custom label
+121	Data
+122	Filters
+123	Index pattern
+124	The number of documents returned by the query.
+125	The number of documents returned by the query.
+126	Hits
+127	Hits (total)
+128	The index pattern that connected to the OpenSearch indices.
+129	The index pattern that connected to the OpenSearch indices.
+130	The time it took to process the query. 
+131	Query time
+132	The time it took to process the query. 
+133	Run OpenSearch request
+134	OpenSearch searchAPI size parameter
+135	OpenSearch index to query
+136	OpenSearch searchAPI size parameter
+137	Save as new query
+138	Description
+139	Save query text and filters that you want to use again.
+140	{saveText}
+141	Name conflicts with an existing saved query
+142	Cancel
+143	Save
+144	Save query
+145	Include filters
+146	Include time filter
+147	Name is required and must be unique without leading or trailing spaces.
+148	Name
+149	Saved Queries
+150	See saved queries
+151	Clear current saved query
+152	Clear
+153	Cancel
+154	Delete
+155	Delete "{savedQueryName}"?
+156	Delete saved query {savedQueryName}
+157	Save as new saved query
+158	Save as new
+159	Save a new saved query
+160	Save current query
+161	Save changes to {title}
+162	Save changes
+163	Saved query button {savedQueryName}
+164	{savedQueryName} description
+165	Saved query button selected {savedQueryName}. Press to clear any changes.
+166	Saved Queries
+167	Data might be incomplete because your request timed out
+168	Close
+169	Copy response to clipboard
+170	{failureName} at {failureDetails}
+171	Show details
+172	Request
+173	Response
+174	Shard failures
+175	Node
+176	Reason
+177	Reason
+178	Shard
+179	Collapse {rowDescription}
+180	Expand {rowDescription}
+181	The data you are seeing might be incomplete or wrong.
+182	{shardsFailed} of {shardsTotal} shards failed
+183	Request time
+184	The number of documents returned by the query.
+185	Hits
+186	Hits (total)
+187	Index pattern ID
+188	The ID in the {opensearchDashboardsIndexPattern} index.
+189	The ID in the {opensearchDashboardsIndexPattern} index.
+190	Index pattern

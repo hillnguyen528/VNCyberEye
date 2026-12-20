@@ -1,0 +1,6 @@
+#!/bin/sh
+# Chạy trước 1-agent mỗi lần container khởi động. Container bị dừng giữa lúc wazuh-control start (restart, mất điện…)
+# để lại /var/ossec/var/start-script-lock → 1-agent báo "Another instance is locking this process" và agent KHÔNG BAO GIỜ
+# chạy lại (máy mất giám sát mà container vẫn "Up"). Lúc này chưa có tiến trình Wazuh nào nên khoá chắc chắn là khoá cũ.
+rm -rf /var/ossec/var/start-script-lock
+exit 0

@@ -1,0 +1,9 @@
+# Máy chủ SSH nội bộ: sshd + rsyslog ghi /var/log/mophong/auth.log (định dạng syslog chuẩn cho Wazuh)
+FROM alpine:3.20
+RUN apk add --no-cache openssh rsyslog \
+ && adduser -D -s /bin/sh quantri && echo "quantri:dragon" | chpasswd \
+ && adduser -D -s /bin/sh ketoan01 && echo "ketoan01:Ketoan@2026" | chpasswd \
+ && ssh-keygen -A \
+ && sed -i 's/^#\?PasswordAuthentication.*/PasswordAuthentication yes/; s/^#\?MaxAuthTries.*/MaxAuthTries 6/' /etc/ssh/sshd_config \
+ && printf 'module(load="imuxsock")\n$template T,"%%timestamp%% %%hostname%% %%syslogtag%%%%msg%%\\n"\n*.* /var/log/mophong/auth.log;T\n' > /etc/rsyslog.conf
+CMD ["sh", "-c", "mkdir -p /var/log/mophong && rm -f /run/rsyslogd.pid && rsyslogd && exec /usr/sbin/sshd -D"]

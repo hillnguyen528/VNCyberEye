@@ -1,0 +1,170 @@
+core.application.appNotFound.pageDescription	Không tìm thấy ứng dụng tại URL này. Hãy quay lại hoặc chọn một ứng dụng từ menu.
+core.application.appNotFound.title	Không tìm thấy ứng dụng
+core.application.appRenderError.defaultTitle	Lỗi ứng dụng
+core.chrome.browserDeprecationLink	các trình duyệt được hỗ trợ liệt kê trên website
+core.chrome.browserDeprecationWarning	Internet Explorer thiếu tính năng cần thiết để OpenSearch Dashboards hoạt động đúng; hãy dùng một trong {link}.
+core.chrome.legacyBrowserWarning	Trình duyệt của bạn không đáp ứng yêu cầu bảo mật của OpenSearch Dashboards.
+core.euiBasicTable.selectAllRows	Chọn tất cả các dòng
+core.euiBasicTable.selectThisRow	Chọn dòng này
+core.euiBasicTable.tableDescription	Bảng gồm {itemCount} mục.
+core.euiBottomBar.screenReaderAnnouncement	Một menu mới chứa các điều khiển của trang được mở ở cuối tài liệu.
+core.euiBreadcrumbs.collapsedBadge.ariaLabel	Hiện toàn bộ đường dẫn
+core.euiCodeBlock.copyButton	Sao chép
+core.euiColumnSelector.hideAll	Ẩn tất cả
+core.euiColumnSelector.selectAll	Hiện tất cả
+core.euiColumnSorting.clearAll	Bỏ sắp xếp
+core.euiColumnSorting.emptySorting	Chưa sắp xếp theo trường nào
+core.euiColumnSorting.pickFields	Chọn trường để sắp xếp
+core.euiColumnSorting.sortFieldAriaLabel	Sắp xếp theo:
+core.euiColumnSortingDraggable.activeSortLabel	đang sắp xếp bảng dữ liệu này
+core.euiColumnSortingDraggable.defaultSortAsc	A-Z
+core.euiColumnSortingDraggable.defaultSortDesc	Z-A
+core.euiColumnSortingDraggable.removeSortLabel	Bỏ khỏi sắp xếp bảng:
+core.euiColumnSortingDraggable.toggleLegend	Chọn cách sắp xếp cho trường:
+core.euiComboBoxOptionsList.allOptionsSelected	Bạn đã chọn tất cả các tùy chọn
+core.euiComboBoxOptionsList.alreadyAdded	{label} đã được thêm
+core.euiComboBoxOptionsList.createCustomOption	Nhấn {key} để thêm {searchValue} làm tùy chọn riêng
+core.euiComboBoxOptionsList.loadingOptions	Đang tải tùy chọn
+core.euiComboBoxOptionsList.noAvailableOptions	Không có tùy chọn nào
+core.euiComboBoxOptionsList.noMatchingOptions	Không có tùy chọn nào khớp với {searchValue}
+core.euiComboBoxPill.removeSelection	Bỏ {children} khỏi lựa chọn trong nhóm này
+core.euiCommonlyUsedTimeRanges.legend	Hay dùng
+core.euiDataGrid.screenReaderNotice	Ô có nội dung tương tác.
+core.euiDataGridCell.expandButtonTitle	Bấm hoặc nhấn Enter để tương tác với nội dung ô
+core.euiDataGridSchema.booleanSortTextAsc	Đúng-Sai
+core.euiDataGridSchema.booleanSortTextDesc	Sai-Đúng
+core.euiDataGridSchema.currencySortTextAsc	Thấp-Cao
+core.euiDataGridSchema.currencySortTextDesc	Cao-Thấp
+core.euiDataGridSchema.dateSortTextAsc	Mới-Cũ
+core.euiDataGridSchema.dateSortTextDesc	Cũ-Mới
+core.euiDataGridSchema.jsonSortTextAsc	Nhỏ-Lớn
+core.euiDataGridSchema.jsonSortTextDesc	Lớn-Nhỏ
+core.euiDataGridSchema.numberSortTextAsc	Thấp-Cao
+core.euiDataGridSchema.numberSortTextDesc	Cao-Thấp
+core.euiFilterButton.filterBadge	{count} bộ lọc {filterCountLabel}
+core.euiForm.addressFormErrors	Hãy sửa các lỗi trong biểu mẫu.
+core.euiFormControlLayoutClearButton.label	Xóa nội dung
+core.euiHeaderAlert.dismiss	Bỏ qua
+core.euiLink.external.ariaLabel	Liên kết ngoài
+core.euiModal.closeModal	Đóng cửa sổ này
+core.euiPagination.jumpToLastPage	Đến trang cuối, trang {pageCount}
+core.euiPagination.nextPage	Trang sau
+core.euiPagination.pageOfTotal	Trang {page} / {total}
+core.euiPagination.previousPage	Trang trước
+core.euiPopover.screenReaderAnnouncement	Bạn đang ở trong hộp thoại. Nhấn Esc để đóng.
+core.euiQuickSelect.applyButton	Áp dụng
+core.euiQuickSelect.fullDescription	Đang đặt là {timeTense} {timeValue} {timeUnit}.
+core.euiQuickSelect.legendText	Chọn nhanh khoảng thời gian
+core.euiQuickSelect.nextLabel	Khoảng thời gian sau
+core.euiQuickSelect.previousLabel	Khoảng thời gian trước
+core.euiQuickSelect.quickSelectTitle	Chọn nhanh
+core.euiQuickSelect.tenseLabel	Chiều thời gian
+core.euiQuickSelect.unitLabel	Đơn vị thời gian
+core.euiQuickSelect.valueLabel	Giá trị thời gian
+core.euiRefreshInterval.fullDescription	Đang đặt là {optionValue} {optionText}.
+core.euiRefreshInterval.legend	Làm mới mỗi
+core.euiRefreshInterval.start	Bắt đầu
+core.euiRefreshInterval.stop	Dừng
+core.euiRelativeTab.fullDescription	Có thể đổi đơn vị. Đang đặt là {unit}.
+core.euiRelativeTab.relativeDate	Ngày {position}
+core.euiRelativeTab.roundingLabel	Làm tròn theo {unit}
+core.euiRelativeTab.unitInputLabel	Khoảng thời gian tương đối
+core.euiSelectable.loadingOptions	Đang tải tùy chọn
+core.euiSelectable.noAvailableOptions	Không có tùy chọn nào
+core.euiSelectable.noMatchingOptions	Không có tùy chọn nào khớp với {searchValue}
+core.euiStat.loadingText	Đang tải số liệu
+core.euiStyleSelector.buttonText	Mật độ hiển thị
+core.euiSuperDatePicker.showDatesButtonLabel	Hiện ngày
+core.euiSuperSelect.screenReaderAnnouncement	Bạn đang ở bộ chọn gồm {optionsCount} mục và phải chọn một mục. Dùng phím lên/xuống để di chuyển hoặc Esc để đóng.
+core.euiSuperSelectControl.selectAnOption	Chọn một mục: {selectedValue} đang được chọn
+core.euiSuperUpdateButton.cannotUpdateTooltip	Không thể cập nhật
+core.euiSuperUpdateButton.clickToApplyTooltip	Bấm để áp dụng
+core.euiSuperUpdateButton.refreshButtonLabel	Làm mới
+core.euiSuperUpdateButton.updateButtonLabel	Cập nhật
+core.euiSuperUpdateButton.updatingButtonLabel	Đang cập nhật
+core.euiTablePagination.rowsPerPage	Số dòng mỗi trang
+core.euiTablePagination.rowsPerPageOption	{rowsPerPage} dòng
+core.euiTableSortMobile.sorting	Sắp xếp
+core.euiToast.dismissToast	Đóng thông báo
+core.euiToast.newNotification	Có thông báo mới
+core.euiToast.notification	Thông báo
+core.fatalErrors.clearYourSessionButtonLabel	Xóa phiên làm việc
+core.fatalErrors.goBackButtonLabel	Quay lại
+core.fatalErrors.somethingWentWrongTitle	Đã xảy ra lỗi
+core.fatalErrors.tryRefreshingPageDescription	Hãy tải lại trang. Nếu vẫn lỗi, quay lại trang trước hoặc xóa dữ liệu phiên làm việc.
+core.globalSearch.assets.description	Tài nguyên
+core.globalSearch.emptyResult.description	Không có kết quả.
+core.globalSearch.icon.toolTip	Tìm kiếm
+core.globalSearch.input.placeholder	Tìm trong menu
+core.globalSearch.pages.description	Trang
+core.header.recent.no.recents	Chưa xem mục nào gần đây
+core.header.recent.preferences.buttonAriaLabel	Cài đặt tùy chọn
+core.header.recent.preferences.legend	Gần đây
+core.header.recent.preferences.title	Tùy chọn
+core.header.recent.title	Tài nguyên gần đây
+core.notifications.errorToast.closeModal	Đóng
+core.notifications.globalToast.ariaLabel	Danh sách thông báo
+core.notifications.unableUpdateUISettingNotificationMessageTitle	Không cập nhật được thiết lập giao diện
+core.overlays.confirm.cancelButton	Hủy
+core.overlays.confirm.okButton	Xác nhận
+core.toasts.errorToast.seeFullError	Xem chi tiết lỗi
+core.ui.EmptyRecentlyViewed	Chưa xem mục nào gần đây
+core.ui.analyzeSearch.label	Phân tích tìm kiếm
+core.ui.chrome.headerGlobalNav.goHomePageIconAriaLabel	Về trang chủ
+core.ui.chrome.headerGlobalNav.helpMenuAskOpenSearchTitle	Kênh Slack
+core.ui.chrome.headerGlobalNav.helpMenuButtonAriaLabel	Menu trợ giúp
+core.ui.chrome.headerGlobalNav.helpMenuButtonTitle	Trợ giúp
+core.ui.chrome.headerGlobalNav.helpMenuDocumentation	Tài liệu
+core.ui.chrome.headerGlobalNav.helpMenuFeedbackSurveyTitle	Dự án trên GitHub
+core.ui.chrome.headerGlobalNav.helpMenuGiveFeedbackOnApp	Góp ý về {appName}
+core.ui.chrome.headerGlobalNav.helpMenuOpenGitHubIssueTitle	Google Group
+core.ui.chrome.headerGlobalNav.helpMenuOpenSearchDashboardsDocumentationTitle	Tài liệu
+core.ui.chrome.headerGlobalNav.helpMenuTitle	Trợ giúp
+core.ui.chrome.headerGlobalNav.helpMenuVersion	v {version}
+core.ui.chrome.headerGlobalNav.viewRecentItemsAriaLabel	Xem mục gần đây
+core.ui.chrome.headerGlobalNav.viewRecentItemsTooltip	Gần đây
+core.ui.configure.label	Cấu hình
+core.ui.customNavList.label	Tùy chỉnh
+core.ui.dashboardManagementNavList.label	Quản lý dashboard
+core.ui.detect.label	Phát hiện
+core.ui.enterpriseSearchNavList.label	Enterprise Search
+core.ui.errorUrlOverflow.bigUrlWarningNotificationMessage	Hãy bật tùy chọn {storeInSessionStorageParam} trong {advancedSettingsLink} hoặc giảm bớt nội dung hiển thị.
+core.ui.errorUrlOverflow.bigUrlWarningNotificationMessage.advancedSettingsLinkText	thiết lập nâng cao
+core.ui.errorUrlOverflow.bigUrlWarningNotificationTitle	URL quá dài, OpenSearch Dashboards có thể ngừng hoạt động
+core.ui.errorUrlOverflow.errorTitle	URL của đối tượng này quá dài nên không hiển thị được
+core.ui.errorUrlOverflow.optionsToFixError.doNotUseIEText	Hãy dùng trình duyệt hiện đại. Các trình duyệt được hỗ trợ khác không có giới hạn này.
+core.ui.errorUrlOverflow.optionsToFixError.enableOptionText	Bật tùy chọn {storeInSessionStorageConfig} trong {opensearchDashboardsSettingsLink}.
+core.ui.errorUrlOverflow.optionsToFixError.enableOptionText.advancedSettingsLinkText	Thiết lập nâng cao
+core.ui.errorUrlOverflow.optionsToFixError.removeStuffFromDashboardText	Đơn giản hóa đối tượng đang sửa bằng cách bớt nội dung hoặc bộ lọc.
+core.ui.errorUrlOverflow.optionsToFixErrorDescription	Có thể thử:
+core.ui.exploreNavList.label	Khám phá
+core.ui.group.all.description	Khi chưa biết bắt đầu từ đâu với OpenSearch, hoặc khi nhu cầu trải trên nhiều mục đích.
+core.ui.group.all.title	Phân tích
+core.ui.group.dataAdministration.description	Áp dụng chính sách hoặc bảo mật cho dữ liệu.
+core.ui.group.dataAdministration.title	Quản trị dữ liệu
+core.ui.group.essential.description	Phân tích dữ liệu để rút ra nhận định, tìm mẫu và xu hướng, ra quyết định dựa trên dữ liệu.
+core.ui.group.essential.title	Thiết yếu
+core.ui.group.observability.description	Theo dõi sức khỏe, hiệu năng và độ tin cậy của hệ thống qua log, số liệu và trace.
+core.ui.group.observability.title	Giám sát vận hành
+core.ui.group.search.description	Tìm và khám phá nhanh thông tin trên các nguồn dữ liệu của tổ chức.
+core.ui.group.search.title	Tìm kiếm
+core.ui.group.security.analytics.description	Phát hiện và điều tra mối đe dọa, lỗ hổng trên hệ thống và dữ liệu.
+core.ui.group.security.analytics.title	Phân tích an ninh
+core.ui.group.settingsAndSetup.description	Thiết lập cụm với các index pattern.
+core.ui.group.settingsAndSetup.title	Cài đặt và thiết lập
+core.ui.investigate.label	Điều tra
+core.ui.loadingIndicatorAriaLabel	Đang tải nội dung
+core.ui.manageDataNav.label	Quản lý dữ liệu
+core.ui.manageNav.label	Quản lý
+core.ui.manageWorkspaceNav.label	Quản lý workspace
+core.ui.managementNavList.label	Quản lý indexer
+core.ui.observabilityNavList.label	Giám sát vận hành
+core.ui.opensearchDashboardsNavList.label	OpenSearch Dashboards
+core.ui.overlays.banner.attentionTitle	Chú ý
+core.ui.overlays.banner.closeButtonLabel	Đóng
+core.ui.primaryNav.menu	Menu
+core.ui.primaryNav.screenReaderLabel	Điều hướng chính
+core.ui.primaryNav.seeAllLabel	Xem tất cả...
+core.ui.primaryNav.toggleNavAriaLabel	Bật/tắt menu chính
+core.ui.primaryNavSection.dockAriaLabel	Ghim menu chính
+core.ui.primaryNavSection.dockLabel	Ghim menu

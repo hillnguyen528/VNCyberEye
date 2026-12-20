@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Trang chat AI giả lập (E2E)</title>
+<!-- Mô phỏng trang chat AI: textarea + Enter, nút gửi, ô contenteditable, chọn file. "sent" = cái trang đã gửi lên máy chủ AI. -->
+<form id="f" onsubmit="return false">
+  <textarea id="ta" rows="4" cols="80"></textarea>
+  <button type="button" data-testid="send-button" id="send">Gửi</button>
+</form>
+<div id="ce" contenteditable="true" style="border:1px solid #999;min-height:40px"></div>
+<input type="file" id="file" multiple>
+<ul id="sent"></ul>
+<script>
+  window.sent = []; window.uploads = []; window.pasted = [];
+  const ta = document.getElementById('ta');
+  const push = (v) => { window.sent.push(v); const li = document.createElement('li'); li.textContent = v; document.getElementById('sent').append(li); };
+  ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); if (ta.value.trim()) { push(ta.value); ta.value = ''; } } });
+  document.getElementById('send').addEventListener('click', () => { if (ta.value.trim()) { push(ta.value); ta.value = ''; } });
+  document.getElementById('file').addEventListener('change', (e) => { for (const f of e.target.files) window.uploads.push(f.name); });
+  document.getElementById('ce').addEventListener('paste', () => window.pasted.push('paste-event-reached-page'));
+</script>

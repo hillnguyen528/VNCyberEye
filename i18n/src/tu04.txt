@@ -1,0 +1,156 @@
+1	Thiết lập phông chữ.
+2	Khoảng cỡ chữ (pixel)
+3	Chân trang
+4	Trong nhiều trường hợp, tìm kiếm từ vựng và ngữ nghĩa bổ sung cho nhau: tìm kiếm từ vựng tốt hơn với truy vấn rất cụ thể, còn tìm kiếm ngữ nghĩa tốt hơn với truy vấn rộng. Tìm kiếm lai chạy cả hai và kết hợp kết quả, thường cho kết quả tốt hơn từng cách riêng lẻ.
+5	Với biểu đồ bảng, bạn cần chọn một trường để nhóm bằng phép gộp terms.
+6	Định dạng
+7	Định dạng (mặc định: {defaultFormat})
+8	Tham số định dạng
+9	Chuỗi định dạng
+10	Định dạng dùng cho trường
+11	CSV đã định dạng
+12	Định dạng giúp kiểm soát cách hiển thị giá trị. Nó cũng có thể làm giá trị thay đổi hoàn toàn và khiến tô sáng trong Discover không hoạt động.
+13	Tần suất
+14	T6
+15	Thứ Sáu
+16	Từ
+17	Từ/đến
+18	Đóng băng
+19	Đầy đủ
+20	Hàm
+21	Hiểu sâu hơn nhờ trực quan hóa và gộp nhóm dữ liệu.
+22	Nắm rõ tình trạng ứng dụng và hạ tầng
+23	Gamma
+24	Đang thu thập dữ liệu
+25	Đồng hồ đo
+26	Độ dày vạch đồng hồ
+27	Giá trị tối đa đồng hồ (để trống là tự động)
+28	Kiểu đồng hồ
+29	Loại đồng hồ
+30	Đồng hồ đo cho biết trạng thái của một số liệu, so với các ngưỡng tham chiếu.
+31	Tạo
+32	Tạo CSV
+33	Tạo XLSX
+34	Tạo và tải về
+35	Tạo báo cáo
+36	Tạo liên kết dạng
+37	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Avg Bucket
+38	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Avg
+39	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Cardinality
+40	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Count
+41	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Cumulative Sum
+42	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Date Range
+43	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Derivative
+44	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Filter
+45	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Geo Bounds
+46	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Geo Centroid
+47	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Geo Hash
+48	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Geo Tile
+49	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Histogram
+50	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Ip Range
+51	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Max Bucket
+52	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Max
+53	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Median
+54	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Min Bucket
+55	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Min
+56	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Moving Average
+57	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Percentile Ranks
+58	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Percentiles
+59	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Range
+60	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Serial Differencing
+61	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Shard Delay
+62	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Significant Terms
+63	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Standard Deviation
+64	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Sum Bucket
+65	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Sum
+66	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Terms
+67	Sinh cấu hình gộp nhóm (dạng tuần tự hóa) cho phép gộp Top Hit
+68	Sinh đối tượng khoảng
+69	Sinh đối tượng chiều visConfig
+70	Đang tạo báo cáo
+71	Tạo báo cáo với số bản ghi lớn có thể gây thiếu bộ nhớ
+72	Đang tạo phản hồi...
+73	Geo Bounds
+74	Geo Centroid
+75	Tọa độ địa lý
+76	Làm quen với Discover
+77	Làm quen với Log Explorer
+78	Được hỗ trợ cú pháp và xem trước kết quả script.
+79	Bắt đầu với những thứ cơ bản
+80	Hãy bắt đầu bằng việc nạp dữ liệu để dùng các tính năng khám phá dữ liệu trực quan. Chưa sẵn sàng nạp dữ liệu? Dùng dữ liệu mẫu để làm quen với OpenSearch.
+81	Bắt đầu với báo cáo của OpenSearch Dashboards
+82	Bắt đầu với dữ liệu mẫu, biểu đồ và dashboard.
+83	Lấy ngữ cảnh chung của OpenSearch Dashboards
+84	Bắt đầu
+85	Bắt đầu với OpenSearch Dashboards
+86	Đang lấy tin mới nhất...
+87	Về trang chủ
+88	Đi tới pattern có sẵn
+89	Xem trang cấu hình API để biết chi tiết
+90	Mục tiêu
+91	Phản hồi tốt
+92	Dải màu chuyển
+93	URL Graphite
+94	Số liệu Graphite cần lấy, ví dụ {metricExample}
+95	Lưới
+96	Nhóm
+97	ID nhóm
+98	Nhóm theo
+99	Nhóm theo trường
+100	Gộp các giá trị khác vào nhóm riêng
+101	Nửa vòng tròn
+102	Đầu trang
+103	Trái tim
+104	Bản đồ nhiệt
+105	Bản đồ nhiệt
+106	Số nhóm tối đa của bản đồ nhiệt
+107	Thiết lập bản đồ nhiệt
+108	Chiều cao
+109	Xin chào từ {name}!
+110	Giúp chúng tôi cải thiện OpenSearch Stack bằng cách cung cấp thống kê sử dụng các tính năng cơ bản. Dữ liệu này không được chia sẻ ra ngoài OpenSearch.
+111	Đây là mọi phép toán dùng được trong biểu thức lucene:
+112	Đây là các đối tượng đã lưu liên quan tới {title}.
+113	Đã ẩn
+114	Ẩn cột 'Thời gian'
+115	Ẩn mục Bắt đầu với Tìm kiếm
+116	Ẩn mục Bắt đầu với {useCaseName}
+117	Ẩn thiết lập nâng cao
+118	Ẩn trong chú giải
+119	Ẩn hoặc hiện chuỗi
+120	Tô sáng khoảng đang rê chuột trên biểu đồ và nhãn tương ứng trong chú giải.
+121	Tô sáng khoảng
+122	Histogram các tài liệu tìm thấy
+123	Kết quả
+124	Kết quả (tổng)
+125	Holt-Linear
+126	Holt-Winters
+127	Ngang
+128	Cột ngang
+129	Độ dài một mùa, ví dụ 1w nếu dữ liệu lặp lại hằng tuần. (Chỉ dùng với gamma)
+130	Số {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} bị ảnh hưởng
+131	Dễ đọc
+132	Tìm kiếm lai
+133	Tôi không trả lời được truy vấn này. Hãy thử câu hỏi khác.
+134	Khoảng IP từ: {value}
+135	Khoảng IP đến: {value}
+136	Các khoảng IP
+137	Biểu tượng (bắt buộc)
+138	Id để tìm cấu hình gộp nhóm dùng xây phép gộp pipeline cha
+139	Nếu trường thưa (chỉ một số tài liệu có giá trị), tài liệu thiếu trường sẽ có giá trị 0
+140	Nếu trường chỉ chứa một phần URL, có thể dùng {strongUrlTemplate} để định dạng thành URL đầy đủ. Định dạng là chuỗi dùng ký hiệu ngoặc nhọn kép {doubleCurlyBraces} để chèn giá trị. Có thể dùng các giá trị sau:
+141	Nếu có, {configName} phải là một đối tượng
+142	Nếu URL trong trường này dài, nên cung cấp mẫu thay thế cho phần chữ của URL. Mẫu này hiện thay cho URL nhưng vẫn liên kết tới URL. Định dạng là chuỗi dùng ký hiệu ngoặc nhọn kép {doubleCurlyBraces} để chèn giá trị. Có thể dùng các giá trị sau:
+143	Nếu bộ sinh liên kết truy cập bị đánh dấu ngừng hỗ trợ, bạn phải cung cấp hàm chuyển đổi.
+144	Nếu tham số này sai, bản đồ sẽ không tải được.
+145	Nếu bạn hiểu lỗi này, hãy sửa nó — nếu không, bấm nút xóa phía trên.
+146	Nếu cung cấp hàm chuyển đổi, bạn phải đánh dấu bộ sinh này là ngừng hỗ trợ
+147	Nếu chọn khoảng tối thiểu thủ công mà hệ thống dùng khoảng lớn hơn, bật tùy chọn này sẽ co giãn số liệu tổng và số đếm về khoảng tối thiểu đã chọn.
+148	Nếu OpenSearch Dashboards không có Internet, hãy nhờ quản trị viên tắt tính năng này. Nếu không, hệ thống sẽ tiếp tục thử lấy tin.
+149	Bỏ qua bộ lọc chung?
+150	Bỏ qua các bộ lọc chung?
+151	Bỏ qua bộ lọc của panel?
+152	Nhập bản đồ vector
+153	Nhập thất bại
+154	Nhập thành công
+155	Nhập vào VisBuilder
+156	Nhập {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}

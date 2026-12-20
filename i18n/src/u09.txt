@@ -1,0 +1,86 @@
+1	The access level is changed to {level} for {num} collaborator{pluralSuffix, select, true {} other {s}}.
+2	The aggregations key is missing from the response, check your permissions for this request.
+3	The algorithm to use for fitting the series to the target. One of: {fitFunctions}
+4	The algorithm to use for generating the trend line. One of: {validRegressions}
+5	The background color of the icon that represents the workspace.
+6	The canvas is empty. Add some aggregations before saving.
+7	The changes to this visualization have not been applied.
+8	The changes will be automatically applied.
+9	The chosen field has no compatible aggregations.
+10	The container is too small to display the entire cloud. Tags might be cropped or omitted.
+11	The data you are seeing might be incomplete or wrong.
+12	The element did not provide any data.
+13	The element hasn't logged any requests (yet).
+14	The fields value
+15	The file could not be processed.
+16	The following deprecated languages are in use: {deprecatedLangsInUse}. Support for these languages will be removed in the next major version of OpenSearch Dashboards and OpenSearch. Convert you scripted fields to {link} to avoid any problems.
+17	The following variables can be used in the Markdown by using the Handlebar (mustache) syntax. {handlebarLink} on the available expressions.
+18	The following {useUpdatedUX, select, true {assets} other {saved objects}} can not be copied, some of the data sources they use are not associated with {targetWorkspaceDataSourceLink}.
+19	The following {useUpdatedUX, select, true {assets} other {saved objects}} use index patterns that do not exist. Please select the index patterns you'd like re-associated with them. You can create a new index pattern if necessary.
+20	The following {useUpdatedUX, select, true {assets} other {saved objects}} use index patterns that do not exist. Please select the index patterns you'd like re-associated with them. You can {indexPatternLink} if necessary.
+21	The font size in pixels
+22	The font weight. For example, {list}, or {end}.
+23	The formatted URL
+24	The function to use for formatting y-axis labels. One of: {formatters}
+25	The index name cannot contain spaces.
+26	The index name cannot start with a dot (.).
+27	The index name contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.
+28	The index pattern associated with this object no longer exists.
+29	The index pattern cannot contain spaces.
+30	The index pattern contains the invalid {characterListLength, plural, one {character} other {characters}} { characterList }.
+31	The index pattern that connected to the OpenSearch indices.
+32	The index pattern you've entered doesn't match any indices. You can match {indicesLength, plural, one {your} other {any of your} } {strongIndices}, below.
+33	The index pattern {indexPatternTitle} does not contain any of the following compatible field types: {fieldTypes}
+34	The index pattern {indexPatternTitle} does not have any aggregatable fields.
+35	The indicator code to use. You'll have to look this up on {worldbankUrl}. 
+36	The indices which match this index pattern don't contain any time fields.
+37	The input spec uses {schemaLibrary} {schemaVersion}, but current version of {schemaLibrary} is {libraryVersion}.
+38	The latest changes have been applied.
+39	The line height in pixels
+40	The new interval in date math notation, e.g., 1s for 1 second. 1m, 5m, 1M, 1w, 1y, etc.
+41	The number of decimal places for the y-axis tick labels.
+42	The number of digits to truncate each value to
+43	The number of documents returned by the query.
+44	The number of tags has been truncated to avoid long draw times.
+45	The numbered y-axis to plot this series on, e.g., .yaxis(2) for a 2nd y-axis.
+46	The quandl code to plot. You can find these on quandl.com.
+47	The recent assets will appear here.
+48	The request for this panel failed
+49	The saved object is missing an index pattern
+50	The saved search associated with this object no longer exists.
+51	The single value to to display, you can also pass several values and I will interpolate them evenly across your time range.
+52	The size of window to "slide" across the histogram.
+53	The source filter doesn't match any known fields.
+54	The text color.
+55	The time it took to process the query. 
+56	The time of the request from the browser to OpenSearch and back. 
+57	The title field contains the word wind or the word windy.
+58	The total time the request took.
+59	The type of this field changes across indices. It is unavailable for many analysis functions.
+60	The type of this field changes across indices. It is unavailable for many analysis functions. The indices per type are as follows:
+61	The unescaped value
+62	The use case defines the set of features that will be available in the workspace. You can change the use case later only to one with more features than the current use case.
+63	The value should be in the range of {min} to {max}.
+64	The value the point will be set to if the comparison is false. If you pass a seriesList here the first series will be used
+65	The value the point will be set to if the comparison is true. If you pass a seriesList here the first series will be used
+66	The value to which the point will be compared. If you pass a seriesList here the first series will be used
+67	The vector map {name} is not available. Please ensure the CORS configuration of the server permits requests from the OpenSearch Dashboards application on this host.
+68	The version of WMS the server supports.
+69	The view you are trying to access does not exist. Please check the URL and try again.
+70	The workspace you are trying to access cannot be found. Please return to the homepage and try again.
+71	The {entityName} listing could not be fetched: {message}.
+72	The {modelType} aggregation is currently unsupported.
+73	The {modelType} aggregation is no longer supported.
+74	There are a few limitations when using Lucene Expressions:
+75	There are no workspace to display. Create workspace to get started.
+76	There are too many series defined ({nr}). The configured maximum is {max}.
+77	There is a problem with this saved object
+78	There is also a special variable named {all} which you can use to access the entire tree. This is useful for creating lists with data from a group by:
+79	There should only be one series per request.
+80	There was an error generating this report.
+81	There's already an index pattern called {query}
+82	There's an error in your script
+83	These are the first {sampleSize} documents matching your search, refine your search to see others.
+84	These fields can be used in the filter bar
+85	These fields can be used in visualization aggregations
+86	These sample data sets allow you to explore dashboards, visualizations and features without needing to ingest your own data.

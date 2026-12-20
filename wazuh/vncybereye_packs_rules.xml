@@ -1,0 +1,404 @@
+<!--
+  VNCyberEye — luật của các GÓI BẢO VỆ (vncybereye/packs). Mã 100700–100799.
+  Nguồn sự kiện:
+    - auditd: luật do vncybereye/packs/host-setup.sh cài trên máy (khoá vce_*), agent đọc /var/log/audit/audit.log (log_format audit)
+    - giám sát toàn vẹn tệp (FIM) theo agent.conf của nhóm may-chu-linux / may-chu-web
+    - nhật ký truy cập web (nginx/apache) theo agent.conf của nhóm may-chu-web
+    - sự kiện Windows (eventchannel) + toàn vẹn tệp theo agent.conf của nhóm may-tinh-windows; phần trên máy: vncybereye/packs/host-setup-windows.ps1
+    - syslog thiết bị mạng gửi thẳng về manager (wazuh/manager_conf.py bật bộ nhận theo SYSLOG_ALLOWED_IPS)
+  Lưu ý của auditd: đối số lệnh có khoảng trắng bị ghi dạng hex (a2=6375726C…) → luật chỉ so khớp đối số KHÔNG có khoảng trắng
+  (tên dịch vụ, cờ lệnh). Không viết luật dựa trên chuỗi lệnh dài (curl … | sh) vì sẽ không bao giờ khớp được trên máy thật.
+  Wazuh OS_Regex không có nhóm (a|b): dùng type="pcre2" khi cần.
+-->
+<!-- Luật con của 550/554 (toàn vẹn tệp) KHÔNG thừa hưởng nhóm của luật cha → ghi lại ossec,syscheck,syscheck_*: trang Toàn vẹn tệp
+     và bảng FIM của Wazuh lọc theo rule.groups:syscheck (đo thực tế: thiếu nhóm thì cảnh báo webshell bị ẩn khỏi các trang đó). -->
+<group name="vncybereye_pack,">
+
+  <!-- ===== Xác nhận đã cài gói trên máy =====
+       Thành công: host-setup.sh ghi vào CHÍNH nhật ký auditd (auditctl -m, cần quyền root — người dùng thường không giả được)
+       → chứng minh cả đường auditd → agent → máy chủ đã thông. Lỗi: ghi syslog (logger), vì lúc đó auditd có thể chưa chạy. -->
+  <rule id="100790" level="3">
+    <if_sid>80700</if_sid>
+    <field name="audit.type">^USER$</field>
+    <regex type="pcre2">vncybereye-pack pack=may-chu-linux version=\d+ result=ok</regex>
+    <description>Đã cài gói bảo vệ Máy chủ Linux: luật auditd đã nạp, nhật ký về tới máy chủ</description>
+    <group>pack_installed,linux_server_pack,</group>
+  </rule>
+  <rule id="100791" level="3">
+    <if_sid>80700</if_sid>
+    <field name="audit.type">^USER$</field>
+    <regex type="pcre2">vncybereye-pack pack=may-chu-web version=\d+ result=ok</regex>
+    <description>Đã cài gói bảo vệ Máy chủ web: giám sát lệnh do máy chủ web chạy, nhật ký về tới máy chủ</description>
+    <group>pack_installed,web_server_pack,</group>
+  </rule>
+  <rule id="100792" level="8">
+    <program_name>^vncybereye-pack$</program_name>
+    <regex type="pcre2">pack=\S+ version=\d+ result=loi</regex>
+    <description>Cài gói bảo vệ CHƯA xong trên máy — xem lý do (why=…) trong bản ghi gốc</description>
+    <group>pack_installed,</group>
+  </rule>
+
+  <!-- ===== Gói Máy chủ Linux: lệnh chạy bằng quyền root của người đã đăng nhập (sudo, su) ===== -->
+  <rule id="100700" level="3">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_rootcmd$</field>
+    <description>Lệnh quyền root: $(audit.exe) (người đăng nhập auid $(audit.auid), phiên $(audit.session))</description>
+    <group>linux_server_pack,audit_command,</group>
+  </rule>
+  <rule id="100701" level="10">
+    <if_sid>100700</if_sid>
+    <field name="audit.exe" type="pcre2">/(?:nc|ncat|netcat|socat|nmap|masscan|zmap|tcpdump|tshark)$</field>
+    <description>Công cụ dò quét / mạng chạy bằng quyền root: $(audit.exe) (auid $(audit.auid))</description>
+    <mitre><id>T1046</id></mitre>
+    <group>linux_server_pack,recon,</group>
+  </rule>
+  <rule id="100702" level="12">
+    <if_sid>100700</if_sid>
+    <regex type="pcre2">a0="(?:\S*/)?(?:systemctl|service)" a1="(?:stop|disable|mask|kill)" a2="(?:auditd|wazuh-agent|rsyslog|syslog|systemd-journald|ufw|firewalld|apparmor|fail2ban)(?:\.service)?"|a0="(?:\S*/)?service" a1="(?:auditd|wazuh-agent|rsyslog|ufw|firewalld|fail2ban)" a2="stop"|a0="(?:\S*/)?auditctl" a1="-(?:D|e)"|a0="(?:\S*/)?setenforce" a1="0"|a0="(?:\S*/)?(?:iptables|ip6tables)" a1="-F"|a0="(?:\S*/)?nft" a1="flush"</regex>
+    <description>Tắt bảo vệ / giám sát trên máy: $(audit.execve.a0) $(audit.execve.a1) $(audit.execve.a2) (auid $(audit.auid))</description>
+    <mitre><id>T1562.001</id></mitre>
+    <group>linux_server_pack,defense_evasion,</group>
+  </rule>
+  <rule id="100703" level="10">
+    <if_sid>100700</if_sid>
+    <regex type="pcre2">a0="(?:\S*/)?chmod" a1="(?:[ugoa]*\+[rwx]*s[rwx]*|[2-7][0-7]{3})"</regex>
+    <description>Đặt bit SUID/SGID cho tệp: $(audit.execve.a2) (auid $(audit.auid))</description>
+    <mitre><id>T1548.001</id></mitre>
+    <group>linux_server_pack,privilege_escalation,</group>
+  </rule>
+
+  <!-- ===== Gói Máy chủ Linux: tệp nhạy cảm bị sửa (auditd -w … -p wa, theo thời gian thực, biết chương trình + người) ===== -->
+  <rule id="100710" level="8">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_identity$</field>
+    <description>Tệp tài khoản hệ thống bị sửa: $(audit.file.name) bởi $(audit.exe) (auid $(audit.auid))</description>
+    <mitre><id>T1098</id></mitre>
+    <group>linux_server_pack,account_changed,</group>
+  </rule>
+  <rule id="100711" level="12">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_priv$</field>
+    <description>Cấu hình sudo bị sửa: $(audit.file.name) bởi $(audit.exe) (auid $(audit.auid)) — có thể cấp quyền root trái phép</description>
+    <mitre><id>T1548.003</id></mitre>
+    <group>linux_server_pack,privilege_escalation,</group>
+  </rule>
+  <rule id="100712" level="8">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_sshd$</field>
+    <description>Cấu hình SSH server bị sửa: $(audit.file.name) bởi $(audit.exe) (auid $(audit.auid))</description>
+    <group>linux_server_pack,config_changed,</group>
+  </rule>
+  <rule id="100713" level="10">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_persist$</field>
+    <description>Lịch chạy tự động / dịch vụ bị thêm hoặc sửa: $(audit.file.name) bởi $(audit.exe) (auid $(audit.auid))</description>
+    <mitre><id>T1053.003</id><id>T1543.002</id></mitre>
+    <group>linux_server_pack,persistence,</group>
+  </rule>
+  <rule id="100714" level="4">
+    <if_sid>100713</if_sid>
+    <field name="audit.exe" type="pcre2">/(?:dpkg|rpm|dnf|yum|microdnf|zypper|packagekitd|systemctl|systemd)$</field>
+    <description>Lịch chạy / dịch vụ đổi do trình quản lý gói hoặc systemctl: $(audit.file.name) ($(audit.exe))</description>
+    <group>linux_server_pack,</group>
+  </rule>
+  <rule id="100715" level="12">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_kmod$</field>
+    <field name="audit.auid" negate="yes">^4294967295$</field>
+    <description>Nạp / gỡ module nhân Linux do người dùng: $(audit.exe) (auid $(audit.auid)) — rootkit thường dùng cách này</description>
+    <mitre><id>T1547.006</id></mitre>
+    <group>linux_server_pack,rootkit,</group>
+  </rule>
+  <rule id="100716" level="3">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_kmod$</field>
+    <field name="audit.auid">^4294967295$</field>
+    <description>Hệ thống nạp module nhân: $(audit.exe)</description>
+    <group>linux_server_pack,</group>
+  </rule>
+
+  <!-- ===== Gói Máy chủ Linux: khoá SSH được thêm (FIM thời gian thực trên /root/.ssh, /home/*/.ssh) ===== -->
+  <rule id="100717" level="10">
+    <if_sid>550,554</if_sid>
+    <field name="file" type="pcre2">/\.ssh/authorized_keys2?$</field>
+    <description>Khoá đăng nhập SSH bị thêm / sửa: $(file) — có thể là cửa hậu đăng nhập không cần mật khẩu</description>
+    <mitre><id>T1098.004</id></mitre>
+    <group>ossec,syscheck,syscheck_file,linux_server_pack,persistence,</group>
+  </rule>
+
+  <!-- ===== Gói Máy chủ web: tiến trình do máy chủ web (www-data/nginx/apache) chạy — dấu hiệu webshell ===== -->
+  <rule id="100720" level="5">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^vce_webexec$</field>
+    <description>Máy chủ web chạy chương trình $(audit.exe)</description>
+    <group>web_server_pack,web_exec,</group>
+  </rule>
+  <rule id="100721" level="8">
+    <if_sid>100720</if_sid>
+    <field name="audit.exe" type="pcre2">/(?:ba|da|z|k|c|tc|a)?sh$|/busybox$</field>
+    <description>Máy chủ web mở trình lệnh $(audit.exe) — xem lệnh chạy tiếp theo</description>
+    <mitre><id>T1505.003</id></mitre>
+    <group>web_server_pack,web_exec,</group>
+  </rule>
+  <rule id="100722" level="12">
+    <if_sid>100720</if_sid>
+    <field name="audit.exe" type="pcre2">/(?:id|whoami|uname|hostname|ifconfig|ip|netstat|ss|ps|nc|ncat|netcat|socat|curl|wget|python[\d.]*|perl|ruby|lua|base64|crontab|useradd|passwd|chmod|nohup|setsid|mkfifo)$</field>
+    <description>Máy chủ web chạy lệnh dò thông tin / tải về / kết nối ra ngoài: $(audit.exe) $(audit.execve.a1) — nghi bị chèn webshell</description>
+    <mitre><id>T1505.003</id></mitre>
+    <group>web_server_pack,web_exec,attack,</group>
+  </rule>
+
+  <!-- ===== Gói Máy chủ web: tệp mã chạy được xuất hiện / bị sửa trong thư mục web (FIM thời gian thực) ===== -->
+  <rule id="100730" level="12">
+    <if_sid>554</if_sid>
+    <field name="file" type="pcre2">(?i)/(?:www|htdocs|html|public_html|wwwroot|webapps|public)/.*\.(?:php\d?|phtml|phar|pht|jspx?|aspx?|ashx|asmx|cer|cgi|pl)$</field>
+    <description>Tệp mã chạy được MỚI trong thư mục web: $(file) — nghi webshell</description>
+    <mitre><id>T1505.003</id></mitre>
+    <group>ossec,syscheck,syscheck_entry_added,syscheck_file,web_server_pack,webshell,</group>
+  </rule>
+  <rule id="100731" level="8">
+    <if_sid>550</if_sid>
+    <field name="file" type="pcre2">(?i)/(?:www|htdocs|html|public_html|wwwroot|webapps|public)/.*\.(?:php\d?|phtml|phar|pht|jspx?|aspx?|ashx|asmx|cer|cgi|pl)$</field>
+    <description>Mã nguồn web bị sửa: $(file) — đối chiếu với lịch cập nhật website</description>
+    <mitre><id>T1505.003</id></mitre>
+    <group>ossec,syscheck,syscheck_entry_modified,syscheck_file,web_server_pack,webshell,</group>
+  </rule>
+  <rule id="100732" level="13">
+    <if_sid>100730</if_sid>
+    <field name="file" type="pcre2">(?i)/(?:uploads?|images?|media|files|tmp|cache|assets)/</field>
+    <description>Tệp mã chạy được MỚI trong thư mục tải lên / ảnh của website: $(file) — gần như chắc chắn là webshell</description>
+    <mitre><id>T1505.003</id></mitre>
+    <group>ossec,syscheck,syscheck_entry_added,syscheck_file,web_server_pack,webshell,</group>
+  </rule>
+  <rule id="100733" level="10">
+    <if_sid>550,554</if_sid>
+    <field name="file" type="pcre2">(?i)/(?:www|htdocs|html|public_html|wwwroot|webapps|public)/(?:.*/)?(?:\.htaccess|\.user\.ini|web\.config)$</field>
+    <description>Tệp cấu hình máy chủ web trong thư mục website bị thêm / sửa: $(file) — có thể dùng để chạy mã ẩn trong tệp ảnh</description>
+    <mitre><id>T1505.003</id></mitre>
+    <group>ossec,syscheck,syscheck_file,web_server_pack,webshell,</group>
+  </rule>
+
+  <!-- ===== Gói Máy chủ web: dò mật khẩu trang đăng nhập (ứng dụng trả 200 kèm thông báo sai; luật gốc 31151 chỉ bắt mã 4xx, 31510 chỉ WordPress/Joomla) ===== -->
+  <rule id="100740" level="3">
+    <if_sid>31108,31100,31530</if_sid>
+    <regex type="pcre2">"POST (?i:/[^ ?"]*(?:login|signin|sign-in|logon|auth|authenticate|session|administrator|admin)[^ ?"]*)(?:\?[^ "]*)? HTTP</regex>
+    <description>Gửi biểu mẫu đăng nhập web $(url) từ $(srcip) (mã $(id))</description>
+    <group>web_server_pack,web_login,</group>
+  </rule>
+  <rule id="100741" level="10" frequency="12" timeframe="120">
+    <if_matched_sid>100740</if_matched_sid>
+    <same_source_ip />
+    <description>Dò mật khẩu trang đăng nhập web: $(srcip) gửi ≥12 lần đăng nhập trong 2 phút ($(url))</description>
+    <mitre><id>T1110</id></mitre>
+    <group>web_server_pack,web_login,authentication_failures,attack,</group>
+  </rule>
+  <!-- ===== Gói Máy tính Windows (nhóm may-tinh-windows) — luật gốc Wazuh đã bắt: tạo tài khoản (60109), thêm vào nhóm (60144),
+       thêm vào nhóm Administrators (60154, mức 12), đăng nhập sai / khoá tài khoản (60122, 60115, 60204), RDP (92653), Defender phát hiện mã độc (62123), gắn thiết bị (60227),
+       dịch vụ mới (61138), xoá nhật ký (63103). Các luật dưới đây: thêm phần còn thiếu và nâng / hạ mức cho đúng với máy nhân viên.
+       Trường của sự kiện Windows: win.system.*, win.eventdata.* (Wazuh hạ chữ cái đầu: ScriptBlockText → scriptBlockText).
+       Đường dẫn trong toàn vẹn tệp trên Windows bị Wazuh viết thường → so khớp (?i). -->
+  <!-- xác nhận: phần trên máy (vncybereye/packs/host-setup-windows.ps1) ghi một sự kiện Application nguồn VNCyberEye bằng eventcreate (cần quyền quản trị) -->
+  <rule id="100770" level="3">
+    <if_sid>60600</if_sid>
+    <field name="win.system.providerName">^VNCyberEye$</field>
+    <field name="win.system.message" type="pcre2">vncybereye-pack pack=may-tinh-windows version=\d+ result=ok</field>
+    <description>Đã cài gói bảo vệ Máy tính Windows: chính sách ghi nhận đã bật, nhật ký về tới máy chủ</description>
+    <group>pack_installed,windows_pc_pack,</group>
+  </rule>
+  <rule id="100771" level="8">
+    <if_sid>60600, 60601, 60602</if_sid>
+    <field name="win.system.providerName">^VNCyberEye$</field>
+    <field name="win.system.message" type="pcre2">vncybereye-pack pack=\S+ version=\d+ result=loi</field>
+    <description>Cài gói bảo vệ trên máy Windows CHƯA xong — xem lý do (why=…) trong sự kiện gốc</description>
+    <group>pack_installed,windows_pc_pack,</group>
+  </rule>
+
+  <!-- PowerShell (cần ghi nhận khối lệnh — host-setup-windows.ps1 bật): tải mã về rồi chạy, lệnh mã hoá, vô hiệu AMSI / Defender -->
+  <rule id="100772" level="12">
+    <if_sid>91801, 91802</if_sid>
+    <field name="win.system.eventID">^4104$</field>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)\b(?:DownloadString|DownloadData|DownloadFile)\s*\(|\b(?:IEX|Invoke-Expression)\b[^\r\n]{0,200}(?:Net\.WebClient|Invoke-WebRequest|\biwr\b|Invoke-RestMethod|\birm\b|http)|(?:Net\.WebClient|Invoke-WebRequest|\biwr\b|Invoke-RestMethod|\birm\b)[^\r\n]{0,200}\|\s*(?:IEX|Invoke-Expression)\b|FromBase64String[^\r\n]{0,100}(?:\bIEX\b|Invoke-Expression|Reflection\.Assembly|\.Load\()|AmsiUtils|amsiInitFailed|Invoke-Mimikatz|sekurlsa::|Net\.Sockets\.TCPClient|Set-MpPreference\s[^\r\n]*-Disable\w*\s+(?:\$true|1)|Add-MpPreference\s[^\r\n]*-Exclusion</field>
+    <description>PowerShell chạy đoạn lệnh nguy hiểm trên $(win.system.computer): tải mã từ mạng rồi chạy / vô hiệu bảo vệ / đánh cắp mật khẩu</description>
+    <mitre><id>T1059.001</id><id>T1105</id><id>T1562.001</id></mitre>
+    <group>windows_pc_pack,attack,</group>
+  </rule>
+
+  <!-- Windows Defender: tắt bảo vệ thời gian thực / quét; thêm loại trừ (mã độc hay tự thêm thư mục của nó vào danh sách bỏ qua) -->
+  <rule id="100773" level="12">
+    <if_sid>62152</if_sid>
+    <description>Windows Defender bị tắt bảo vệ thời gian thực trên $(win.system.computer)</description>
+    <mitre><id>T1562.001</id></mitre>
+    <group>windows_pc_pack,defense_evasion,</group>
+  </rule>
+  <rule id="100774" level="12">
+    <if_sid>62100, 62101</if_sid>
+    <field name="win.system.eventID">^5010$|^5012$</field>
+    <description>Windows Defender bị tắt quét phần mềm gián điệp / virus trên $(win.system.computer)</description>
+    <mitre><id>T1562.001</id></mitre>
+    <group>windows_pc_pack,defense_evasion,</group>
+  </rule>
+  <rule id="100775" level="12">
+    <if_sid>62100, 62101</if_sid>
+    <field name="win.system.eventID">^5007$</field>
+    <field name="win.eventdata.newValue" type="pcre2">(?i)\\Exclusions\\(?:Paths|Extensions|Processes)\\</field>
+    <description>Windows Defender được thêm mục bỏ qua trên $(win.system.computer): $(win.eventdata.newValue)</description>
+    <mitre><id>T1562.001</id></mitre>
+    <group>windows_pc_pack,defense_evasion,</group>
+  </rule>
+
+  <!-- thiết bị gắn vào máy (6416, cần chính sách "Plug and Play"): ổ lưu trữ / điện thoại = đáng ghi; chuột, bàn phím… hạ mức (luật gốc 60227 để mức 8 cho mọi thiết bị) -->
+  <rule id="100777" level="6">
+    <if_sid>60227</if_sid>
+    <field name="win.eventdata.className">^DiskDrive$|^WPD$|^CDROM$|^Volume$</field>
+    <description>Gắn ổ lưu trữ ngoài (USB / điện thoại) vào $(win.system.computer): $(win.eventdata.deviceDescription)</description>
+    <mitre><id>T1052.001</id></mitre>
+    <group>windows_pc_pack,usb,</group>
+  </rule>
+  <rule id="100778" level="3">
+    <if_sid>60227</if_sid>
+    <description>Thiết bị ngoại vi gắn vào $(win.system.computer): $(win.eventdata.deviceDescription) ($(win.eventdata.className))</description>
+    <group>windows_pc_pack,usb,</group>
+  </rule>
+
+  <!-- dịch vụ mới chạy từ thư mục người dùng / thư mục tạm, hoặc chạy trình lệnh: cách cài cửa hậu phổ biến -->
+  <rule id="100779" level="12">
+    <if_sid>61138</if_sid>
+    <field name="win.eventdata.imagePath" type="pcre2">(?i)\\(?:Users|ProgramData|Temp|AppData|Windows\\Temp|PerfLogs)\\|\\(?:cmd|powershell|pwsh|mshta|rundll32|regsvr32|wscript|cscript)\.exe|%COMSPEC%</field>
+    <description>Dịch vụ mới chạy từ thư mục người dùng / thư mục tạm hoặc qua trình lệnh trên $(win.system.computer): $(win.eventdata.serviceName) → $(win.eventdata.imagePath)</description>
+    <mitre><id>T1543.003</id></mitre>
+    <group>windows_pc_pack,persistence,</group>
+  </rule>
+
+  <!-- xoá nhật ký bảo mật: luật gốc 63103 để mức 5; trên máy nhân viên gần như luôn là xoá dấu vết -->
+  <rule id="100780" level="12">
+    <if_sid>63103</if_sid>
+    <description>Nhật ký bảo mật Windows bị xoá trên $(win.system.computer) (bởi $(win.eventdata.subjectUserName))</description>
+    <mitre><id>T1070.001</id></mitre>
+    <group>windows_pc_pack,defense_evasion,</group>
+  </rule>
+
+  <!-- toàn vẹn tệp (agent.conf của nhóm): chương trình tự khởi động, mã độc tống tiền. Luật con của 550/553/554 phải tự ghi nhóm syscheck. -->
+  <rule id="100781" level="12">
+    <if_sid>554</if_sid>
+    <field name="file" type="pcre2">(?i)\\microsoft\\windows\\start menu\\programs\\startup\\[^\\]+$</field>
+    <description>Chương trình mới được đặt vào thư mục Khởi động (tự chạy khi đăng nhập): $(file)</description>
+    <mitre><id>T1547.001</id></mitre>
+    <group>ossec,syscheck,syscheck_entry_added,syscheck_file,windows_pc_pack,persistence,</group>
+  </rule>
+  <rule id="100782" level="13">
+    <if_sid>554</if_sid>
+    <field name="file" type="pcre2">(?i)\\users\\[^\\]+\\.*(?:\.(?:locked|encrypted|enc|crypt|crypted|cry|wncry|wcry|locky|cerber|zepto|odin|ryk|conti|lockbit|akira|phobos|djvu|basta|royal|8base)|\\(?:[^\\]*(?:decrypt|restore|recover|ransom)[^\\]*(?:files|instructions|readme|note|how)[^\\]*|(?:readme|how|help)[^\\]*(?:decrypt|restore|recover)[^\\]*)\.(?:txt|html?|hta|url))$</field>
+    <description>Tệp mang dấu hiệu mã độc tống tiền xuất hiện trong thư mục người dùng: $(file)</description>
+    <mitre><id>T1486</id></mitre>
+    <group>ossec,syscheck,syscheck_entry_added,syscheck_file,windows_pc_pack,ransomware,</group>
+  </rule>
+  <rule id="100783" level="2">
+    <if_sid>550</if_sid>
+    <field name="file" type="pcre2">(?i)^[a-z]:\\users\\[^\\]+\\(?:documents|desktop|pictures|downloads)\\</field>
+    <description>Tài liệu người dùng bị sửa: $(file)</description>
+    <group>ossec,syscheck,syscheck_entry_modified,syscheck_file,windows_pc_pack,</group>
+  </rule>
+  <rule id="100784" level="12" frequency="40" timeframe="60">
+    <if_matched_sid>100783</if_matched_sid>
+    <same_location />
+    <description>Hơn 40 tài liệu người dùng bị sửa trong 1 phút trên cùng một máy — nghi mã độc tống tiền đang mã hoá tệp</description>
+    <mitre><id>T1486</id></mitre>
+    <group>ossec,syscheck,syscheck_entry_modified,syscheck_file,windows_pc_pack,ransomware,</group>
+  </rule>
+
+  <!-- ===== Gói Thiết bị mạng: bộ định tuyến / bộ chuyển mạch / tường lửa gửi syslog THẲNG về máy chủ (remoted, cổng 514/udp) =====
+       Sự kiện syslog từ thiết bị có location = ĐỊA CHỈ IP nguồn (đo trên manager 4.14.11 thật); sự kiện của agent có location là đường dẫn tệp.
+       Cisco IOS, FortiGate, pfSense… đã có bộ giải mã + luật của Wazuh (giữ nguyên mức của chúng, không ghi đè ở đây);
+       các luật dưới đây phủ phần còn lại (MikroTik, Huawei, DrayTek, TP-Link, Ubiquiti… — hãng nào cũng được, so theo nội dung).
+       Không dùng ignore="…" để giới hạn: Wazuh tính ignore cho cả luật, không theo từng thiết bị (đo trên manager thật: thiết bị thứ hai bị nuốt). -->
+  <rule id="100760" level="2">
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <description>Nhật ký từ thiết bị mạng (chưa có luật riêng)</description>
+    <group>network_device_pack,</group>
+  </rule>
+  <!-- nhịp "thiết bị đang gửi" cho hãng chưa có luật: cứ 100 dòng / thiết bị / ngày ghi một cảnh báo mức 3 (không ngập kho cảnh báo) -->
+  <rule id="100761" level="3" frequency="100" timeframe="86400">
+    <if_matched_sid>100760</if_matched_sid>
+    <same_location />
+    <description>Thiết bị mạng đang gửi nhật ký (đã nhận ≥100 dòng chưa có luật riêng)</description>
+    <group>network_device_pack,</group>
+  </rule>
+
+  <!-- xác nhận: dòng thử quản trị viên gửi từ thiết bị (trang Bảo vệ hệ thống › Thiết bị mạng) — mọi hãng, kể cả hãng đã có bộ giải mã riêng (if_group syslog) -->
+  <rule id="100793" level="3">
+    <if_group>syslog</if_group>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <match>vncybereye-test</match>
+    <description>Thiết bị mạng gửi dòng thử: nhật ký đã về tới máy chủ VNCyberEye</description>
+    <group>pack_installed,network_device_pack,</group>
+  </rule>
+
+  <!-- luật theo nội dung: con của 100760 (dòng chưa ai nhận) và của luật syslog chung 1002 / 2501 (bắt chữ "failed"/"error") — CHỈ khi nguồn là thiết bị -->
+  <rule id="100750" level="3">
+    <if_sid>100760, 1002, 2501</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)\blogged (?:in|on)\b|\blog(?:in|on) (?:success|succeeded|ok)|succeeded in logging in|\bLOGIN_SUCCESS\b|accepted (?:password|publickey)|\buser \S+ login\b</regex>
+    <description>Đăng nhập quản trị thiết bị mạng thành công</description>
+    <mitre><id>T1078</id></mitre>
+    <group>network_device_pack,authentication_success,</group>
+  </rule>
+  <rule id="100751" level="5">
+    <if_sid>100760, 1002, 2501</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)\blog(?:in|on) (?:fail|failure|failed|incorrect|denied)|failed to log ?(?:in|on)|\bLOGIN_?FAIL|authentication (?:fail|failure|failed)|(?:bad|invalid|wrong|incorrect) (?:password|user ?name|credentials)|\bauth(?:entication)? error</regex>
+    <description>Đăng nhập thiết bị mạng thất bại</description>
+    <mitre><id>T1110</id></mitre>
+    <group>network_device_pack,authentication_failed,</group>
+  </rule>
+  <rule id="100752" level="10" frequency="5" timeframe="120">
+    <if_matched_sid>100751</if_matched_sid>
+    <same_location />
+    <description>Dò mật khẩu thiết bị mạng: ≥5 lần đăng nhập thất bại trong 2 phút</description>
+    <mitre><id>T1110</id></mitre>
+    <group>network_device_pack,authentication_failures,attack,</group>
+  </rule>
+  <rule id="100753" level="6">
+    <if_sid>100760, 1002</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)\bconfig(?:uration)? (?:was |has been )?(?:changed|modified|saved|updated|committed)|\b(?:changed|modified|added|removed|deleted) by \S+|\bcommit (?:complete|succeeded)|write memory|copy running-config|\bUI_COMMIT\b</regex>
+    <description>Cấu hình thiết bị mạng bị thay đổi</description>
+    <mitre><id>T1562.004</id></mitre>
+    <group>network_device_pack,config_changed,</group>
+  </rule>
+  <rule id="100754" level="3">
+    <if_sid>100760</if_sid>
+    <regex type="pcre2">(?i)\bCMDRECORD\b|recorded command|\bcmd(?:line)?=|command (?:executed|entered)|\bexecuted command\b</regex>
+    <description>Lệnh quản trị được chạy trên thiết bị mạng</description>
+    <group>network_device_pack,audit_command,</group>
+  </rule>
+  <rule id="100755" level="10">
+    <if_sid>100760, 1002, 100753, 100754</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)factory[ -]?(?:reset|default)|reset to (?:factory|default)|\berase (?:startup-config|nvram|flash)|write erase|config(?:uration)? (?:erased|cleared|reset)|\b(?:firmware|software|image) (?:upgrade|update|downgrade)|\bclear (?:log|logging)|log(?:s)? (?:cleared|deleted|erased)|logging (?:disabled|stopped)|no logging host</regex>
+    <description>Thiết bị mạng bị xoá cấu hình / đổi firmware / xoá hoặc tắt nhật ký</description>
+    <mitre><id>T1070</id><id>T1601</id></mitre>
+    <group>network_device_pack,defense_evasion,</group>
+  </rule>
+  <rule id="100756" level="8">
+    <if_sid>100760, 1002, 100753, 100754</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)\b(?:user|account|admin(?:istrator)?)\s+\S+\s+(?:was |has been )?(?:added|created)|\b(?:new|add(?:ed)?|create[d]?) (?:local[ -])?(?:user|account|admin(?:istrator)?)\b|password (?:was |has been )?(?:changed|modified|reset)|\bprivilege (?:level )?(?:changed|15)</regex>
+    <description>Tài khoản / mật khẩu quản trị thiết bị mạng bị thêm hoặc đổi</description>
+    <mitre><id>T1098</id></mitre>
+    <group>network_device_pack,account_changed,</group>
+  </rule>
+  <rule id="100757" level="6">
+    <if_sid>100760, 1002</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)\b(?:system |device |router )?(?:is )?(?:rebooting|rebooted|restarting|restarted)\b|\breload requested\b|\bcold ?start\b|\bsystem (?:started|startup|boot)|\bpower(?:ed)? (?:on|failure|loss)</regex>
+    <description>Thiết bị mạng khởi động lại / mất điện</description>
+    <group>network_device_pack,</group>
+  </rule>
+  <rule id="100758" level="4">
+    <if_sid>100760, 1002</if_sid>
+    <location type="pcre2">^\d{1,3}(?:\.\d{1,3}){3}$</location>
+    <regex type="pcre2">(?i)\blink (?:is )?down\b|changed state to down|\b(?:interface|port|ether\d*|ge-\S+|eth\S*) \S* ?(?:is )?(?:link )?down\b|\bport \S+ (?:link )?down\b</regex>
+    <description>Cổng / giao diện mạng của thiết bị bị ngắt</description>
+    <group>network_device_pack,</group>
+  </rule>
+</group>

@@ -1,0 +1,330 @@
+1	Variables
+2	Data
+3	Metrics
+4	Add Series
+5	Clone Series
+6	Delete Series
+7	Label
+8	Toggle series editor
+9	Color rules
+10	Data
+11	Ignore global filter?
+12	Options
+13	Panel filter
+14	Panel options
+15	Metric missing {field}
+16	Select metric…
+17	Missing panel config for “{modelType}”
+18	Aggregation
+19	Alpha
+20	Beta
+21	Gamma
+22	Metric
+23	Select
+24	Model
+25	Holt-Linear
+26	Holt-Winters
+27	Holt-Winters
+28	Exponentially Weighted
+29	Simple
+30	Multiplicative
+31	Select
+32	False
+33	True
+34	Period
+35	Window must always be at least twice the size of your period
+36	Window Size
+37	Value:
+38	No
+39	No data to display for the selected metrics
+40	Build time-series using a visual pipeline interface
+41	TSVB
+42	Aggregation
+43	Field
+44	Fill to:
+45	Mode:
+46	Band
+47	Line
+48	Percentile
+49	Shade (0 to 1):
+50	Aggregation
+51	Field
+52	Aggregation
+53	Metric
+54	Aggregation
+55	This aggregation should only be applied to {link}, it is a shortcut for applying max, derivative and positive only to a field.
+56	monotonically increasing numbers
+57	Select scale...
+58	Scale
+59	Field
+60	Please verify you are only using markdown, known variables, and built-in Handlebars expressions
+61	Error processing your markdown
+62	{badVar} is an unknown variable
+63	Please verify you are only using markdown, known variables, and built-in Handlebars expressions
+64	Aggregation
+65	Lag
+66	Metric
+67	The aggregations key is missing from the response, check your permissions for this request.
+68	There should only be one series per request.
+69	Aggregation
+70	Function
+71	Avg
+72	Cumulative Sum
+73	Max
+74	Min
+75	Overall Avg
+76	Overall Max
+77	Overall Min
+78	Overall Sum
+79	Sum
+80	Series Agg is not compatible with the table visualization.
+81	Filter
+82	Missing Series component for panel type: {panelType}
+83	Offset series time by (1m, 1h, 1w, 1d)
+84	Override Index Pattern?
+85	eg. {templateExample}
+86	Template
+87	Drag to sort
+88	Drag to sort
+89	Group by
+90	Group by
+91	Query string
+92	Label
+93	Label
+94	Group by
+95	Everything
+96	Filter
+97	Filters
+98	Terms
+99	By
+100	Doc Count (default)
+101	Ascending
+102	Descending
+103	Direction
+104	Exclude
+105	Group by
+106	Include
+107	Order by
+108	Size
+109	Terms
+110	Top
+111	Aggregation
+112	Static Value
+113	Aggregation
+114	Field
+115	Aggregation
+116	Field
+117	Mode
+118	Bounds Band
+119	Lower Bound
+120	Raw
+121	Upper Bound
+122	Sigma
+123	Aggregation
+124	Metric
+125	Mode
+126	Bounds Band
+127	Lower Bound
+128	Raw
+129	Upper Bound
+130	Sigma
+131	Add Series
+132	Aggregate function
+133	Avg
+134	Clone Series
+135	Color rules
+136	This column is not sortable
+137	Cumulative Sum
+138	Column label
+139	Columns
+140	For the table visualization you need to define a field to group by using a terms aggregation.
+141	Group by field
+142	Rows
+143	Delete Series
+144	Field
+145	Filter
+146	Label
+147	Label
+148	Max
+149	Min
+150	No results available.
+151	No results available. You must choose a group by field for this visualization.
+152	Data
+153	Ignore global filter?
+154	This supports mustache templating. {key} is set to the term.
+155	Item url
+156	Panel filter
+157	Panel options
+158	Overall Avg
+159	Overall Max
+160	Overall Min
+161	Overall Sum
+162	Show trend arrows?
+163	Sum
+164	Metrics
+165	Options
+166	eg.{templateExample}
+167	Template
+168	Toggle series editor
+169	Add Series
+170	Axis max
+171	Axis min
+172	Axis position
+173	Bar
+174	Chart type
+175	Fill (0 to 1)
+176	Line width
+177	Stacked
+178	Chart type
+179	Fill (0 to 1)
+180	Line width
+181	Point size
+182	Stacked
+183	Steps
+184	Clone Series
+185	Default palette
+186	Delete Series
+187	Filter
+188	Gradient
+189	Hidden
+190	Hide in legend
+191	Label
+192	Left
+193	Line
+194	None
+195	Offset series time by (1m, 1h, 1w, 1d)
+196	Override Index Pattern?
+197	Percent
+198	Rainbow
+199	Right
+200	Separate axis?
+201	Split color theme
+202	Stacked
+203	Stacked within series
+204	Metrics
+205	Options
+206	eg.{templateExample}
+207	Template
+208	Toggle series editor
+209	Annotations
+210	Data
+211	Bottom
+212	Left
+213	Right
+214	Axis max
+215	Axis min
+216	Axis position
+217	Axis scale
+218	Background color:
+219	Data
+220	Display grid
+221	Ignore global filter?
+222	Legend position
+223	Panel filter
+224	Panel options
+225	Show legend?
+226	Style
+227	Tooltip
+228	Left
+229	Right
+230	Log
+231	Normal
+232	Show all values
+233	Show focused values
+234	Avg
+235	Asc
+236	Min
+237	Sum
+238	Concatenate
+239	Select...
+240	Aggregate with
+241	Aggregation
+242	Field
+243	Select...
+244	Order by
+245	Order
+246	Desc
+247	Desc
+248	Size
+249	Add Series
+250	Clone Series
+251	Data
+252	Delete Series
+253	Label
+254	Background color:
+255	Color rules
+256	Data
+257	Ignore global filter?
+258	This supports mustache templating. {key} is set to the term.
+259	Item url
+260	Panel filter
+261	Panel options
+262	Style
+263	Metrics
+264	Options
+265	Toggle series editor
+266	auto
+267	per day
+268	per day
+269	per second
+270	per hour
+271	per minute
+272	The {modelType} aggregation is no longer supported.
+273	The {modelType} aggregation is currently unsupported.
+274	Split by {modelType} is unsupported.
+275	Your query attempted to fetch too much data. Reducing the time range or changing the interval used usually fixes the issue.
+276	Variable name
+277	Variable name
+278	Apply changes
+279	Auto apply
+280	The changes to this visualization have not been applied.
+281	The latest changes have been applied.
+282	The changes will be automatically applied.
+283	Interval: {panelInterval}
+284	Gauge
+285	Metric
+286	Table
+287	Time Series
+288	Top N
+289	Yes
+290	Error formatting spec
+291	Reformat as HJSON
+292	Reformat as JSON, delete comments
+293	Vega documentation
+294	Vega editor options
+295	Vega help
+296	OpenSearch Dashboards Vega help
+297	Vega-Lite documentation
+298	{emsfile} {emsfileName} does not exist
+299	{dataUrlParam} with {dataUrlParamValue} requires {nameParam} parameter (name of the file)
+300	Vega visualization
+301	Construct line vega spec
+302	Data sets
+303	Data set
+304	{name} data grid
+305	Spec
+306	Signal values data grid
+307	Spec
+308	Copy to clipboard
+309	Signal
+310	Value
+311	Vega debug
+312	{mapStyleParam} was not found
+313	{minZoomPropertyName} and {maxZoomPropertyName} have been swapped
+314	Resetting {name} to {max}
+315	Resetting {name} to {min}
+316	{autointerval} must be either {trueValue} or a number
+317	{dataUrlParam} must not have legacy {legacyContext} and {bodyQueryConfigName} values at the same time
+318	{dataUrlParam} must not have {legacyContext} together with {context} or {timefield}
+319	Legacy {legacyContext} can either be {trueValue} (ignores time range picker), or it can be the name of the time field, e.g. {timestampParam}
+320	Legacy {urlParam}: {legacyUrl} should change to {result}
+321	{shiftParam} must be a numeric value
+322	{timefilter} property must be set to {trueValue}, {minValue}, or {maxValue}
+323	Unknown {unitParamName} value. Must be one of: [{unitParamValues}]
+324	Unnamed request #{index}
+325	{configName} must be an object
+326	{urlContext} and {timefield} must not be used when {queryParam} is set
+327	{dataUrlParam} must have query specified
+328	The number of documents returned by the query.
+329	The number of documents returned by the query.
+330	Hits

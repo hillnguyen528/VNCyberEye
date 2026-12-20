@@ -1,0 +1,7 @@
+name: Câu hỏi hoặc đề xuất
+description: Hỏi cách dùng, gặp khó khăn khi cài đặt, hoặc đề xuất tính năng
+labels: [question]
+body:
+  - type: textarea
+    attributes: {label: Nội dung, description: Bạn cần hỗ trợ gì hoặc muốn VNCyberEye có thêm gì?}
+    validations: {required: true}

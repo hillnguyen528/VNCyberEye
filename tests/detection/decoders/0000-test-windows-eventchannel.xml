@@ -1,0 +1,10 @@
+<!-- CHỈ DÙNG TRONG KIỂM THỬ (tests/detection/run.py gắn vào ruleset/decoders của container tạm), KHÔNG đưa lên manager.
+     Sự kiện Windows (eventchannel) đi qua hàng đợi riêng của analysisd mà wazuh-logtest không có → logtest giải mã thành "json"
+     và cả cây luật Windows gốc (60000…) không chạy. Bộ giải mã này đặt đúng tên + loại (ossec) của bộ giải mã gốc, nạp TRƯỚC
+     bộ giải mã json, tách trường bằng JSON_Decoder như bản gốc (win.system.*, win.eventdata.*) → luật Windows gốc lẫn luật gói chạy được.
+     Sự kiện trong cases.json: {"win": {...}} (runner gửi dạng gọn, không khoảng trắng). -->
+<decoder name="windows_eventchannel">
+  <type>ossec</type>
+  <prematch>^{"win":</prematch>
+  <plugin_decoder>JSON_Decoder</plugin_decoder>
+</decoder>

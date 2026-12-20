@@ -1,0 +1,459 @@
+<!--
+  CyberEye-aiguard — rule Wazuh tiếng Việt. ID 100300–100419 (tương quan: 100360–100362; Data Guard: 100390–100398, CyberEye-aiguard Gateway API: 100400–100409, chat AI trên web: 100410–100419)
+  Nguồn: events.json do aiguard ghi (log_format json) + Fibratus (Windows Event Log) + auditd (Linux).
+  Cài: copy vào /var/ossec/etc/rules/ (hoặc mount như vncybereye_rules.xml trong compose.yml)
+-->
+
+<group name="cybereye_aiguard,">
+
+  <!-- ===== Gốc ===== -->
+  <rule id="100300" level="0">
+    <decoded_as>json</decoded_as>
+    <field name="aiguard.product">^cybereye-aiguard$</field>
+    <description>CyberEye-aiguard: sự kiện</description>
+  </rule>
+
+  <!-- ===== Tiến trình AI ===== -->
+  <rule id="100301" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_process$</field>
+    <field name="aiguard.verdict">^allowed$</field>
+    <description>AI hợp lệ: $(aiguard.tool.name) chạy trên $(aiguard.host) (người dùng $(aiguard.process.user))</description>
+    <group>ai_usage,ai_allowed,</group>
+  </rule>
+
+  <rule id="100302" level="7">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_process$</field>
+    <field name="aiguard.verdict">^unlisted$</field>
+    <description>AI chưa phân loại: $(aiguard.tool.name) chạy trên $(aiguard.host) (người dùng $(aiguard.process.user))</description>
+    <group>ai_usage,ai_unlisted,</group>
+  </rule>
+
+  <rule id="100303" level="10">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_process$</field>
+    <field name="aiguard.verdict">^denied$</field>
+    <description>Vi phạm chính sách AI: $(aiguard.tool.name) chạy trên $(aiguard.host) (người dùng $(aiguard.process.user))</description>
+    <group>ai_usage,ai_violation,</group>
+  </rule>
+
+  <rule id="100304" level="12">
+    <if_sid>100302, 100303</if_sid>
+    <field name="aiguard.action">^kill$</field>
+    <field name="aiguard.result">^done$</field>
+    <description>Đã chặn AI: kết thúc $(aiguard.tool.name) trên $(aiguard.host) (người dùng $(aiguard.process.user))</description>
+    <group>ai_usage,ai_violation,ai_blocked,active_response,</group>
+  </rule>
+
+  <rule id="100305" level="13">
+    <if_sid>100302, 100303</if_sid>
+    <field name="aiguard.action">^kill$</field>
+    <field name="aiguard.result">^failed$</field>
+    <description>KHÔNG chặn được AI: $(aiguard.tool.name) trên $(aiguard.host) — cần xử lý thủ công</description>
+    <group>ai_usage,ai_violation,ai_block_failed,</group>
+  </rule>
+
+  <!-- ===== Lệnh do AI Agent thực thi ===== -->
+  <rule id="100310" level="4">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_child_exec$</field>
+    <description>$(aiguard.tool.name) thực thi $(aiguard.process.name) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_agent_exec,</group>
+    <mitre><id>T1059</id></mitre>
+  </rule>
+
+  <rule id="100311" level="10">
+    <if_sid>100310</if_sid>
+    <field name="aiguard.risk">^high$</field>
+    <description>AI Agent chạy công cụ rủi ro cao: $(aiguard.tool.name) → $(aiguard.process.name) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_agent_exec,ai_high_risk,</group>
+    <mitre><id>T1059</id><id>T1105</id></mitre>
+  </rule>
+
+  <!-- ===== Kết nối tới dịch vụ AI ===== -->
+  <rule id="100320" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_network$</field>
+    <field name="aiguard.verdict">^allowed$</field>
+    <description>$(aiguard.tool.name) kết nối $(aiguard.network.domain) từ $(aiguard.host)</description>
+    <group>ai_usage,ai_network,</group>
+  </rule>
+
+  <rule id="100321" level="4">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_network$</field>
+    <field name="aiguard.tool.id">^web-ai$</field>
+    <description>Dùng AI qua trình duyệt: $(aiguard.network.domain) từ $(aiguard.host) (người dùng $(aiguard.process.user))</description>
+    <group>ai_usage,ai_network,ai_web,</group>
+  </rule>
+
+  <rule id="100322" level="8">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_network$</field>
+    <field name="aiguard.tool.id">^unknown-ai-client$</field>
+    <field name="aiguard.network.kind">^api$</field>
+    <description>Ứng dụng chưa nhận diện gọi API AI: $(aiguard.process.name) → $(aiguard.network.domain) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_network,ai_unknown_client,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100323" level="10">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_network$</field>
+    <field name="aiguard.verdict">^denied$</field>
+    <description>AI bị cấm đang gửi dữ liệu: $(aiguard.tool.name) → $(aiguard.network.domain) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_network,ai_violation,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100324" level="6">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_network$</field>
+    <field name="aiguard.verdict">^unlisted$</field>
+    <field name="aiguard.tool.id" negate="yes">^web-ai$|^unknown-ai-client$</field>
+    <description>AI chưa phân loại kết nối $(aiguard.network.domain) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_network,</group>
+  </rule>
+
+  <!-- Ứng dụng có trình duyệt nhúng (Word/PowerPoint → m365.cloud.microsoft, Teams, máy ảo Android…) vào trang AI dạng WEB:
+       đo trên laptop thật = ~46 lần/tuần ở mức 8 với 100322 → hạ ngang 100321 (dùng AI qua trình duyệt). -->
+  <rule id="100325" level="4">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_network$</field>
+    <field name="aiguard.tool.id">^unknown-ai-client$</field>
+    <field name="aiguard.network.kind" negate="yes">^api$</field>
+    <description>$(aiguard.process.name) mở dịch vụ AI dạng web $(aiguard.network.domain) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_network,ai_web,</group>
+  </rule>
+
+  <!-- ===== Kiểm kê ===== -->
+  <rule id="100330" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_inventory$</field>
+    <description>Kiểm kê AI: $(aiguard.tool.name) đã cài trên $(aiguard.host) ($(aiguard.inventory.path))</description>
+    <group>ai_inventory,</group>
+  </rule>
+
+  <rule id="100331" level="5">
+    <if_sid>100330</if_sid>
+    <field name="aiguard.verdict">^denied$</field>
+    <description>Kiểm kê AI: công cụ bị cấm $(aiguard.tool.name) đã cài trên $(aiguard.host) ($(aiguard.inventory.user))</description>
+    <group>ai_inventory,ai_violation,</group>
+  </rule>
+
+  <!-- ===== Chính sách & sức khoẻ agent ===== -->
+  <rule id="100340" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^policy$</field>
+    <field name="aiguard.policy.status">^loaded$</field>
+    <description>CyberEye-aiguard nạp chính sách $(aiguard.policy_version) (chế độ $(aiguard.mode_vi)) trên $(aiguard.host)</description>
+    <group>ai_guard_policy,</group>
+  </rule>
+
+  <rule id="100341" level="12">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^policy$</field>
+    <field name="aiguard.policy.status">^signature_invalid$</field>
+    <description>Chữ ký chính sách AI không hợp lệ trên $(aiguard.host) — nghi can thiệp trái phép</description>
+    <group>ai_guard_policy,ai_guard_tamper,</group>
+    <mitre><id>T1562.001</id></mitre>
+  </rule>
+
+  <rule id="100342" level="8">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^policy$</field>
+    <field name="aiguard.policy.status">^load_error$</field>
+    <description>CyberEye-aiguard không nạp được chính sách trên $(aiguard.host): $(aiguard.policy.error)</description>
+    <group>ai_guard_policy,</group>
+  </rule>
+
+  <rule id="100350" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^agent_health$</field>
+    <description>CyberEye-aiguard hoạt động trên $(aiguard.host) (chế độ $(aiguard.mode_vi))</description>
+    <group>ai_guard_health,</group>
+  </rule>
+
+  <rule id="100351" level="9">
+    <if_sid>100350</if_sid>
+    <field name="aiguard.risk">^medium$</field>
+    <description>CyberEye-aiguard bị dừng trên $(aiguard.host)</description>
+    <group>ai_guard_health,ai_guard_tamper,</group>
+    <mitre><id>T1562.001</id></mitre>
+  </rule>
+
+  <rule id="100352" level="9">
+    <if_sid>100350</if_sid>
+    <field name="aiguard.health.elevated">^false$</field>
+    <description>CyberEye-aiguard chạy không đủ quyền trên $(aiguard.host) — không thể chặn tiến trình</description>
+    <group>ai_guard_health,</group>
+  </rule>
+
+  <!-- ===== Data Guard: AI truy cập dữ liệu mật ===== -->
+  <rule id="100390" level="12">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^ai_data_access$</field>
+    <description>AI truy cập dữ liệu được bảo vệ: $(aiguard.tool.name) → $(aiguard.data.path) trên $(aiguard.host) ($(aiguard.data.access))</description>
+    <group>ai_usage,ai_data_access,ai_violation,data_guard,</group>
+    <mitre><id>T1005</id></mitre>
+  </rule>
+
+  <rule id="100391" level="14">
+    <if_sid>100390</if_sid>
+    <field name="aiguard.data.level">^TỐI MẬT$|^TUYỆT MẬT$</field>
+    <description>AI truy cập tài liệu $(aiguard.data.level): $(aiguard.tool.name) → $(aiguard.data.path) trên $(aiguard.host)</description>
+    <group>ai_usage,ai_data_access,ai_violation,data_guard,</group>
+    <mitre><id>T1005</id></mitre>
+  </rule>
+
+  <rule id="100392" level="12">
+    <if_sid>100390, 100391</if_sid>
+    <field name="aiguard.result">^done$</field>
+    <description>Đã chặn AI truy cập dữ liệu mật: kết thúc $(aiguard.tool.name) trên $(aiguard.host) ($(aiguard.data.path))</description>
+    <group>ai_usage,ai_data_access,ai_violation,ai_blocked,data_guard,</group>
+  </rule>
+
+  <rule id="100393" level="14">
+    <if_sid>100390, 100391</if_sid>
+    <field name="aiguard.result">^failed$</field>
+    <description>KHÔNG chặn được AI truy cập dữ liệu mật trên $(aiguard.host): $(aiguard.data.path) — cần xử lý ngay</description>
+    <group>ai_usage,ai_data_access,ai_violation,ai_block_failed,data_guard,</group>
+  </rule>
+
+  <!-- ===== Data Guard: quét tài liệu mật ===== -->
+  <rule id="100395" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^data_classified$</field>
+    <description>Tài liệu $(aiguard.data.level) trong vùng bảo vệ: $(aiguard.data.path) trên $(aiguard.host)</description>
+    <group>data_guard,data_classified,</group>
+  </rule>
+
+  <rule id="100396" level="8">
+    <if_sid>100395</if_sid>
+    <field name="aiguard.data.inside_protected">^false$</field>
+    <description>Tài liệu $(aiguard.data.level) nằm NGOÀI vùng bảo vệ: $(aiguard.data.path) trên $(aiguard.host) ($(aiguard.data.owner))</description>
+    <group>data_guard,data_classified,data_exposure,</group>
+  </rule>
+
+  <rule id="100397" level="11">
+    <if_sid>100396</if_sid>
+    <field name="aiguard.data.level">^TỐI MẬT$|^TUYỆT MẬT$</field>
+    <description>Tài liệu $(aiguard.data.level) nằm NGOÀI vùng bảo vệ: $(aiguard.data.path) trên $(aiguard.host) ($(aiguard.data.owner))</description>
+    <group>data_guard,data_classified,data_exposure,</group>
+  </rule>
+
+  <rule id="100398" level="3">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^data_scan$</field>
+    <description>Quét tài liệu mật trên $(aiguard.host): $(aiguard.scan.files) file, $(aiguard.scan.classified) tài liệu mật ($(aiguard.scan.new) mới)</description>
+    <group>data_guard,data_scan,</group>
+  </rule>
+
+  <!-- ===== CyberEye-aiguard Gateway: quét nội dung câu hỏi gửi tới AI (log của máy gateway) ===== -->
+  <rule id="100400" level="2">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^gateway_request$</field>
+    <description>CyberEye-aiguard Gateway: $(aiguard.gateway.user) gửi câu hỏi tới $(aiguard.gateway.provider)/$(aiguard.gateway.model)</description>
+    <group>ai_usage,ai_gateway,</group>
+  </rule>
+
+  <rule id="100401" level="5">
+    <if_sid>100400</if_sid>
+    <field name="aiguard.verdict">^alert$</field>
+    <description>CyberEye-aiguard Gateway ghi nhận dữ liệu nhạy cảm trong câu hỏi của $(aiguard.gateway.user): $(aiguard.dlp.rules)</description>
+    <group>ai_usage,ai_gateway,ai_dlp,</group>
+  </rule>
+
+  <rule id="100402" level="7">
+    <if_sid>100400</if_sid>
+    <field name="aiguard.verdict">^redact$</field>
+    <description>CyberEye-aiguard Gateway đã che dữ liệu nhạy cảm trước khi gửi $(aiguard.gateway.provider): $(aiguard.dlp.rules) ($(aiguard.gateway.user))</description>
+    <group>ai_usage,ai_gateway,ai_dlp,ai_redacted,</group>
+  </rule>
+
+  <rule id="100403" level="10">
+    <if_sid>100400</if_sid>
+    <field name="aiguard.verdict">^block$</field>
+    <field name="aiguard.result">^dlp$</field>
+    <description>CyberEye-aiguard Gateway CHẶN câu hỏi của $(aiguard.gateway.user) gửi $(aiguard.gateway.provider): $(aiguard.dlp.top_rule)</description>
+    <group>ai_usage,ai_gateway,ai_dlp,ai_violation,ai_blocked,ai_gw_dlp_block,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100404" level="13">
+    <if_sid>100403</if_sid>
+    <field name="aiguard.dlp.top_level">^TỐI MẬT$|^TUYỆT MẬT$</field>
+    <description>Cố gửi tài liệu $(aiguard.dlp.top_level) cho AI bên ngoài: $(aiguard.gateway.user) ($(aiguard.dlp.top_rule)) — đã chặn</description>
+    <group>ai_usage,ai_gateway,ai_dlp,ai_violation,ai_blocked,data_guard,ai_gw_dlp_block,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100405" level="6">
+    <if_sid>100400</if_sid>
+    <field name="aiguard.verdict">^block$</field>
+    <field name="aiguard.result">^external_denied$|^too_large$|^unparsable$</field>
+    <description>CyberEye-aiguard Gateway từ chối yêu cầu của $(aiguard.gateway.user): $(aiguard.result_vi)</description>
+    <group>ai_usage,ai_gateway,ai_blocked,</group>
+  </rule>
+
+  <rule id="100406" level="6">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^gateway_auth_failed$</field>
+    <description>CyberEye-aiguard Gateway: khoá truy cập không hợp lệ từ $(aiguard.gateway.client_ip)</description>
+    <group>ai_gateway,authentication_failed,</group>
+  </rule>
+
+  <rule id="100407" level="10" frequency="8" timeframe="120">
+    <if_matched_sid>100406</if_matched_sid>
+    <same_field>aiguard.gateway.client_ip</same_field>
+    <description>CyberEye-aiguard Gateway: dò khoá truy cập liên tục từ $(aiguard.gateway.client_ip)</description>
+    <group>ai_gateway,authentication_failures,</group>
+    <mitre><id>T1110</id></mitre>
+  </rule>
+
+  <rule id="100408" level="12" frequency="5" timeframe="600">
+    <if_sid>100403, 100404</if_sid>
+    <if_matched_group>ai_gw_dlp_block</if_matched_group>
+    <same_field>aiguard.gateway.user</same_field>
+    <description>$(aiguard.gateway.user) bị chặn gửi dữ liệu nhạy cảm cho AI nhiều lần trong 10 phút — cần làm việc với người dùng</description>
+    <group>ai_usage,ai_gateway,ai_dlp,ai_violation,</group>
+  </rule>
+
+  <rule id="100409" level="2">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^gateway_usage$</field>
+    <description>CyberEye-aiguard Gateway: $(aiguard.gateway.user) gửi $(aiguard.gateway.requests) yêu cầu tới $(aiguard.gateway.provider)/$(aiguard.gateway.model)</description>
+    <group>ai_usage,ai_gateway,gateway_usage,</group>
+  </rule>
+
+  <!-- ===== Chat AI trên WEB (extension trình duyệt → gateway /web/v1/*) ===== -->
+  <rule id="100410" level="2">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^web_prompt$</field>
+    <description>Chat AI web: $(aiguard.gateway.user) gửi $(aiguard.gateway.kind_vi) lên $(aiguard.gateway.site)</description>
+    <group>ai_usage,ai_web,</group>
+  </rule>
+
+  <rule id="100411" level="5">
+    <if_sid>100410</if_sid>
+    <field name="aiguard.verdict">^alert$</field>
+    <description>Chat AI web: dữ liệu nhạy cảm trong nội dung $(aiguard.gateway.user) gửi lên $(aiguard.gateway.site): $(aiguard.dlp.rules)</description>
+    <group>ai_usage,ai_web,ai_dlp,</group>
+  </rule>
+
+  <rule id="100412" level="7">
+    <if_sid>100410</if_sid>
+    <field name="aiguard.verdict">^redact$</field>
+    <description>Chat AI web: đã che $(aiguard.dlp.rules) trước khi $(aiguard.gateway.user) gửi lên $(aiguard.gateway.site)</description>
+    <group>ai_usage,ai_web,ai_dlp,ai_redacted,</group>
+  </rule>
+
+  <rule id="100413" level="10">
+    <if_sid>100410</if_sid>
+    <field name="aiguard.verdict">^block$</field>
+    <field name="aiguard.result">^dlp$</field>
+    <description>Chat AI web: CHẶN $(aiguard.gateway.user) gửi $(aiguard.gateway.kind_vi) lên $(aiguard.gateway.site): $(aiguard.dlp.top_rule)</description>
+    <group>ai_usage,ai_web,ai_dlp,ai_violation,ai_blocked,ai_web_dlp_block,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100414" level="13">
+    <if_sid>100413</if_sid>
+    <field name="aiguard.dlp.top_level">^TỐI MẬT$|^TUYỆT MẬT$</field>
+    <description>Cố đưa tài liệu $(aiguard.dlp.top_level) lên chat AI $(aiguard.gateway.site): $(aiguard.gateway.user) ($(aiguard.dlp.top_rule)) — đã chặn</description>
+    <group>ai_usage,ai_web,ai_dlp,ai_violation,ai_blocked,data_guard,ai_web_dlp_block,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100415" level="6">
+    <if_sid>100410</if_sid>
+    <field name="aiguard.verdict">^block$</field>
+    <field name="aiguard.result">^site_blocked$|^external_denied$|^upload_blocked$|^unparsable$</field>
+    <description>Chat AI web: từ chối $(aiguard.gateway.user) trên $(aiguard.gateway.site): $(aiguard.result_vi)</description>
+    <group>ai_usage,ai_web,ai_blocked,</group>
+  </rule>
+
+  <rule id="100416" level="2">
+    <if_sid>100300</if_sid>
+    <field name="aiguard.event_type">^web_activity$</field>
+    <description>Chat AI web: $(aiguard.message)</description>
+    <group>ai_usage,ai_web,</group>
+  </rule>
+
+  <rule id="100417" level="7">
+    <if_sid>100416</if_sid>
+    <field name="aiguard.result">^blocked_site$</field>
+    <description>$(aiguard.gateway.user) mở trang AI bị cấm $(aiguard.gateway.site) — extension đã chặn</description>
+    <group>ai_usage,ai_web,ai_violation,ai_blocked,</group>
+    <mitre><id>T1567</id></mitre>
+  </rule>
+
+  <rule id="100418" level="8">
+    <if_sid>100416</if_sid>
+    <field name="aiguard.result">^gateway_unreachable$</field>
+    <description>Extension của $(aiguard.gateway.user) không liên lạc được CyberEye-aiguard Gateway ($(aiguard.gateway.site)) — kiểm tra mạng / gateway</description>
+    <group>ai_usage,ai_web,ai_guard_health,</group>
+  </rule>
+
+  <rule id="100419" level="12" frequency="5" timeframe="600">
+    <if_sid>100413, 100414</if_sid>
+    <if_matched_group>ai_web_dlp_block</if_matched_group>
+    <same_field>aiguard.gateway.user</same_field>
+    <description>$(aiguard.gateway.user) bị chặn đưa dữ liệu nhạy cảm lên chat AI web nhiều lần trong 10 phút — cần làm việc với người dùng</description>
+    <group>ai_usage,ai_web,ai_dlp,ai_violation,</group>
+  </rule>
+
+  <!-- ===== Tương quan =====
+       if_matched_sid chỉ đếm sự kiện DỪNG đúng ở luật đó: lần bị chặn TỐI MẬT (100404/100414) hay đã kết thúc tiến trình (100304)
+       sẽ bị bỏ sót. Gateway/web: đếm theo NHÓM (if_matched_group) gắn trên cả hai luật cuối; tiến trình: 100360 + 100362 đếm riêng
+       (Wazuh đếm nhóm của 100303→100304 hai lần). Kiểm thử: aiguard*/repeated-*. -->
+  <rule id="100360" level="12" frequency="3" timeframe="600">
+    <if_matched_sid>100303</if_matched_sid>
+    <same_field>aiguard.host</same_field>
+    <description>Vi phạm chính sách AI lặp lại trên $(aiguard.host) (≥3 lần / 10 phút)</description>
+    <group>ai_usage,ai_violation,ai_repeated,</group>
+  </rule>
+
+  <rule id="100361" level="12" frequency="5" timeframe="300">
+    <if_matched_sid>100311</if_matched_sid>
+    <same_field>aiguard.host</same_field>
+    <description>AI Agent chạy liên tục công cụ rủi ro cao trên $(aiguard.host) (≥5 lần / 5 phút)</description>
+    <group>ai_usage,ai_agent_exec,ai_high_risk,</group>
+  </rule>
+
+  <!-- chế độ cưỡng chế: tiến trình bị kết thúc dừng ở 100304, không tới 100303 → đếm riêng -->
+  <rule id="100362" level="12" frequency="3" timeframe="600">
+    <if_matched_sid>100304</if_matched_sid>
+    <same_field>aiguard.host</same_field>
+    <description>AI bị cấm liên tục được mở lại trên $(aiguard.host) dù đã bị kết thúc (≥3 lần / 10 phút) — cần làm việc với người dùng</description>
+    <group>ai_usage,ai_violation,ai_repeated,</group>
+  </rule>
+</group>
+
+<!-- ===== Windows: cảnh báo Fibratus (ETW, thời gian thực) qua Windows Event Log ===== -->
+<group name="windows,fibratus,cybereye_aiguard,">
+  <rule id="100370" level="10">
+    <if_group>windows</if_group>
+    <field name="win.system.providerName">^Fibratus$</field>
+    <field name="win.system.message" type="pcre2">(?i)CyberEye-aiguard</field>
+    <description>Fibratus: $(win.system.message)</description>
+    <group>ai_usage,ai_realtime,</group>
+  </rule>
+</group>
+
+<!-- ===== Linux: auditd (execve thời gian thực, khoá cybereye_aiguard_*) ===== -->
+<group name="audit,cybereye_aiguard,">
+  <rule id="100380" level="7">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^cybereye_aiguard_exec$</field>
+    <description>auditd: thực thi công cụ AI $(audit.exe) trên $(agent.name) (auid $(audit.auid))</description>
+    <group>ai_usage,ai_realtime,</group>
+  </rule>
+  <rule id="100381" level="6">
+    <if_sid>80700</if_sid>
+    <field name="audit.key">^cybereye_aiguard_cfg$</field>
+    <description>auditd: truy cập cấu hình/khoá API của công cụ AI: $(audit.file.name) trên $(agent.name)</description>
+    <group>ai_usage,ai_realtime,</group>
+  </rule>
+</group>

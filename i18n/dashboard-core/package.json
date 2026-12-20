@@ -1,0 +1,32 @@
+{
+  "name": "opensearch-dashboards",
+  "description": "OpenSearch Dashboards is a browser based analytics and search dashboard for OpenSearch. OpenSearch Dashboards is a snap to setup and start using. OpenSearch Dashboards strives to be easy to get started with, while also being flexible and powerful, just like OpenSearch.",
+  "keywords": [
+    "opensearch-dashboards",
+    "opensearch",
+    "logstash",
+    "analytics",
+    "visualizations",
+    "dashboards",
+    "dashboarding"
+  ],
+  "version": "2.19.7",
+  "branch": "2.x",
+  "build": {
+    "number": "4141102710",
+    "sha": "7dc3252d844cd25761f8a776decb3f917c0f133f",
+    "distributable": true,
+    "release": true
+  },
+  "wazuh": {
+    "version": "4.14.11",
+    "revision": "1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opensearch-project/opensearch-dashboards.git"
+  },
+  "engines": {
+    "node": ">=14.20.1 <23"
+  }
+}

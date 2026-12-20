@@ -1,0 +1,11 @@
+# --- VNCyberEye: Việt hoá + thiết lập cố định (người dùng chỉ đọc không cần ghi UI setting) ---
+i18n.locale: "vi-VN"
+uiSettings.overrides:
+  "defaultIndex": "wazuh-alerts-*"
+  "timepicker:timeDefaults": '{"from":"now-24h","to":"now"}'
+  "timeline:max_buckets": 200000
+  "metaFields": ["_source", "_index"]
+  "dateFormat:tz": "Asia/Ho_Chi_Minh"
+  "dateFormat": "DD/MM/YYYY HH:mm:ss.SSS"
+  "dateFormat:dow": "Monday"
+  "timepicker:quickRanges": '[{"from":"now/d","to":"now/d","display":"Hôm nay"},{"from":"now/w","to":"now/w","display":"Tuần này"},{"from":"now-15m","to":"now","display":"15 phút qua"},{"from":"now-30m","to":"now","display":"30 phút qua"},{"from":"now-1h","to":"now","display":"1 giờ qua"},{"from":"now-24h","to":"now","display":"24 giờ qua"},{"from":"now-7d","to":"now","display":"7 ngày qua"},{"from":"now-30d","to":"now","display":"30 ngày qua"},{"from":"now-90d","to":"now","display":"90 ngày qua"},{"from":"now-1y","to":"now","display":"1 năm qua"}]'

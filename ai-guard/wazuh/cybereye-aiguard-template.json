@@ -1,0 +1,336 @@
+{
+ "index_patterns": [
+  "wazuh-alerts-4.x-*"
+ ],
+ "order": 1,
+ "mappings": {
+  "properties": {
+   "data": {
+    "properties": {
+     "aiguard": {
+      "properties": {
+       "action": {
+        "type": "keyword"
+       },
+       "data": {
+        "properties": {
+         "access": {
+          "type": "keyword"
+         },
+         "inside_protected": {
+          "type": "keyword"
+         },
+         "level": {
+          "type": "keyword"
+         },
+         "marker": {
+          "type": "keyword"
+         },
+         "owner": {
+          "type": "keyword"
+         },
+         "path": {
+          "type": "keyword"
+         },
+         "protected": {
+          "type": "keyword"
+         },
+         "sha256": {
+          "type": "keyword"
+         },
+         "size": {
+          "type": "long"
+         }
+        }
+       },
+       "dlp": {
+        "properties": {
+         "count": {
+          "type": "long"
+         },
+         "findings": {
+          "properties": {
+           "action": {
+            "type": "keyword"
+           },
+           "count": {
+            "type": "long"
+           },
+           "kind": {
+            "type": "keyword"
+           },
+           "rule": {
+            "type": "keyword"
+           },
+           "where": {
+            "type": "keyword"
+           }
+          }
+         },
+         "rules": {
+          "type": "keyword"
+         },
+         "top_kind": {
+          "type": "keyword"
+         },
+         "top_level": {
+          "type": "keyword"
+         },
+         "top_rule": {
+          "type": "keyword"
+         }
+        }
+       },
+       "event_type": {
+        "type": "keyword"
+       },
+       "gateway": {
+        "properties": {
+         "alerted": {
+          "type": "long"
+         },
+         "attachments": {
+          "type": "long"
+         },
+         "blocked": {
+          "type": "long"
+         },
+         "bytes_in": {
+          "type": "long"
+         },
+         "client_ip": {
+          "type": "keyword"
+         },
+         "department": {
+          "type": "keyword"
+         },
+         "error": {
+          "type": "keyword"
+         },
+         "model": {
+          "type": "keyword"
+         },
+         "path": {
+          "type": "keyword"
+         },
+         "prompt_chars": {
+          "type": "long"
+         },
+         "provider": {
+          "type": "keyword"
+         },
+         "redacted": {
+          "type": "long"
+         },
+         "requests": {
+          "type": "long"
+         },
+         "stream": {
+          "type": "keyword"
+         },
+         "user": {
+          "type": "keyword"
+         }
+        }
+       },
+       "health": {
+        "properties": {
+         "ai_processes": {
+          "type": "keyword"
+         },
+         "detections": {
+          "type": "keyword"
+         },
+         "elevated": {
+          "type": "keyword"
+         },
+         "kills": {
+          "type": "keyword"
+         },
+         "policy_hash": {
+          "type": "keyword"
+         },
+         "policy_verified": {
+          "type": "keyword"
+         },
+         "processes": {
+          "type": "keyword"
+         },
+         "scan_errors": {
+          "type": "keyword"
+         },
+         "signatures": {
+          "type": "keyword"
+         },
+         "uptime_seconds": {
+          "type": "keyword"
+         }
+        }
+       },
+       "host": {
+        "type": "keyword"
+       },
+       "inventory": {
+        "properties": {
+         "path": {
+          "type": "keyword"
+         },
+         "user": {
+          "type": "keyword"
+         },
+         "version": {
+          "type": "keyword"
+         }
+        }
+       },
+       "message": {
+        "type": "keyword"
+       },
+       "mode": {
+        "type": "keyword"
+       },
+       "network": {
+        "properties": {
+         "domain": {
+          "type": "keyword"
+         },
+         "ip": {
+          "type": "keyword"
+         },
+         "kind": {
+          "type": "keyword"
+         },
+         "port": {
+          "type": "keyword"
+         },
+         "remote_ip": {
+          "type": "keyword"
+         },
+         "remote_port": {
+          "type": "keyword"
+         },
+         "vendor": {
+          "type": "keyword"
+         }
+        }
+       },
+       "os": {
+        "type": "keyword"
+       },
+       "parent": {
+        "properties": {
+         "exe": {
+          "type": "keyword"
+         },
+         "name": {
+          "type": "keyword"
+         },
+         "pid": {
+          "type": "keyword"
+         }
+        }
+       },
+       "policy": {
+        "properties": {
+         "error": {
+          "type": "keyword"
+         },
+         "hash": {
+          "type": "keyword"
+         },
+         "path": {
+          "type": "keyword"
+         },
+         "status": {
+          "type": "keyword"
+         }
+        }
+       },
+       "policy_version": {
+        "type": "keyword"
+       },
+       "process": {
+        "properties": {
+         "chain": {
+          "type": "keyword"
+         },
+         "cmdline": {
+          "type": "keyword"
+         },
+         "exe": {
+          "type": "keyword"
+         },
+         "name": {
+          "type": "keyword"
+         },
+         "pid": {
+          "type": "keyword"
+         },
+         "sha256": {
+          "type": "keyword"
+         },
+         "user": {
+          "type": "keyword"
+         }
+        }
+       },
+       "product": {
+        "type": "keyword"
+       },
+       "profile": {
+        "type": "keyword"
+       },
+       "result": {
+        "type": "keyword"
+       },
+       "risk": {
+        "type": "keyword"
+       },
+       "scan": {
+        "properties": {
+         "classified": {
+          "type": "long"
+         },
+         "files": {
+          "type": "long"
+         },
+         "new": {
+          "type": "long"
+         },
+         "seconds": {
+          "type": "long"
+         },
+         "unreadable": {
+          "type": "long"
+         }
+        }
+       },
+       "tool": {
+        "properties": {
+         "category": {
+          "type": "keyword"
+         },
+         "id": {
+          "type": "keyword"
+         },
+         "name": {
+          "type": "keyword"
+         },
+         "vendor": {
+          "type": "keyword"
+         }
+        }
+       },
+       "verdict": {
+        "type": "keyword"
+       },
+       "version": {
+        "type": "keyword"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

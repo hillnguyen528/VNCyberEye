@@ -1,0 +1,138 @@
+1	Có dùng useNormalizedOpenSearchInterval cho phép gộp nhóm này hay không
+2	Có dùng scaleMetricValues cho phép gộp nhóm này hay không
+3	ID của phép gộp nhóm này
+4	Khoảng dùng cho phép gộp nhóm này
+5	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+6	Có dùng drop_partials cho phép gộp nhóm này hay không
+7	Có dùng scaleMetricValues cho phép gộp nhóm này hay không
+8	Trường dùng cho phép gộp nhóm này
+9	Số tài liệu tối thiểu cho phép gộp nhóm này
+10	Múi giờ dùng cho phép gộp nhóm này
+11	Có dùng useNormalizedOpenSearchInterval cho phép gộp nhóm này hay không
+12	{fieldName} mỗi {intervalDescription}
+13	Histogram theo ngày
+14	Nhãn tùy chỉnh cho phép gộp nhóm này
+15	Schema dùng cho phép gộp nhóm này
+16	Các khoảng (dạng tuần tự hóa) dùng cho phép gộp nhóm này.
+17	ID của phép gộp nhóm này
+18	Nhãn tùy chỉnh cho phép gộp nhóm này
+19	Múi giờ dùng cho phép gộp nhóm này.
+20	Trường dùng cho phép gộp nhóm này
+21	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+22	Khoảng ngày
+23	Nhãn tùy chỉnh cho phép gộp nhóm này
+24	Schema dùng cho phép gộp nhóm này
+25	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+26	Có bật phép gộp nhóm này hay không
+27	Nhãn tùy chỉnh cho phép gộp nhóm này
+28	Lọc kết quả theo vị trí điểm nằm trong khung giới hạn
+29	Bộ lọc
+30	Schema dùng cho phép gộp nhóm này
+31	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+32	Có bật phép gộp nhóm này hay không
+33	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+34	Các bộ lọc dùng cho phép gộp nhóm này
+35	Bộ lọc
+36	Có dùng độ chính xác tự động cho phép gộp nhóm này hay không
+37	Độ chính xác dùng cho phép gộp nhóm này.
+38	Nhãn tùy chỉnh cho phép gộp nhóm này
+39	Schema dùng cho phép gộp nhóm này
+40	Có dùng geocentroid cho phép gộp nhóm này hay không
+41	Có bật phép gộp nhóm này hay không
+42	Có lọc theo vùng viền (collar) hay không
+43	Nhãn tùy chỉnh cho phép gộp nhóm này
+44	Độ chính xác dùng cho phép gộp nhóm này.
+45	Trường dùng cho phép gộp nhóm này
+46	Có dùng độ chính xác tự động cho phép gộp nhóm này hay không
+47	Nhãn tùy chỉnh cho phép gộp nhóm này
+48	Schema dùng cho phép gộp nhóm này
+49	Có dùng geocentroid cho phép gộp nhóm này hay không
+50	Có bật phép gộp nhóm này hay không
+51	Nhãn tùy chỉnh cho phép gộp nhóm này
+52	Độ chính xác dùng cho phép gộp nhóm này.
+53	Trường dùng cho phép gộp nhóm này
+54	Độ chính xác dùng cho phép gộp nhóm này.
+55	Geohash
+56	Geotile
+57	Nhãn tùy chỉnh cho phép gộp nhóm này
+58	Schema dùng cho phép gộp nhóm này
+59	Với extended_bounds, bạn có thể "ép" histogram bắt đầu tạo nhóm từ một giá trị min cụ thể và tiếp tục tạo nhóm đến một giá trị max (kể cả khi không còn tài liệu).
+60	Khoảng dùng cho phép gộp nhóm này
+61	Có dùng has_extended_bounds cho phép gộp nhóm này hay không
+62	Có bật phép gộp nhóm này hay không
+63	IntervalBase dùng cho phép gộp nhóm này
+64	Có dùng min_doc_count cho phép gộp nhóm này hay không
+65	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+66	Tính khoảng để được khoảng chừng này cột
+67	Tính khoảng để được khoảng chừng này cột
+68	Trường dùng cho phép gộp nhóm này
+69	Histogram
+70	Tự động
+71	Tuần
+72	Ngày
+73	Mili giây
+74	Giờ
+75	Năm
+76	Phút
+77	Tháng
+78	Năm
+79	Nhãn tùy chỉnh cho phép gộp nhóm này
+80	Schema dùng cho phép gộp nhóm này
+81	Kiểu khoảng IP cho phép gộp nhóm này. Nhận một trong các giá trị: mask, fromTo.
+82	Có bật phép gộp nhóm này hay không
+83	Kiểu khoảng IP cho phép gộp nhóm này. Nhận một trong các giá trị: mask, fromTo.
+84	Nhãn tùy chỉnh cho phép gộp nhóm này
+85	Các khoảng (dạng tuần tự hóa) dùng cho phép gộp nhóm này.
+86	Trường dùng cho phép gộp nhóm này
+87	Các khoảng IP của {fieldName}
+88	Khoảng IPv4
+89	Nhãn tùy chỉnh cho phép gộp nhóm này
+90	Schema dùng cho phép gộp nhóm này
+91	Các khoảng (dạng tuần tự hóa) dùng cho phép gộp nhóm này.
+92	Có bật phép gộp nhóm này hay không
+93	Nhãn tùy chỉnh cho phép gộp nhóm này
+94	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+95	Trường dùng cho phép gộp nhóm này
+96	Khoảng
+97	Nhãn tùy chỉnh cho phép gộp nhóm này
+98	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+99	Schema dùng cho phép gộp nhóm này
+100	ID của phép gộp nhóm này
+101	Nhãn tùy chỉnh cho phép gộp nhóm này
+102	Độ trễ (ms) giữa các shard khi xử lý.
+103	Nhãn tùy chỉnh cho phép gộp nhóm này
+104	Schema dùng cho phép gộp nhóm này
+105	Các giá trị nhóm cụ thể cần đưa vào kết quả
+106	Loại trừ
+107	Trường dùng cho phép gộp nhóm này
+108	ID của phép gộp nhóm này
+109	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+110	Bao gồm
+111	Nhãn tùy chỉnh cho phép gộp nhóm này
+112	Schema dùng cho phép gộp nhóm này
+113	Các giá trị nhóm cụ thể cần loại khỏi kết quả
+114	Top {size} giá trị bất thường trong {fieldName}
+115	Giá trị nổi bật
+116	Nhãn tùy chỉnh cho phép gộp nhóm này
+117	Schema dùng cho phép gộp nhóm này
+118	Các giá trị nhóm cụ thể cần loại khỏi kết quả
+119	Loại trừ
+120	Thứ tự trả kết quả: asc (tăng) hoặc desc (giảm)
+121	Có bật phép gộp nhóm này hay không
+122	JSON nâng cao gửi kèm khi gửi phép gộp nhóm tới OpenSearch
+123	Bao gồm
+124	Nhãn tùy chỉnh cho phép gộp nhóm này
+125	Nhãn mặc định trong biểu đồ khi tài liệu thiếu trường.
+126	Thiếu
+127	Nhãn mặc định trong biểu đồ khi tài liệu thiếu trường.
+128	Trường dùng để sắp xếp kết quả
+129	Số nhóm tối đa cần lấy
+130	Tăng dần
+131	Cấu hình gộp nhóm dùng để sắp xếp kết quả
+132	Giảm dần
+133	Khi bật, gộp chung mọi nhóm vượt quá kích thước cho phép
+134	Request này đếm số tài liệu không thuộc tiêu chí của các nhóm dữ liệu.
+135	Khác
+136	Nhãn mặc định trong biểu đồ cho tài liệu thuộc nhóm Khác
+137	Nhóm Khác
+138	Trường dùng cho phép gộp nhóm này

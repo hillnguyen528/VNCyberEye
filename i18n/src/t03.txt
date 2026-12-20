@@ -1,0 +1,189 @@
+1	Dashboard mới
+2	{entityName}
+3	Chia sẻ
+4	Thêm
+5	Thêm
+6	Nhân bản
+7	Hủy
+8	Nhân bản dashboard
+9	Xác nhận nhân bản
+10	Xác nhận nhân bản
+11	Bấm {confirmClone} để nhân bản dashboard với tiêu đề trùng.
+12	Đã có dashboard tên {newDashboardName}.
+13	Hãy đặt tên mới cho dashboard.
+14	Sửa
+15	Hiện tiêu đề panel
+16	Dùng lề giữa các panel
+17	Tùy chọn
+18	Tùy chọn
+19	Nhân bản
+20	Lưu dashboard
+21	Mô tả
+22	Mỗi lần mở dashboard này, bộ lọc thời gian sẽ được đặt về thời gian đang chọn lúc lưu.
+23	Lưu thời gian cùng dashboard
+24	Tùy chọn
+25	Chia sẻ
+26	{title} (bản sao)
+27	Thêm panel vào dashboard
+28	Thêm panel vào dashboard
+29	Tạo mới
+30	chia sẻ
+31	Hủy chỉnh sửa và chuyển sang chế độ chỉ xem
+32	nhân bản
+33	thêm
+34	sửa
+35	lưu
+36	toàn màn hình
+37	Chế độ toàn màn hình
+38	tùy chọn
+39	Tùy chọn
+40	lưu
+41	hủy
+42	chia sẻ
+43	tùy chọn
+44	nhân bản
+45	Đường dẫn "dashboard/create" đã bị bỏ từ bản 6.0. Hãy cập nhật dấu trang.
+46	Cấu hình và sắp xếp các kênh thông báo.
+47	Gộp các tìm kiếm đồng thời
+48	Tùy chọn định tuyến request
+49	Tùy chọn định tuyến request tùy chỉnh
+50	Bỏ qua bộ lọc
+51	Số request shard đồng thời tối đa
+52	Không
+53	Khi đổi nguồn dữ liệu
+54	Tùy chỉnh
+55	Cho phép chọn shard nào xử lý request tìm kiếm.\n          <ul>\n            <li><strong>{sessionId}:</strong> mọi request tìm kiếm chạy trên cùng các shard.\n              Lợi ích là tái sử dụng bộ đệm shard giữa các request.</li>\n            <li><strong>{custom}:</strong> cho phép tự định nghĩa tùy chọn.\n              Dùng <strong>'courier:customRequestPreference'</strong> để đặt giá trị tùy chọn.</li>\n            <li><strong>{none}:</strong> không đặt tùy chọn.\n              Có thể nhanh hơn vì request được rải trên mọi bản sao shard.\n              Tuy nhiên kết quả có thể không nhất quán do các shard có thể ở trạng thái refresh khác nhau.</li>\n          </ul>
+56	Tùy chọn định tuyến request
+57	Mở rộng độ chính xác số
+58	Theo phản hồi
+59	Nâng cao
+60	Theo truy vấn
+61	Cho phép đặt tần suất cập nhật schema của data frame.\n          <ul>\n            <li><strong>{perSource}:</strong> nạp schema khi nguồn dữ liệu thay đổi.\n              Ví dụ mỗi lần đổi index pattern thì schema data frame được nạp lại.</li>\n            <li><strong>{perQuery}:</strong> nạp schema theo từng truy vấn tới nguồn dữ liệu.\n              Có thể tốn tài nguyên nhưng bảo đảm schema khớp tập kết quả.</li>\n            <li><strong>{perResponse}:</strong> nạp schema nếu nguồn dữ liệu trả về schema.\n              <strong>Chưa triển khai</strong>.</li>\n            <li><strong>{advanced}:</strong> nạp schema theo chu kỳ. Nếu schema không đổi thì chu kỳ tăng dần.\n              Nếu schema thay đổi thì chu kỳ đặt lại. <strong>Chưa triển khai</strong>.</li>\n          </ul>\n          <strong>Thử nghiệm</strong>: cần bật tính năng nâng cao truy vấn.
+62	Index mặc định
+63	Tô sáng kết quả
+64	định dạng numeral
+65	Định dạng byte
+66	định dạng numeral
+67	Định dạng tiền tệ
+68	Ánh xạ tên định dạng mặc định cho từng kiểu trường. Dùng "default" nếu kiểu trường không được nêu rõ.
+69	Tên định dạng theo kiểu trường
+70	Ngôn ngữ numeral
+71	Ngôn ngữ {numeralLanguageLink}
+72	Ngôn ngữ định dạng
+73	định dạng numeral
+74	Định dạng số
+75	định dạng numeral
+76	Định dạng phần trăm
+77	Số cột mục tiêu
+78	Số cột tối đa
+79	Giới hạn lịch sử
+80	Gợi ý mẫu index pattern
+81	Trường meta
+82	Ghim bộ lọc mặc định
+83	Cho phép ký tự đại diện ở đầu truy vấn
+84	Chiến lược nạp schema data frame
+85	Bật nâng cao truy vấn
+86	Tùy chọn
+87	Tùy chọn query string
+88	Gửi mọi trường trong request tìm kiếm
+89	Số tập dữ liệu tối đa trong danh sách gần đây
+90	Danh sách chặn ngôn ngữ truy vấn bổ sung
+91	DQL
+92	Lucene
+93	Ngôn ngữ truy vấn dùng cho thanh truy vấn. DQL là ngôn ngữ mới được xây dựng riêng cho OpenSearch Dashboards.
+94	ID phiên
+95	Rút gọn tên trường
+96	Tùy chọn
+97	{optionsLink} cho tham số sort của OpenSearch
+98	Đặt false để trình sửa bộ lọc không gợi ý giá trị cho trường.
+99	Trình sửa bộ lọc gợi ý giá trị
+100	30 phút qua
+101	24 giờ qua
+102	Danh sách khoảng thời gian hiện ở mục Chọn nhanh của bộ lọc thời gian. Đây là mảng đối tượng, mỗi đối tượng chứa "from", "to" (xem định dạng được chấp nhận) và "display" (tiêu đề hiển thị).
+103	7 ngày qua
+104	90 ngày qua
+105	1 giờ qua
+106	30 ngày qua
+107	1 năm qua
+108	định dạng được chấp nhận
+109	Khoảng thời gian chọn nhanh
+110	Chu kỳ làm mới mặc định của bộ lọc thời gian. "value" tính bằng mili giây.
+111	Chu kỳ làm mới bộ lọc thời gian
+112	15 phút qua
+113	Khoảng thời gian mặc định khi mở OpenSearch Dashboards mà chưa chọn
+114	Mặc định bộ lọc thời gian
+115	Tuần này
+116	{gte} {from} và {lt} {to}
+117	Nhóm mặc định
+118	 - Mở trong Log Explorer
+119	Xem mọi dữ liệu có sẵn
+120	Logic
+121	Byte
+122	Màu
+123	Ngày
+124	Ngày (nano giây)
+125	Tuần
+126	Ngày
+127	Mili giây
+128	Phút
+129	Giờ
+130	Năm
+131	Micro giây
+132	Nano giây
+133	Giây
+134	Tháng
+135	Dễ đọc
+136	trừ
+137	Tuần
+138	Ngày
+139	Giây
+140	Giờ
+141	Năm
+142	Phút
+143	Tháng
+144	Năm
+145	Mili giây
+146	Khoảng thời gian
+147	Địa chỉ IP
+148	Số
+149	Phần trăm
+150	Ngày tương đối
+151	Tra cứu tĩnh
+152	Chuỗi
+153	Giải mã tham số URL
+154	Chữ hoa
+155	- Không -
+156	Giải mã Base64
+157	Rút gọn dấu chấm
+158	Viết hoa chữ đầu
+159	Giải mã tham số URL
+160	Chuỗi rút gọn
+161	Url
+162	Âm thanh
+163	Âm thanh
+164	Liên kết
+165	Nạp một index pattern
+166	id index pattern cần nạp
+167	Chạy gộp nhóm AggConfig
+168	Request này truy vấn OpenSearch để lấy dữ liệu cho biểu đồ.
+169	Dữ liệu
+170	Thêm lớp hiển thị cảnh báo
+171	Thêm lớp hiển thị bất thường
+172	Truy vấn mẫu PPL
+173	Truy vấn mẫu SQL
+174	Truy vấn mẫu PPL
+175	Truy vấn mẫu SQL
+176	Đã đổi ngôn ngữ truy vấn sang {supportedLanguage}.
+177	Đã đổi ngôn ngữ
+178	Sửa script
+179	Lỗi khi chạy script Painless: '{script}'.
+180	Khoảng lịch không hợp lệ: {interval}, giá trị phải là 1
+181	Định dạng khoảng không hợp lệ: {interval}
+182	Nhóm
+183	Không
+184	Không
+185	Các khoảng {fieldName}
+186	Nhãn tùy chỉnh cho phép gộp nhóm này
+187	Có dùng drop_partials cho phép gộp nhóm này hay không
+188	Schema dùng cho phép gộp nhóm này
+189	Với extended_bounds, bạn có thể "ép" histogram bắt đầu tạo nhóm từ một giá trị min cụ thể và tiếp tục tạo nhóm đến một giá trị max (kể cả khi không còn tài liệu).

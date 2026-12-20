@@ -1,0 +1,144 @@
+1	\n        Trọng số mùa vụ từ 0 đến 1. Dữ liệu của bạn có dạng sóng không?\n        Tăng giá trị này sẽ làm các mùa gần đây quan trọng hơn, khiến dạng sóng thay đổi nhanh hơn.\n        Giảm giá trị sẽ làm mùa mới bớt quan trọng, khiến lịch sử quan trọng hơn.\n
+2	\n        Trọng số làm mượt từ 0 đến 1.\n        Tăng alpha sẽ làm chuỗi mới bám sát chuỗi gốc hơn.\n        Giảm alpha sẽ làm chuỗi mượt hơn
+3	\n        Trọng số xu hướng từ 0 đến 1.\n        Tăng beta sẽ làm đường tăng/giảm tiếp tục tăng/giảm lâu hơn.\n        Giảm beta sẽ làm hàm học xu hướng mới nhanh hơn
+4	\n      Số mùa cần lấy mẫu trước khi bắt đầu "dự đoán" trong chuỗi có tính mùa vụ.\n      (Chỉ dùng với gamma, mặc định: tất cả)
+5	\n    Lấy mẫu phần đầu của chuỗi và dùng nó để dự báo điều sẽ xảy ra\n    qua một số tham số tùy chọn. Nhìn chung hàm này không thực sự dự đoán\n    tương lai mà dự đoán điều đáng lẽ đang xảy ra theo dữ liệu quá khứ,\n    hữu ích cho phát hiện bất thường. Lưu ý giá trị null sẽ được điền bằng giá trị dự báo.
+6	\n    [thử nghiệm]\n    Lấy dữ liệu từ {worldbankUrl} theo đường dẫn tới chuỗi.\n    Worldbank chủ yếu cung cấp dữ liệu theo năm và thường chưa có dữ liệu năm hiện tại.\n    Thử {offsetQuery} nếu không có dữ liệu cho khoảng thời gian gần đây.
+7	\n    [thử nghiệm]\n    Lấy dữ liệu từ {worldbankUrl} theo tên quốc gia và chỉ số. Worldbank chủ yếu cung cấp\n    dữ liệu theo năm và thường chưa có dữ liệu năm hiện tại. Thử {offsetQuery} nếu không có dữ liệu cho khoảng\n    thời gian gần đây.
+8	 (thất bại)
+9	 Để bắt đầu thu thập,
+10	 Để dừng thu thập,
+11	Phép gộp nhóm "{schema}" phải chạy trước mọi nhóm khác!
+12	"{title}" trùng với một đối tượng đã có. Ghi đè?
+13	"{title}" trùng với nhiều đối tượng đã có. Ghi đè một trong số đó?
+14	Index pattern '{indexPatternTitle}' không có trường scripted tên '{fieldName}'
+15	(mọi tính năng)
+16	**ĐỪNG DÙNG**. Hữu ích khi gỡ lỗi hàm fit, nhưng bạn nên dùng bộ chọn khoảng thời gian
+17	+ {relatedConnections} liên quan
+18	+{itemsOfNumber} mục nữa
+19	,
+20	, {failedCount} bị lỗi
+21	- Mặc định -
+22	- phép gộp không hợp lệ -
+23	/ {total} bản ghi
+24	Không có định nghĩa báo cáo nào khớp điều kiện tìm kiếm. Hãy tìm lại.
+25	Không có báo cáo nào khớp điều kiện tìm kiếm. Hãy tìm lại
+26	1 ngày
+27	1 giờ
+28	1 tháng
+29	1 tuần
+30	1 năm
+31	Đã nhập 1 {useUpdatedUX, select, true {tài nguyên} other {đối tượng}}
+32	<
+33	< nhỏ hơn
+34	<= nhỏ hơn hoặc bằng
+35	> lớn hơn
+36	>= lớn hơn hoặc bằng
+37	Đã có cộng tác viên với ID này.
+38	Danh sách style mà máy chủ WMS hỗ trợ, phân tách bằng dấu phẩy. Thường để trống.
+39	Danh sách layer cần dùng, phân tách bằng dấu phẩy.
+40	Danh sách tên phép gộp nhóm, phân tách bằng dấu phẩy, ví dụ significant_terms, terms.\n            Tắt các phép gộp nhóm này trong biểu đồ.
+41	Danh sách đầy đủ các ứng dụng nằm trong menu bên trái.
+42	Bấm vào một điểm dữ liệu trên biểu đồ
+43	Bấm vào một điểm dữ liệu trên biểu đồ để kích hoạt hành động bên ngoài như mở bảng chi tiết, v.v.
+44	Một trường gắn với đối tượng này không còn tồn tại trong index pattern.
+45	Biểu đồ mục tiêu cho biết bạn còn cách mục tiêu cuối bao xa.
+46	Một nhóm từ, kích thước theo mức độ quan trọng
+47	Cách nhanh để đặt nhãn cho chuỗi. Bạn cũng có thể dùng hàm .label()
+48	Một khoảng giá trị trên biểu đồ
+49	Biểu thức chính quy có hỗ trợ nhóm bắt
+50	Biểu đồ đơn giản
+51	{indexPatternName} không được chứa khoảng trắng hoặc các ký tự: {characterList}
+52	Đã có {name} với tiêu đề '{title}'. Vẫn muốn lưu?
+53	Tham khảo API
+54	Vùng AWS, ví dụ us-west-2
+55	AWS SigV4
+56	Khóa truy cập AWS
+57	Khóa bí mật AWS
+58	Đã hủy
+59	Tăng tốc
+60	Tăng tốc truy vấn bằng OpenSearch Indexing
+61	Tăng tốc đối tượng này
+62	Định dạng ngày được chấp nhận
+63	Chấp nhận
+64	Khóa truy cập
+65	Truy cập trường bằng {code}.
+66	Mức truy cập
+67	Hành động không tương thích
+68	Hành động
+69	Thêm nhóm
+70	Thêm số liệu
+71	Thêm chuỗi
+72	Thêm người dùng
+73	Thêm trục Y
+74	Thêm một nhóm với phép gộp "Date Histogram" hoặc "Histogram".
+75	Thêm một nguồn dữ liệu tương thích.
+76	Thêm một trường để bắt đầu
+77	Thêm nhóm khác
+78	Thêm người dùng khác
+79	Thêm ít nhất một nguồn dữ liệu sẽ dùng trong workspace. Nếu nguồn dữ liệu được chọn có nguồn Direct Query liên quan, chúng cũng sẽ có trong workspace.
+80	Thêm cộng tác viên
+81	Thêm cộng tác viên
+82	Thêm cộng tác viên sau khi tạo workspace.
+83	Thêm màu
+84	Thêm điều khiển
+85	Thêm dữ liệu
+86	Thêm nguồn dữ liệu
+87	Thêm các nguồn dữ liệu sẽ dùng trong workspace. Nếu nguồn dữ liệu được chọn có nguồn Direct Query liên quan, chúng cũng sẽ có trong workspace.
+88	Thêm dữ liệu vào cụm từ bất kỳ nguồn nào, rồi phân tích và trực quan hóa theo thời gian thực. Dùng các giải pháp của chúng tôi để thêm tìm kiếm, giám sát hệ thống và bảo vệ trước mối đe dọa an ninh.
+89	Thêm mục
+90	Thêm chân trang
+91	Thêm đầu trang
+92	Thêm panel
+93	Thêm panel
+94	Thêm khoảng
+95	Thêm dữ liệu mẫu
+96	Thêm trường scripted
+97	Thêm chuỗi
+98	Thêm {groupNameLabel} con
+99	Thêm trường cho tooltip
+100	Thêm giá trị
+101	Thêm {datasetName}
+102	Thêm {groupNameLabel}
+103	Thêm {unitName}
+104	Đang thêm
+105	Đang thêm {datasetName}
+106	Thông tin bổ sung về trường
+107	Trường bổ sung
+108	Quản trị
+109	Quản trị
+110	Cấu hình gộp nhóm dùng để xây phép gộp pipeline cha
+111	Cấu hình gộp nhóm dùng để xây phép gộp pipeline anh em
+112	Hàm gộp
+113	Kiểu gộp
+114	Gộp bằng
+115	Phép gộp nhóm
+116	Phép gộp nhóm có lỗi
+117	Cảnh báo và phân tích
+118	Thuật toán dùng để khớp chuỗi với khoảng thời gian và chu kỳ đích. Có sẵn: {fitFunctions}
+119	Bí danh
+120	Căn lề
+121	Căn chỉnh
+122	Tất cả
+123	Mọi tài liệu
+124	Mọi kiểu trường
+125	OpenSearch đã tắt mọi inline scripting. Bạn cần bật inline scripting cho ít nhất một ngôn ngữ để dùng trường scripted trong OpenSearch Dashboards.
+126	Mọi mục
+127	Mọi ngôn ngữ
+128	Cho phép chọn nhiều
+129	Alpha
+130	Theo thứ tự chữ cái
+131	Amazon OpenSearch Serverless
+132	Amazon OpenSearch Service
+133	Amazon S3
+134	Một request HTTP không kết nối được.
+135	Một chuỗi web font {css} hợp lệ
+136	Lỗi khi lưu truy vấn{errorMessage}
+137	Lỗi khi xóa các nguồn dữ liệu đã chọn. Hãy thử lại
+138	Lỗi khi dùng cấu hình định dạng này: {message}
+139	Index pattern có thể khớp một nguồn, ví dụ {single}, hoặc {multiple} nguồn dữ liệu, {star}.
+140	Đã có index pattern với tiêu đề '{title}'.
+141	Trường opensearch để tách chuỗi kèm giới hạn. Ví dụ "{hostnameSplitArg}" để lấy 10 hostname nhiều nhất
+142	Một phép gộp số liệu opensearch: avg, sum, min, max, percentiles hoặc cardinality, kèm theo tên trường. Ví dụ "sum:bytes", "percentiles:bytes:95,99,99.9" hoặc chỉ "count"
+143	Phân tích dữ liệu trong dashboard.
+144	Bộ phân tích

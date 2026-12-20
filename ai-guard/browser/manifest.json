@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "CyberEye-aiguard",
+  "version": "1.0.0",
+  "description": "Kiểm soát dữ liệu gửi lên các dịch vụ chat AI (ChatGPT, Claude, Gemini, Copilot…) theo chính sách của đơn vị.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "storage": {
+    "managed_schema": "managed_schema.json"
+  },
+  "action": {
+    "default_title": "CyberEye-aiguard",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*",
+        "https://*.claude.ai/*",
+        "https://chatgpt.com/*",
+        "https://*.chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://*.chat.openai.com/*",
+        "https://gemini.google.com/*",
+        "https://*.gemini.google.com/*",
+        "https://chat.deepseek.com/*",
+        "https://*.chat.deepseek.com/*",
+        "https://copilot.microsoft.com/*",
+        "https://*.copilot.microsoft.com/*",
+        "https://m365.cloud.microsoft/*",
+        "https://*.m365.cloud.microsoft/*",
+        "https://perplexity.ai/*",
+        "https://*.perplexity.ai/*",
+        "https://grok.com/*",
+        "https://*.grok.com/*",
+        "https://chat.mistral.ai/*",
+        "https://*.chat.mistral.ai/*",
+        "https://aistudio.google.com/*",
+        "https://*.aistudio.google.com/*",
+        "https://notebooklm.google.com/*",
+        "https://*.notebooklm.google.com/*",
+        "https://chat.qwen.ai/*",
+        "https://*.chat.qwen.ai/*",
+        "https://kimi.com/*",
+        "https://*.kimi.com/*",
+        "https://meta.ai/*",
+        "https://*.meta.ai/*",
+        "https://poe.com/*",
+        "https://*.poe.com/*",
+        "https://you.com/*",
+        "https://*.you.com/*"
+      ],
+      "js": [
+        "core.js",
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

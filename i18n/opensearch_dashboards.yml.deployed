@@ -1,0 +1,32 @@
+server.host: 0.0.0.0
+server.port: 5601
+opensearch.hosts: https://wazuh.indexer:9200
+opensearch.ssl.verificationMode: certificate
+opensearch.requestHeadersWhitelist: ["securitytenant","Authorization"]
+opensearch_security.multitenancy.enabled: false
+opensearch_security.readonly_mode.roles: ["kibana_read_only"]
+server.ssl.enabled: false
+server.ssl.key: "/usr/share/wazuh-dashboard/certs/wazuh-dashboard-key.pem"
+server.ssl.certificate: "/usr/share/wazuh-dashboard/certs/wazuh-dashboard.pem"
+opensearch.ssl.certificateAuthorities: ["/usr/share/wazuh-dashboard/certs/root-ca.pem"]
+# Session expiration settings
+opensearch_security.cookie.ttl: 900000
+opensearch_security.session.ttl: 900000
+opensearch_security.session.keepalive: true
+# --- VNCyberEye: Việt hoá + thiết lập cố định (người dùng chỉ đọc không cần ghi UI setting) ---
+i18n.locale: "vi-VN"
+uiSettings.overrides:
+  "defaultRoute": /app/vce-tong-quan
+  "defaultIndex": "wazuh-alerts-*"
+  "timepicker:timeDefaults": '{"from":"now-24h","to":"now"}'
+  "timeline:max_buckets": 200000
+  "metaFields": ["_source", "_index"]
+  "dateFormat:tz": "Asia/Ho_Chi_Minh"
+  "dateFormat": "DD/MM/YYYY HH:mm:ss.SSS"
+  "dateFormat:dow": "Monday"
+  "timepicker:quickRanges": '[{"from":"now/d","to":"now/d","display":"Hôm nay"},{"from":"now/w","to":"now/w","display":"Tuần này"},{"from":"now-15m","to":"now","display":"15 phút qua"},{"from":"now-30m","to":"now","display":"30 phút qua"},{"from":"now-1h","to":"now","display":"1 giờ qua"},{"from":"now-24h","to":"now","display":"24 giờ qua"},{"from":"now-7d","to":"now","display":"7 ngày qua"},{"from":"now-30d","to":"now","display":"30 ngày qua"},{"from":"now-90d","to":"now","display":"90 ngày qua"},{"from":"now-1y","to":"now","display":"1 năm qua"}]'
+opensearch_security.ui.basicauth.login.showbrandimage: true
+opensearch_security.ui.basicauth.login.brandimage: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlZOQ3liZXJFeWUiPgogIDwhLS0gTG9nbyB0cmFuZyDEkcSDbmcgbmjhuq1wIChu4buBbiB4YW5oIMSRw6ptKTogbcOgdSB0aMawxqFuZyBoaeG7h3UsIGtow7RuZyBraOG6qXUgaGnhu4d1IC0tPgogIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iY3kyIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMkU5QkZGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzhFMUZGIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgPHN2ZyB4PSIwIiB5PSIwIiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiPjxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJzaCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzEyM0E2QiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA3MUEzMyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImN5IiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzhFMUZGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMEE4NEZGIi8+PC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iaXIiIGN4PSIuNSIgY3k9Ii40NSIgcj0iLjYiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0YwMzQyQiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0IzMTQwRCIvPjwvcmFkaWFsR3JhZGllbnQ+CiAgPC9kZWZzPgogIDwhLS0ga2hpw6puIC0tPgogIDxwYXRoIGQ9Ik02NCA2IDExMiAyMnYzOGMwIDMwLjUtMjAuMyA1My42LTQ4IDYyQzM2LjMgMTEzLjYgMTYgOTAuNSAxNiA2MFYyMkw2NCA2WiIgZmlsbD0idXJsKCNzaCkiLz4KICA8cGF0aCBkPSJNNjQgMTMuNSAxMDUgMjcuMlY2MGMwIDI2LjYtMTcuNCA0Ny00MSA1NC42QzQwLjQgMTA3IDIzIDg2LjYgMjMgNjBWMjcuMkw2NCAxMy41WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2N5KSIgc3Ryb2tlLXdpZHRoPSIyLjUiIG9wYWNpdHk9Ii45Ii8+CiAgPCEtLSBt4bqvdCAtLT4KICA8cGF0aCBkPSJNMjIgNjRjMTEuNS0xNy44IDI1LjUtMjYuNyA0Mi0yNi43Uzk0LjUgNDYuMiAxMDYgNjRjLTExLjUgMTcuOC0yNS41IDI2LjctNDIgMjYuN1MzMy41IDgxLjggMjIgNjRaIiBmaWxsPSIjMDcxQTMzIiBzdHJva2U9InVybCgjY3kpIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8IS0tIG3hu5FuZyBt4bqvdDogdsOybmcgcmFkYXIgLS0+CiAgPGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNjeSkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iMyA0IiBvcGFjaXR5PSIuODUiLz4KICA8cGF0aCBkPSJNNjQgNDNhMjEgMjEgMCAwIDEgMTguMiAxMC41IiBmaWxsPSJub25lIiBzdHJva2U9IiMzOEUxRkYiIHN0cm9rZS13aWR0aD0iMy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIGNvbiBuZ8awxqFpOiBzYW8gdsOgbmcgbuG7gW4gxJHhu48gLS0+CiAgPGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMTUiIGZpbGw9InVybCgjaXIpIi8+CiAgPHBhdGggZD0ibTY0IDUzLjIgMi41NSA3Ljg0aDguMjRsLTYuNjcgNC44NSAyLjU1IDcuODRMNjQgNjguODhsLTYuNjcgNC44NSAyLjU1LTcuODQtNi42Ny00Ljg1aDguMjRaIiBmaWxsPSIjRkZENTAwIi8+CiAgPGNpcmNsZSBjeD0iNzUiIGN5PSI1NCIgcj0iMi40IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuODUiLz4KPC9zdmc+CiAgPHRleHQgeD0iMTQ0IiB5PSI4NCIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjYwIiBmb250LXdlaWdodD0iODAwIiBsZXR0ZXItc3BhY2luZz0iLTEuMiI+PHRzcGFuIGZpbGw9IiNGMDM0MkIiPlZOPC90c3Bhbj48dHNwYW4gZmlsbD0iI0ZGRkZGRiI+Q3liZXI8L3RzcGFuPjx0c3BhbiBmaWxsPSJ1cmwoI2N5MikiPkV5ZTwvdHNwYW4+PC90ZXh0Pgo8L3N2Zz4K"
+opensearch_security.ui.basicauth.login.title: ""
+opensearch_security.ui.basicauth.login.subtitle: ""
+opensearchDashboards.branding.applicationTitle: "VNCyberEye"

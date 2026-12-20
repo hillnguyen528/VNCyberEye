@@ -1,0 +1,160 @@
+1	This visualization is in beta and is subject to change. The design and code is less mature than official GA features and is being provided as-is with no warranties. Beta features are not subject to the support SLA of official GA features
+2	Beta
+3	Choose a source
+4	This visualization is experimental. The design and implementation are less mature than stable visualizations and might be subject to change.
+5	Experimental
+6	This visualization might be changed or removed in a future release and is not subject to the support SLA.
+7	Filter for a visualization type
+8	Start creating your visualization by selecting a type for that visualization.
+9	Start creating your visualization by selecting a type for that visualization. Hit escape to close this modal. Hit Tab key to go further.
+10	New {visTypeName}
+11	{resultCount} {resultCount, plural, one {type} other {types} } found
+12	No matching indices or saved searches found.
+13	Index pattern
+14	Saved search
+15	Select a visualization type
+16	New Visualization
+17	No results found
+18	Error loading data on the {visTitle} chart
+19	Visualization
+20	Saving a visualization failed
+21	Invalid visualization type "{visType}"
+22	Read only
+23	Unable to save visualizations
+24	Visualization of type {chartType} embedded into {originatingApp} app
+25	Leave Visualize editor with unsaved changes?
+26	Unsaved changes
+27	Failed to load the visualization
+28	You must provide either an indexPattern or a savedSearchId
+29	You must provide a valid visualization type
+30	Dashboard
+31	Visualize field
+32	Create
+33	Visualize
+34	This visualization is experimental and is not subject to the support SLA of official GA features. For feedback, please create an issue in {githubLink}.
+35	Visualize
+36	Visualizations
+37	Visualize
+38	Unlinked from saved search '{searchTitle}'
+39	Beta
+40	This visualization is in beta and is subject to change. The design and code is less mature than official GA 
+41	Create
+42	Create new visualization
+43	You can create different visualizations based on your data.
+44	Create your first visualization
+45	Experimental
+46	This visualization might be changed or removed in a future release and is not subject to the support SLA.
+47	Last update of the saved object
+48	Last updated
+49	Description
+50	visualization
+51	Visualizations
+52	Visualizations
+53	Title
+54	Type
+55	Visualizations
+56	Visualize application doesn't recognize this route: {route}.
+57	Page not found
+58	{chartName} {chartType} visualization
+59	New visualization
+60	Discard your changes before finishing
+61	Return to the last app without saving changes
+62	Cancel
+63	Open Inspector for visualization
+64	Inspect
+65	This visualization doesn't support any inspectors.
+66	Inspect
+67	Finish editing visualization and return to the last app
+68	Save and return
+69	Apply or Discard your changes before finishing
+70	Error on saving '{visTitle}'
+71	Saved '{visTitle}'
+72	Save visualization
+73	Save as
+74	Save Visualization
+75	Save Visualization
+76	Apply or Discard your changes before saving
+77	Share Visualization
+78	Share Visualization
+79	Failed to load the visualization
+80	Create visualizations and aggregate data stores in your OpenSearch indices.
+81	Error deleting visualization
+82	This setting determines if a notification will appear every time an update is released
+83	Disable updates notifications
+84	Dismiss
+85	Disable updates notifications
+86	Go to the API configuration page for details
+87	New release is available!
+88	Actions
+89	Admin
+90	Admin
+91	Read only
+92	Add collaborators
+93	Cancel
+94	A collaborator with this ID already exists.
+95	This ID is already added to the list.
+96	Invalid {inputLabel} format
+97	Learn more in Documentation
+98	Home
+99	Access level
+100	Actions
+101	Collaborators added successfully
+102	Error updating workspace privacy type
+103	Change workspace privacy successfully.
+104	Delete collaborator{pluralSuffix, select, true {} other {s}} successfully.
+105	ID
+106	Type
+107	Add another Group
+108	Group
+109	Add Groups
+110	Enter Group ID
+111	Add another Group
+112	Group ID
+113	Add Groups
+114	Group
+115	User
+116	Add Users
+117	Enter User ID
+118	Add another User
+119	User ID
+120	User
+121	Manage workspace access and permissions.
+122	Collaborators
+123	Failed to update workspace collaborators
+124	Workspace ID copied
+125	Failed to create workspace
+126	Create workspace successfully
+127	Organize collaborative projects in use-case-specific workspaces.
+128	Color
+129	Workspace description
+130	Use a unique name for the workspace. Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space). You can also select a color for the workspace icon.
+131	Enter the name for the workspace
+132	Workspace name
+133	Workspace details
+134	Add at least one data source that will be available in the workspace. If a selected data source has related Direct Query data sources, they will also be available in the workspace.
+135	Associate data sources
+136	Failed to associate {failedCount, plural, one {# data source} other {# data sources}} to the workspace
+137	{succeedCount, plural, one {# data source} other {# data sources}} been associated to the workspace
+138	Direct query data sources
+139	Associate data sources
+140	OpenSearch data sources
+141	Default workspace
+142	Failed to delete workspace
+143	Delete workspace successfully
+144	Reserved workspace {id} is not allowed to delete.
+145	Workspace overview
+146	Workspace overview
+147	Discard changes
+148	Edit
+149	Change access level
+150	Delete collaborator
+151	The access level is changed to {level} for {num} collaborator{pluralSuffix, select, true {} other {s}}.
+152	The access level changed
+153	Do you want to change access level of {numCollaborators} collaborator{pluralSuffix} to "{accessLevel}"?
+154	Delete {num} collaborator{pluralSuffix, select, true {} other {s}}
+155	By removing the last administrator, only application administrators will be able to manage this workspace
+156	Confirm
+157	Delete collaborator{pluralSuffix, select, true {} other {s}} successfully.
+158	Delete collaborator? The collaborators will not have access to the workspace.
+159	Change access level
+160	Cancel

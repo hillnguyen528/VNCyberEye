@@ -1,0 +1,235 @@
+1	Piped Processing Language ({pplDocsLink}) is a query language that focuses on processing data in a sequential, step-by-step manner. OpenSearch SQL/PPL language limitations can be found {limitationDocsLink}.
+2	Place markers off grid (use geocentroid)
+3	Placeholder Title
+4	Please configure on the opensearch_dashboards.yml file. You can always enable the default allowlist configuration.
+5	Please familiarize yourself with {scripFields} and with {scriptsInAggregation} before using scripted fields.
+6	Please keep this dialog open while report is being generated.
+7	Please verify you are only using markdown, known variables, and built-in Handlebars expressions
+8	Plot geographic data.
+9	Plot latitude and longitude coordinates on a map
+10	Plot the change in values over time.
+11	Plugin resource delete
+12	Point size
+13	Popular fields limit
+14	Popularity
+15	Position
+16	Position of the averaged points relative to the result time. One of: {validPositions}
+17	Position of the window slice relative to the result time. Options are {positions}. Default: {defaultPosition}
+18	Positive Only
+19	Positive Rate
+20	Precision
+21	Preparing your file for download.
+22	Press left/right to adjust panels size
+23	Press up/down to adjust the chart size
+24	Preview results
+25	Privacy Statement.
+26	Private to collaborators
+27	Proceed with caution
+28	Proceed with caution!
+29	Prometheus
+30	Quandl key
+31	Query assist is available
+32	Query in Discover
+33	Query in lucene query string syntax
+34	Query string
+35	Query time
+36	Quote CSV values
+37	RELATED CONNECTIONS
+38	Rainbow
+39	Range (min:max)
+40	Range maximum
+41	Range minimum
+42	Range of percentiles ranks
+43	Range selection
+44	Range slider
+45	Ranges
+46	Raw
+47	Raw CSV
+48	Read documentation
+49	Reads a theme setting.
+50	Ready to try OpenSearch Dashboards? First, you need data.
+51	Reason
+52	Recently updated
+53	Record limit
+54	Recurring
+55	Reduce data granularity by rolling up old data into summarized indexes.
+56	Reduce the vibrancy of tile colors. This does not work in any version of Internet Explorer.
+57	Reformat as HJSON
+58	Reformat as JSON, delete comments
+59	Refresh data
+60	Refresh field list
+61	Refresh field list.
+62	Refresh the page
+63	Region
+64	Region Map
+65	Regionmap visualization
+66	Related connections
+67	Relationships
+68	Reload field list.
+69	Remove
+70	Remove Y-axis
+71	Remove association
+72	Remove buckets that span time outside the time range so the histogram doesn't start and end with incomplete buckets.
+73	Remove control
+74	Remove dimension
+75	Remove index pattern.
+76	Remove link to saved search
+77	Remove selected
+78	Remove the CIDR mask default value
+79	Remove the CIDR mask value of {mask}
+80	Remove the range of {from} to {to}
+81	Remove the rank value of {value}
+82	Remove this filter
+83	Remove {datasetName}
+84	Removing
+85	Removing {datasetName}
+86	Report Definition Details
+87	Report Details
+88	Report Settings
+89	Report definition details
+90	Report definition details: {name}
+91	Report definitions
+92	Report details
+93	Report details: {name}
+94	Report footer
+95	Report header
+96	Report header and footer
+97	Report name (e.g Log Traffic Daily Report)
+98	Report settings
+99	Report source
+100	Report source must not be empty.
+101	Report successfully downloaded!
+102	Report trigger
+103	Reporting Homepage
+104	Reports
+105	Request
+106	Request a workspace owner to add you as a collaborator.
+107	Request action on conflict
+108	Request failed
+109	Request failed with status code: {status}
+110	Request failed, Error: {message}
+111	Request succeeded
+112	Request time
+113	Request timestamp
+114	Request top-K hits. Multiple hits will be combined via 'aggregate with'.
+115	Request:
+116	Requests
+117	Reserved workspace {id} is not allowed to delete.
+118	Reset
+119	Resetting {name} to {max}
+120	Resetting {name} to {min}
+121	Resolving conflicts…
+122	Respect filters on OpenSearch Dashboards dashboards. Only has an effect when using on OpenSearch Dashboards dashboards
+123	Response
+124	Retrying failed {useUpdatedUX, select, true {assets} other {objects}}…
+125	Return
+126	Return the absolute value of each value in the series list
+127	Return to the last app without saving changes
+128	Reveal patterns and relationships.
+129	Right
+130	Right angled
+131	Rotate
+132	Row template (required)
+133	Rows
+134	Rows per page: {perPage}
+135	Run OpenSearch request
+136	Run queries in the Dev Tools Console
+137	Run script
+138	Run your script to preview the first 10 results. You can also select some additional fields to include in your results to gain more context or add a query to filter on specific documents.
+139	SQL
+140	SQL documentation
+141	Sample Observability Logs, Traces, and Metrics
+142	Sample data
+143	Sample data image
+144	Sample eCommerce orders
+145	Sample flight data
+146	Sample of affected {useUpdatedUX, select, true {assets} other {objects}}
+147	Sample web logs
+148	Samples
+149	Sat
+150	Saturday
+151	Save Changes
+152	Save Visualization
+153	Save a new saved query
+154	Save and return
+155	Save as
+156	Save as new
+157	Save as new query
+158	Save as new saved query
+159	Save as new {objectType}
+160	Save changes to {title}
+161	Save current query
+162	Save field
+163	Save query text and filters that you want to use again.
+164	Save this Visualization/Dashboard to enable PDF/PNG reports.
+165	Save this search to enable CSV/XLSX reports.
+166	Save visualization
+167	Save with duplicate title confirmation was rejected
+168	Save your map
+169	Save { title } object
+170	Save {name}
+171	Save {objectType}
+172	Saved '{fieldName}'
+173	Saved '{visTitle}'
+174	Saved Objects
+175	Saved field "{fieldParameter}" is invalid for use with the "{aggType}" aggregation. Please select a new field.
+176	Saved object
+177	Saved object delete
+178	Saved object does not belong to the workspace
+179	Saved object is missing
+180	Saved objects
+181	Saved query button selected {savedQueryName}. Press to clear any changes.
+182	Saved query button {savedQueryName}
+183	Saved search: {title}
+184	Saved {newTitle}
+185	Saving '{title}' creates a duplicate title.
+186	Saving a visualization failed
+187	Saving conflicts…
+188	Saving...
+189	Scale
+190	Scale metric values (deprecated)
+191	Scale to data bounds
+192	Scale type
+193	Scaled circle markers
+194	Schedule and share
+195	Schedule details
+196	Schedule type
+197	Script
+198	Script is invalid. View script preview for details
+199	Script is required
+200	Scripted fields
+201	Scripted fields can be used to display and aggregate calculated values. As such, they can be very slow, and if done incorrectly, can cause OpenSearch Dashboards to be unusable. There's no safety net here. If you make a typo, unexpected exceptions will be thrown all over the place!
+202	Scripting disabled
+203	Search Overview
+204	Search and find insights.
+205	Search data sources
+206	Search fields
+207	Search on page load
+208	Search workspace name
+209	Searching
+210	Search…
+211	Secret Key
+212	See saved queries
+213	See {numeralJsLink}
+214	Select a dashboard
+215	Select a data source or index to ask a question.
+216	Select a data source type to get started.
+217	Select a field
+218	Select a primary time field for use with the global time filter.
+219	Select a saved search
+220	Select a use case.
+221	Select a visualization
+222	Select a visualization type
+223	Select aggregation
+224	Select an aggregation
+225	Select an index to ask a question
+226	Select an interval
+227	Select an option or create a custom value. Examples: 30s, 20m, 24h, 2d, 1w, 1M
+228	Select control type
+229	Select dashboard
+230	Select data field
+231	Select field...
+232	Select file
+233	Select index pattern
+234	Select index pattern field
+235	Select index pattern...

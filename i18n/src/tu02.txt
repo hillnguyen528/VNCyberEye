@@ -1,0 +1,197 @@
+1	Kết nối cụm OpenSearch
+2	Kết nối Prometheus
+3	Kết nối Amazon S3 qua AWS Glue Data Catalog.
+4	Kết nối tới cụm OpenSearch
+5	Kết nối Prometheus với OpenSearch và OpenSearch Dashboards.
+6	Kết nối với dịch vụ liên lạc để nhận thông báo từ các plugin OpenSearch được hỗ trợ.
+7	Kết nối nguồn dữ liệu để bắt đầu.
+8	Đã kết nối tới endpoint thành công bằng phương thức xác thực đã chọn.
+9	Chi tiết kết nối
+10	Tạo đặc tả vega dạng đường
+11	Hãy liên hệ quản trị viên để tạo workspace hoặc được thêm vào workspace có sẵn
+12	Hãy liên hệ quản trị viên để tạo workspace hoặc được thêm vào workspace có sẵn.
+13	Kích thước ngữ cảnh
+14	Bước kích thước ngữ cảnh
+15	Nhãn điều khiển
+16	Kiểm soát quyền truy cập tính năng và dữ liệu
+17	Điều khiển chưa được khởi tạo
+18	Điều khiển
+19	Hướng sắp xếp mặc định cho index pattern theo thời gian trong Discover.
+20	Bản đồ tọa độ
+21	Sao chép ID
+22	Sao chép mọi tài nguyên tới...
+23	Sao chép mọi đối tượng tới...
+24	Sao chép mã iFrame
+25	Sao chép liên kết
+26	Sao chép {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} liên quan
+27	Sao chép {itemsCount, plural, one {# {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}}  other {# {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}}} còn lại
+28	Sao chép phản hồi vào clipboard
+29	Sao chép đoạn mã
+30	Sao chép {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} đã chọn và mọi {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} liên quan (khuyến nghị).
+31	Sao chép đối tượng đã lưu này
+32	Sao chép vào clipboard
+33	Sao chép tới...
+34	Sao chép id workspace
+35	Sao chép {objectCount, plural, =1 {{objectName}} other {# {useUpdatedUX, select, true {tài nguyên} other {đối tượng}}}} sang workspace khác?
+36	Sao chép {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}} tới {workspaceName}
+37	Các khái niệm cốt lõi để bắt đầu với OpenSearch.
+38	Góc đặt chú giải: nw, ne, se hoặc sw. Có thể truyền false để tắt chú giải
+39	Không lấy được kết nối OpenSearch và Direct Query
+40	Không lấy được nguồn dữ liệu
+41	Không tìm thấy index-pattern id: {indexPatternId}.
+42	Đếm
+43	Tạo khung nhìn tóm tắt dữ liệu theo các trường cụ thể.
+44	Tạo tăng tốc
+45	Tạo nguồn dữ liệu
+46	Tạo báo cáo
+47	Tạo workspace
+48	Tạo bộ sưu tập tài liệu (một index) để truy vấn dữ liệu.
+49	Tạo tài liệu bằng cú pháp markdown
+50	Tạo kiểu phông chữ.
+51	Tạo kết nối nguồn dữ liệu mới để lấy dữ liệu từ một nguồn ngoài tương thích OpenSearch.
+52	Tạo định nghĩa báo cáo mới để bắt đầu
+53	Tạo định nghĩa báo cáo, hoặc chia sẻ/tải báo cáo từ dashboard, tìm kiếm đã lưu hay biểu đồ.
+54	Tạo workspace
+55	Tạo workspace hoặc nhờ chủ workspace thêm bạn làm cộng tác viên.
+56	Tạo workspace để bắt đầu
+57	Tạo workspace để bắt đầu.
+58	Tạo và quản lý kết nối nguồn dữ liệu.
+59	Tạo và quản lý index pattern để lấy dữ liệu từ OpenSearch cho workspace {name}.
+60	Tạo và quản lý index pattern để lấy dữ liệu từ OpenSearch.
+61	Tạo biểu đồ tùy chỉnh bằng Vega và Vega-Lite
+62	Tạo nguồn dữ liệu
+63	Tạo kết nối nguồn dữ liệu
+64	Tạo kết nối truy vấn trực tiếp
+65	Tạo trường
+66	Tạo điều khiển tương tác để thao tác dashboard dễ dàng.
+67	Tạo biểu đồ mới
+68	Tạo {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} mới với ID duy nhất
+69	Tạo định nghĩa báo cáo
+70	Tạo trường scripted
+71	Tạo biểu đồ và gộp dữ liệu trong các index OpenSearch.
+72	Tạo biểu đồ bằng VisBuilder mới
+73	Tạo workspace
+74	Đã tạo workspace
+75	Tạo biểu đồ đầu tiên
+76	Tạo {entityName}
+77	Tạo {indexPatternName}
+78	Đã tạo
+79	Tạo dashboard
+80	Đang tạo index pattern…
+81	Tạo nguồn dữ liệu thất bại với một số lỗi.
+82	Thời điểm tạo
+83	Thông tin xác thực
+84	Theo cron
+85	Theo cron: {expression} ({timezone})
+86	Tổng tích lũy
+87	Mã tiền tệ phải gồm ba chữ cái
+88	Vạch thời điểm hiện tại
+89	Đang co giãn theo {bucketDescription}
+90	Hiện chỉ có bạn truy cập workspace với vai trò chủ sở hữu. Hãy chia sẻ bằng cách thêm cộng tác viên.
+91	CSS tùy chỉnh (hỗ trợ Less)
+92	Giới hạn tùy chỉnh
+93	ID index pattern tùy chỉnh
+94	ID index pattern tùy chỉnh đã tồn tại.
+95	Số liệu tùy chỉnh
+96	Văn bản tùy chỉnh hiện dưới số liệu
+97	Kích thước bản đồ vector tùy chỉnh
+98	Tùy chỉnh OpenSearch Dashboards và quản lý đối tượng đã lưu
+99	Tùy chỉnh đoạn mã
+100	Hằng ngày
+101	Hằng ngày lúc {time}
+102	Panel dashboard
+103	Panel dashboard: {title}
+104	Quản lý Dashboards
+105	Dashboard, biểu đồ, truy vấn đã lưu và các tài nguyên khác trong workspace.
+106	Bộ định dạng dữ liệu
+107	Nguồn dữ liệu
+108	Kết nối nguồn dữ liệu
+109	Không tìm thấy nguồn dữ liệu!
+110	Nguồn dữ liệu
+111	Bảng dữ liệu
+112	Tổng quan quản trị dữ liệu
+113	Dữ liệu có thể chưa đầy đủ vì request bị quá thời gian
+114	Dữ liệu không được có nhiều hơn một trong {urlParam}, {valuesParam} và {sourceParam}
+115	Tập dữ liệu
+116	Các tập dữ liệu
+117	Nguồn dữ liệu
+118	Tên nguồn dữ liệu
+119	Bộ chọn nguồn dữ liệu
+120	Nguồn dữ liệu có ID "{id}" không khả dụng
+121	Nguồn dữ liệu
+122	Chế độ khoảng thời gian dữ liệu
+123	Ngày trong tháng
+124	Tháng 12
+125	Số chữ số thập phân
+126	Số chữ số thập phân
+127	Số chữ số thập phân phải từ 0 đến 20
+128	Không gian riêng để tổ chức, chia sẻ và cộng tác.
+129	Mặc định
+130	Thuộc tính WMS mặc định
+131	Cột mặc định
+132	Bảng màu mặc định
+133	Hướng sắp xếp mặc định
+134	Workspace mặc định
+135	Đã đặt workspace mặc định là {name}
+136	{propertiesLink} mặc định cho máy chủ bản đồ WMS trong bản đồ tọa độ
+137	Định nghĩa thành phần cho index template.
+138	Xóa "{savedQueryName}"?
+139	Xóa '{title}'?
+140	Xóa số liệu
+141	Xóa chuỗi
+142	Xóa tài nguyên
+143	Xóa các đối tượng augment-vis gắn với tài nguyên plugin đã xóa
+144	Xóa cộng tác viên
+145	Xóa cộng tác viên? Họ sẽ không còn quyền truy cập workspace.
+146	Đã xóa cộng tác viên{pluralSuffix, select, true {} other {}}.
+147	Xóa định dạng màu
+148	Xóa kết nối nguồn dữ liệu
+149	Xóa kết nối nguồn dữ liệu
+150	Xóa mục
+151	Xóa trường '{fieldName}'
+152	Xóa khỏi dashboard
+153	Xóa index pattern?
+154	Xóa định nghĩa báo cáo
+155	Xóa truy vấn đã lưu {savedQueryName}
+156	Xóa trường scripted '{fieldName}'?
+157	Xóa chuỗi
+158	Xóa bộ lọc nguồn '{value}'?
+159	Xóa nguồn dữ liệu này
+160	Xóa trường này
+161	Xóa workspace
+162	Đã xóa workspace
+163	Xóa {itemCount} {entityName}
+164	Xóa {itemCount} {entityName}?
+165	Xóa {num} cộng tác viên{pluralSuffix, select, true {} other {}}
+166	Xóa {title}
+167	Đã xóa '{fieldName}'
+168	Đang xóa
+169	Đang xóa…
+170	Mẫu số
+171	Cảnh báo ngừng hỗ trợ:
+172	Ngôn ngữ sắp ngừng hỗ trợ đang được dùng
+173	Đạo hàm
+174	Giảm độ bão hòa ô bản đồ
+175	Giảm
+176	Mô tả workspace
+177	Mô tả workspace.
+178	Mô tả báo cáo này (ví dụ: báo cáo buổi sáng hằng ngày về lưu lượng log)
+179	Mô tả (tùy chọn)
+180	Mô tả nguồn dữ liệu
+181	Mô tả {optionalLabel}
+182	Thiết kế bản trình bày chính xác đến từng điểm ảnh.
+183	Chi tiết
+184	Công cụ phát triển
+185	Công cụ phát triển
+186	Độ mờ khi làm tối
+187	Nguồn dữ liệu truy vấn trực tiếp
+188	Quan hệ trực tiếp
+189	Hướng
+190	Thư mục
+191	Tắt phép gộp nhóm
+192	Tắt thông báo cập nhật
+193	Tắt các kiểu gộp nhóm của biểu đồ
+194	Bị tắt cho đến khi đặt '{label}'.
+195	Bỏ
+196	Bỏ thay đổi
+197	Bỏ thay đổi?

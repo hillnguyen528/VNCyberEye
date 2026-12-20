@@ -1,0 +1,123 @@
+wz-app-about-breadcrumbLabel	Giới thiệu
+wz-app-about-description	Thông tin phiên bản ứng dụng và liên kết cộng đồng.
+wz-app-about-title	Giới thiệu
+wz-app-amazon-web-services-breadcrumbLabel	Amazon Web Services
+wz-app-amazon-web-services-description	Sự kiện bảo mật của các dịch vụ Amazon AWS, thu thập trực tiếp qua AWS API.
+wz-app-amazon-web-services-title	Amazon Web Services
+wz-app-category-agents-management	Quản lý agent
+wz-app-category-cloud-security	Bảo mật đám mây
+wz-app-category-dashboard-management	Quản lý dashboard
+wz-app-category-endpoint-security	Bảo mật thiết bị đầu cuối
+wz-app-category-home	Trang chủ
+wz-app-category-security-operations	Vận hành an ninh
+wz-app-category-server-management	Quản lý máy chủ
+wz-app-category-system-inventory	Kiểm kê hệ thống
+wz-app-category-threat-intelligence	Tình báo mối đe dọa
+wz-app-cdb-lists-breadcrumbLabel	Danh sách CDB
+wz-app-cdb-lists-description	Quản lý danh sách CDB của cụm.
+wz-app-cluster-breadcrumbLabel	Cụm máy chủ
+wz-app-cluster-description	Quản lý cụm máy chủ.
+wz-app-cluster-title	Cụm máy chủ
+wz-app-configuration-assessment-breadcrumbLabel	Đánh giá cấu hình
+wz-app-configuration-assessment-description	Quét tài sản để đánh giá, kiểm toán cấu hình.
+wz-app-configuration-assessment-title	Đánh giá cấu hình
+wz-app-decoders-breadcrumbLabel	Bộ giải mã
+wz-app-decoders-description	Quản lý bộ giải mã (decoder) của cụm.
+wz-app-decoders-title	Bộ giải mã
+wz-app-dev-tools-breadcrumbLabel	Công cụ API
+wz-app-dev-tools-description	Thử các endpoint của API.
+wz-app-dev-tools-title	Công cụ API
+wz-app-docker-breadcrumbLabel	Docker
+wz-app-docker-description	Giám sát hoạt động của container Docker: tạo, chạy, khởi động, dừng, tạm dừng.
+wz-app-docker-title	Docker
+wz-app-endpoint-groups-breadcrumbLabel	Nhóm
+wz-app-endpoint-groups-description	Quản lý nhóm agent.
+wz-app-endpoint-groups-title	Nhóm
+wz-app-endpoints-summary-breadcrumbLabel	Thiết bị đầu cuối
+wz-app-endpoints-summary-description	Tổng hợp các agent và trạng thái.
+wz-app-endpoints-summary-title	Tổng hợp
+wz-app-file-integrity-monitoring-breadcrumbLabel	Giám sát toàn vẹn tệp
+wz-app-file-integrity-monitoring-description	Cảnh báo về thay đổi của tệp: quyền, nội dung, chủ sở hữu và thuộc tính.
+wz-app-file-integrity-monitoring-title	Giám sát toàn vẹn tệp
+wz-app-gdpr-breadcrumbLabel	GDPR
+wz-app-gdpr-description	Quy định bảo vệ dữ liệu chung (GDPR) về xử lý dữ liệu cá nhân.
+wz-app-gdpr-title	GDPR
+wz-app-github-breadcrumbLabel	GitHub
+wz-app-github-description	Giám sát sự kiện từ audit log của các tổ chức GitHub.
+wz-app-github-title	GitHub
+wz-app-google-cloud-breadcrumbLabel	Google Cloud
+wz-app-google-cloud-description	Sự kiện bảo mật của các dịch vụ Google Cloud, thu thập trực tiếp qua GCP API.
+wz-app-google-cloud-title	Google Cloud
+wz-app-hipaa-breadcrumbLabel	HIPAA
+wz-app-hipaa-description	Đạo luật HIPAA (Mỹ, 1996) về bảo mật và quyền riêng tư thông tin y tế.
+wz-app-hipaa-title	HIPAA
+wz-app-home-breadcrumbLabel	Tổng quan
+wz-app-home-title	Tổng quan
+wz-app-it-hygiene-breadcrumbLabel	Vệ sinh CNTT
+wz-app-it-hygiene-description	Đánh giá hệ thống, phần mềm, tiến trình và mạng để phát hiện cấu hình sai, thay đổi trái phép và bất thường.
+wz-app-it-hygiene-title	Vệ sinh CNTT
+wz-app-lists-title	Danh sách CDB
+wz-app-logs-breadcrumbLabel	Nhật ký
+wz-app-logs-description	Nhật ký của cụm máy chủ.
+wz-app-logs-title	Nhật ký
+wz-app-malware-detection-breadcrumbLabel	Phát hiện mã độc
+wz-app-malware-detection-description	Kiểm tra dấu hiệu xâm nhập (IoC) do mã độc hoặc tấn công mạng gây ra.
+wz-app-malware-detection-title	Phát hiện mã độc
+wz-app-microsoft-graph-api-breadcrumbLabel	Microsoft Graph API
+wz-app-microsoft-graph-api-description	Sự kiện bảo mật của các dịch vụ Microsoft Graph, thu thập trực tiếp qua Microsoft Graph API.
+wz-app-microsoft-graph-api-title	Microsoft Graph API
+wz-app-mitre-attack-breadcrumbLabel	MITRE ATT&CK
+wz-app-mitre-attack-description	Xem cảnh báo theo chiến thuật và kỹ thuật của kẻ tấn công để hiểu rõ mối đe dọa.
+wz-app-mitre-attack-title	MITRE ATT&CK
+wz-app-nist-800-53-breadcrumbLabel	NIST 800-53
+wz-app-nist-800-53-description	Ấn phẩm NIST SP 800-53 hướng dẫn kiểm soát an ninh cho hệ thống thông tin.
+wz-app-nist-800-53-title	NIST 800-53
+wz-app-office365-breadcrumbLabel	Office 365
+wz-app-office365-description	Sự kiện bảo mật của các dịch vụ Office 365.
+wz-app-office365-title	Office 365
+wz-app-overview-description	Tổng quan về các ứng dụng.
+wz-app-pci-dss-breadcrumbLabel	PCI DSS
+wz-app-pci-dss-description	Tiêu chuẩn bảo mật toàn cầu cho đơn vị xử lý, lưu trữ hoặc truyền dữ liệu thẻ thanh toán.
+wz-app-pci-dss-title	PCI DSS
+wz-app-reporting-breadcrumbLabel	Báo cáo
+wz-app-reporting-description	Xem các báo cáo đã lưu.
+wz-app-reporting-title	Báo cáo
+wz-app-rules-breadcrumbLabel	Rule
+wz-app-rules-description	Quản lý rule của cụm.
+wz-app-rules-title	Rule
+wz-app-ruleset-test-breadcrumbLabel	Thử bộ rule
+wz-app-ruleset-test-description	Kiểm tra log với bộ rule.
+wz-app-ruleset-test-title	Thử bộ rule
+wz-app-sample-data-breadcrumbLabel	Dữ liệu mẫu
+wz-app-sample-data-description	Thêm dữ liệu mẫu cho các module.
+wz-app-sample-data-title	Dữ liệu mẫu
+wz-app-security-breadcrumbLabel	Bảo mật
+wz-app-security-description	Quản lý quyền truy cập tài nguyên hệ thống theo vai trò và chính sách.
+wz-app-security-title	Bảo mật
+wz-app-server-apis-breadcrumbLabel	API máy chủ
+wz-app-server-apis-description	Quản lý và cấu hình các kết nối API.
+wz-app-server-apis-title	API máy chủ
+wz-app-server-status-breadcrumbLabel	Trạng thái
+wz-app-server-status-description	Trạng thái cụm máy chủ.
+wz-app-settings-breadcrumbLabel	Cài đặt
+wz-app-settings-description	Quản lý cấu hình cụm.
+wz-app-settings-title	Cài đặt
+wz-app-statistics-breadcrumbLabel	Thống kê
+wz-app-statistics-description	Thông tin về môi trường.
+wz-app-statistics-title	Thống kê
+wz-app-status-title	Trạng thái
+wz-app-threat-hunting-breadcrumbLabel	Săn tìm mối đe dọa
+wz-app-threat-hunting-description	Duyệt cảnh báo bảo mật, tìm vấn đề và mối đe dọa trong môi trường của bạn.
+wz-app-threat-hunting-title	Săn tìm mối đe dọa
+wz-app-tsc-breadcrumbLabel	TSC
+wz-app-tsc-description	Tiêu chí dịch vụ tin cậy về an ninh, sẵn sàng, toàn vẹn xử lý, bảo mật và quyền riêng tư.
+wz-app-tsc-title	TSC
+wz-app-vulnerability-detection-breadcrumbLabel	Phát hiện lỗ hổng
+wz-app-vulnerability-detection-description	Tìm ứng dụng trong môi trường bị ảnh hưởng bởi lỗ hổng đã biết.
+wz-app-vulnerability-detection-title	Phát hiện lỗ hổng
+wz.discover.availableFields	{availableColumns} trường có sẵn
+wz.discover.availableFields.warningTooltip	Số cột vượt giới hạn {maxAvailableColumns}. Chỉ hiện {maxAvailableColumns} cột đầu nhưng vẫn tìm kiếm được trên mọi cột.
+wz.discover.restoreState	Đặt lại khung nhìn
+wz.discover.restoreState.tooltip	Thao tác này xóa mọi tùy chỉnh độ rộng cột và trường của bảng dữ liệu.
+core.ui.welcomeMessage	Đang tải…
+core.ui.welcomeErrorMessage	{applicationTitle} không tải được. Xem nhật ký máy chủ để biết thêm chi tiết.

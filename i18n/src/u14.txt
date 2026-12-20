@@ -1,0 +1,90 @@
+1	1 minute
+2	1 second
+3	A range object specifying groups of values to which different colors should be applied.
+4	Add some changes before saving.
+5	Anyone can view and edit workspace assets.
+6	Anyone can view workspace assets.
+7	App navigation
+8	Appearance
+9	Auto apply is off
+10	Auto interval is used
+11	Bell
+12	Bottom right
+13	By interval
+14	Calculation
+15	Change type
+16	Choose one or more focus areas
+17	Click to start rectangle. Move mouse to adjust size. Click to finish.
+18	Create a copy of your dashboard
+19	Create a new panel on this dashboard
+20	Create predefined mappings and settings for new indexes.
+21	Customize the appearance of the application, change feature behavior, and more.
+22	Dashed
+23	Data Exploration & Visualization
+24	Default index pattern is used. To query all indexes use *
+25	Edit this field
+26	Editing New Dashboard (unsaved)
+27	Editing {title} (unsaved)
+28	Enter a valid name.
+29	Excluded
+30	Field value
+31	Filter field types
+32	Filter name
+33	Format to use for this aggregation
+34	Greater than or equal to
+35	HSV color mode saturation and value selection
+36	Heap used
+37	ID of the index pattern
+38	Image
+39	Indices & Aliases
+40	Ingestion image
+41	Label size
+42	Last
+43	Learn OpenSearch basics
+44	Lower Case
+45	Manage how to transform data and load it into the cluster
+46	Mapping conflict
+47	March
+48	Markdown to render
+49	Merge with existing queries
+50	Monday
+51	Name of the theme variable to read.
+52	Overwrite {name}?
+53	Positive Rate of {field}
+54	Press Enter to start editing.
+55	Primary time field
+56	Query
+57	Query DSL
+58	Read and write
+59	Refresh field list?
+60	Scale to determine font size of a word
+61	Schedule
+62	Script for the field
+63	Second
+64	Share Dashboard
+65	Signal values
+66	Skip
+67	Smoothed
+68	Standard index pattern
+69	Start of range
+70	Start with sample data
+71	Switch to edit mode
+72	The horizontal text alignment.
+73	The number of documents that match the query.
+74	There are no saved queries.
+75	Time Range to use for this aggregation
+76	Time range is relative to the report creation date on the report trigger.
+77	Top value
+78	Tuesday
+79	URL Template
+80	View indexes managed by Index State Management (ISM) policies.
+81	Visualize & analyze
+82	Week to date
+83	Work with data
+84	dashboards
+85	days
+86	has errors
+87	minutes
+88	per millisecond
+89	visualizations
+90	{queryTime}ms

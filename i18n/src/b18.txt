@@ -1,0 +1,157 @@
+1	Number or series to subtract from input. SeriesList with multiple series will be applied label-wise.
+2	Number or series to sum with the input series. SeriesList with multiple series will be applied label-wise.
+3	Title for the plot.
+4	Where to stop calculating from the beginning or end. For example -10 would stop 
+5	The algorithm to use for generating the trend line. One of: {validRegressions}
+6	Where to start calculating from the beginning or end. For example -10 would start 
+7	Draws a trend line using a specified regression algorithm
+8	Set N buckets at the start or end of a series to null to fit the "partial bucket issue"
+9	Buckets to trim from the beginning of the series. Default: 1
+10	Worldbank API path. This is usually everything after the domain, before the querystring. E.g.: {apiPathExample}.
+11	\n    [experimental]\n    Pull data from {worldbankUrl} using path to series.\n    The worldbank provides mostly yearly data, and often has no data for the current year.\n    Try {offsetQuery} if you get no data for recent time ranges.
+12	Worldbank country identifier. Usually the country's 2 letter code
+13	The indicator code to use. You'll have to look this up on {worldbankUrl}. 
+14	\n    [experimental]\n    Pull data from {worldbankUrl} using the country name and indicator. The worldbank provides\n    mostly yearly data, and often has no data for the current year. Try {offsetQuery} if you get no data for recent\n    time ranges.
+15	The function to use for formatting y-axis labels. One of: {formatters}
+16	Color of axis label
+17	left or right
+18	Min value
+19	Label for axis
+20	The number of decimal places for the y-axis tick labels.
+21	The numbered y-axis to plot this series on, e.g., .yaxis(2) for a 2nd y-axis.
+22	No such function: {name}
+23	Unknown interval
+24	Timeline request error
+25	Too many arguments passed to: {functionName}
+26	Max buckets exceeded: {bucketCount} of {maxBuckets} allowed. 
+27	color not provided
+28	Unknown operator
+29	must be a number or a seriesList
+30	Must specify a season length and a sample size >= 2
+31	You need at least 2 points to use double exponential smoothing
+32	Valid positions are: {validPositions}
+33	Valid positions are: {validPositions}
+34	OpenSearch index not found: {index}
+35	Valid symbols are: {validSymbols}
+36	quandl() unsupported interval: {interval}. quandl() supports: {intervals}
+37	Expected: {expectedDescription} at character {column}
+38	Unknown argument to {functionName}: {argumentName}
+39	Argument type not supported: {argument}
+40	Worldbank request succeeded, but there was no data for {code}
+41	{functionName}({argumentName}) must be one of {requiredTypes}. Got: {actualType}
+42	{units} is not a supported unit type.
+43	Currency must be a three letter code
+44	Build time-series using functional expressions
+45	Default index
+46	experimental
+47	{experimentalLabel} The URL of your graphite host
+48	Graphite URL
+49	Maximum buckets
+50	Minimum interval
+51	Quandl key
+52	Target buckets
+53	Time field
+54	Timeline expression
+55	Auto
+56	1 month
+57	1 week
+58	1 day
+59	1 month
+60	1 hour
+61	1 year
+62	1 year
+63	Interval
+64	Interval
+65	Select an option or create a custom value. Examples: 30s, 20m, 24h, 2d, 1w, 1M
+66	Select an interval
+67	More
+68	Options
+69	Action is incompatible
+70	When OpenSearch Dashboards filter is applied. Could be a single value or a range filter.
+71	Apply filter
+72	A data point click on the visualization used to trigger external action like show flyout, etc.
+73	Single click
+74	A range of values on the visualization
+75	Range selection
+76	A data point click on the visualization
+77	Single click
+78	Stats are not ready yet. Please try again later.
+79	Clean up all augment-vis saved objects associated to the deleted visualization
+80	View Events
+81	Max number of associated augmentations
+82	Enable plugin augmentation
+83	Delete augment-vis saved objs associated to the deleted plugin resource
+84	Plugin resource delete
+85	Enable vega transformation in visbuilder
+86	Something went wrong while editing the aggregation
+87	Error
+88	Add a bucket with "Date Histogram" or "Histogram" aggregation.
+89	Split chart must be first in the configuration.
+90	Last bucket aggregation must be "Date Histogram" or "Histogram" when using "{type}" metric aggregation.
+91	Split series
+92	Y-axis
+93	Settings
+94	X-axis
+95	Split chart
+96	Background
+97	Background
+98	None
+99	Legend position
+100	Show tooltip
+101	Failed to load the visualization
+102	Click or drop to add
+103	Create
+104	Edit
+105	New visualization
+106	Leaving this field empty means it will use number of buckets from the response.
+107	Analysis is not available for {fieldType} fields.
+108	Analysis is not available for object fields.
+109	This field is present in your OpenSearch mapping but not in the {hitsLength} documents sampled. You may still be able to visualize it.
+110	Search field names
+111	Empty string
+112	/ {total} records
+113	Exists in {exists}
+114	No values found
+115	Top {n} values
+116	/ {total} records
+117	Filter out {fieldName}: "{value}"
+118	Filter out value
+119	Filter for {fieldName}: "{value}"
+120	Filter for {fieldName}: "{value}"
+121	No documents match the selected query and filters. Try increasing time range or removing filters.
+122	Index pattern not specified.
+123	Something went wrong while loading your saved object. The object may be corrupted or does not match the latest schema
+124	The saved object is missing an index pattern
+125	Split series
+126	Y-axis
+127	Settings
+128	X-axis
+129	Split chart
+130	Split series
+131	Y-axis
+132	Settings
+133	Dot size
+134	X-axis
+135	Split chart
+136	Visualize
+137	Data Source
+138	Use color for
+139	Max rows per page
+140	Percentage mode
+141	Ranges
+142	Settings
+143	Show metrics for every bucket/level
+144	Show partial rows
+145	Show rows that have partial data. This will still calculate metrics for every bucket/level, even if they are not displayed.
+146	Show title
+147	Metric font size in points
+148	Style
+149	Split slices
+150	Slice size
+151	Donut
+152	Settings
+153	Split chart
+154	Cancel
+155	Cancel
+156	Certain field configurations may be lost when changing visualization types and you may need to reconfigure those fields. Do you want to continue?
+157	Change visualization type

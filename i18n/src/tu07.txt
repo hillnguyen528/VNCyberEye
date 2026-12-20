@@ -1,0 +1,235 @@
+1	Piped Processing Language ({pplDocsLink}) là ngôn ngữ truy vấn xử lý dữ liệu tuần tự từng bước. Giới hạn của ngôn ngữ OpenSearch SQL/PPL xem {limitationDocsLink}.
+2	Đặt điểm đánh dấu lệch lưới (dùng geocentroid)
+3	Tiêu đề giữ chỗ
+4	Hãy cấu hình trong tệp opensearch_dashboards.yml. Bạn luôn có thể bật cấu hình danh sách cho phép mặc định.
+5	Hãy tìm hiểu {scripFields} và {scriptsInAggregation} trước khi dùng trường scripted.
+6	Hãy giữ hộp thoại này mở trong lúc tạo báo cáo.
+7	Hãy kiểm tra bạn chỉ dùng markdown, biến đã biết và biểu thức Handlebars có sẵn
+8	Vẽ dữ liệu địa lý.
+9	Vẽ tọa độ vĩ độ và kinh độ lên bản đồ
+10	Vẽ sự thay đổi giá trị theo thời gian.
+11	Xóa tài nguyên plugin
+12	Kích thước điểm
+13	Giới hạn trường hay dùng
+14	Độ phổ biến
+15	Vị trí
+16	Vị trí của các điểm trung bình so với thời điểm kết quả. Một trong: {validPositions}
+17	Vị trí lát cửa sổ so với thời điểm kết quả. Tùy chọn: {positions}. Mặc định: {defaultPosition}
+18	Chỉ giá trị dương
+19	Tốc độ dương
+20	Độ chính xác
+21	Đang chuẩn bị tệp để tải về.
+22	Nhấn trái/phải để chỉnh kích thước panel
+23	Nhấn lên/xuống để chỉnh kích thước biểu đồ
+24	Xem trước kết quả
+25	Tuyên bố quyền riêng tư.
+26	Riêng tư cho cộng tác viên
+27	Hãy thận trọng
+28	Hãy thận trọng!
+29	Prometheus
+30	Khóa Quandl
+31	Có trợ lý truy vấn
+32	Truy vấn trong Discover
+33	Truy vấn theo cú pháp query string của lucene
+34	Chuỗi truy vấn
+35	Thời gian truy vấn
+36	Đặt giá trị CSV trong dấu nháy
+37	KẾT NỐI LIÊN QUAN
+38	Cầu vồng
+39	Khoảng (min:max)
+40	Giá trị lớn nhất của khoảng
+41	Giá trị nhỏ nhất của khoảng
+42	Khoảng hạng phân vị
+43	Chọn khoảng
+44	Thanh trượt khoảng
+45	Các khoảng
+46	Thô
+47	CSV thô
+48	Đọc tài liệu
+49	Đọc một thiết lập giao diện.
+50	Sẵn sàng dùng thử OpenSearch Dashboards? Trước hết bạn cần có dữ liệu.
+51	Lý do
+52	Cập nhật gần đây
+53	Giới hạn bản ghi
+54	Định kỳ
+55	Giảm độ chi tiết dữ liệu bằng cách gộp dữ liệu cũ vào index tóm tắt.
+56	Giảm độ rực màu của ô bản đồ. Không hoạt động trên mọi phiên bản Internet Explorer.
+57	Định dạng lại thành HJSON
+58	Định dạng lại thành JSON, xóa chú thích
+59	Làm mới dữ liệu
+60	Làm mới danh sách trường
+61	Làm mới danh sách trường.
+62	Tải lại trang
+63	Vùng
+64	Bản đồ vùng
+65	Biểu đồ bản đồ vùng
+66	Kết nối liên quan
+67	Quan hệ
+68	Tải lại danh sách trường.
+69	Gỡ
+70	Gỡ trục Y
+71	Gỡ liên kết
+72	Bỏ các nhóm vượt ra ngoài khoảng thời gian để histogram không bắt đầu và kết thúc bằng nhóm chưa đầy đủ.
+73	Gỡ điều khiển
+74	Gỡ chiều
+75	Gỡ index pattern.
+76	Gỡ liên kết tới tìm kiếm đã lưu
+77	Gỡ mục đã chọn
+78	Gỡ giá trị mặc định của mặt nạ CIDR
+79	Gỡ giá trị mặt nạ CIDR {mask}
+80	Gỡ khoảng từ {from} đến {to}
+81	Gỡ giá trị hạng {value}
+82	Gỡ bộ lọc này
+83	Gỡ {datasetName}
+84	Đang gỡ
+85	Đang gỡ {datasetName}
+86	Chi tiết định nghĩa báo cáo
+87	Chi tiết báo cáo
+88	Thiết lập báo cáo
+89	Chi tiết định nghĩa báo cáo
+90	Chi tiết định nghĩa báo cáo: {name}
+91	Định nghĩa báo cáo
+92	Chi tiết báo cáo
+93	Chi tiết báo cáo: {name}
+94	Chân trang báo cáo
+95	Đầu trang báo cáo
+96	Đầu trang và chân trang báo cáo
+97	Tên báo cáo (ví dụ: Báo cáo lưu lượng log hằng ngày)
+98	Thiết lập báo cáo
+99	Nguồn báo cáo
+100	Nguồn báo cáo không được để trống.
+101	Đã tải báo cáo!
+102	Kích hoạt báo cáo
+103	Trang chủ báo cáo
+104	Báo cáo
+105	Request
+106	Nhờ chủ workspace thêm bạn làm cộng tác viên.
+107	Hành động khi có xung đột
+108	Request thất bại
+109	Request thất bại, mã trạng thái: {status}
+110	Request thất bại, lỗi: {message}
+111	Request thành công
+112	Thời gian request
+113	Thời điểm request
+114	Lấy top-K kết quả. Nhiều kết quả sẽ được gộp theo 'gộp bằng'.
+115	Request:
+116	Request
+117	Không được xóa workspace dành riêng {id}.
+118	Đặt lại
+119	Đặt lại {name} về {max}
+120	Đặt lại {name} về {min}
+121	Đang giải quyết xung đột…
+122	Tuân theo bộ lọc trên dashboard của OpenSearch Dashboards. Chỉ có tác dụng khi dùng trong dashboard của OpenSearch Dashboards
+123	Phản hồi
+124	Đang thử lại các {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} bị lỗi…
+125	Quay lại
+126	Trả về giá trị tuyệt đối của từng giá trị trong danh sách chuỗi
+127	Quay lại ứng dụng trước mà không lưu thay đổi
+128	Làm lộ ra mẫu và mối quan hệ.
+129	Phải
+130	Vuông góc
+131	Xoay
+132	Mẫu dòng (bắt buộc)
+133	Dòng
+134	Số dòng mỗi trang: {perPage}
+135	Chạy request OpenSearch
+136	Chạy truy vấn trong Dev Tools Console
+137	Chạy script
+138	Chạy script để xem trước 10 kết quả đầu. Bạn cũng có thể chọn thêm trường để có thêm ngữ cảnh hoặc thêm truy vấn để lọc tài liệu cụ thể.
+139	SQL
+140	Tài liệu SQL
+141	Dữ liệu mẫu Observability: log, trace và số liệu
+142	Dữ liệu mẫu
+143	Ảnh dữ liệu mẫu
+144	Đơn hàng thương mại điện tử mẫu
+145	Dữ liệu chuyến bay mẫu
+146	Mẫu các {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} bị ảnh hưởng
+147	Web log mẫu
+148	Mẫu
+149	T7
+150	Thứ Bảy
+151	Lưu thay đổi
+152	Lưu biểu đồ
+153	Lưu truy vấn mới
+154	Lưu và quay lại
+155	Lưu thành
+156	Lưu thành bản mới
+157	Lưu thành truy vấn mới
+158	Lưu thành truy vấn đã lưu mới
+159	Lưu thành {objectType} mới
+160	Lưu thay đổi cho {title}
+161	Lưu truy vấn hiện tại
+162	Lưu trường
+163	Lưu nội dung truy vấn và bộ lọc để dùng lại.
+164	Lưu biểu đồ/dashboard này để bật báo cáo PDF/PNG.
+165	Lưu tìm kiếm này để bật báo cáo CSV/XLSX.
+166	Lưu biểu đồ
+167	Đã từ chối xác nhận lưu với tiêu đề trùng
+168	Lưu bản đồ
+169	Lưu đối tượng { title }
+170	Lưu {name}
+171	Lưu {objectType}
+172	Đã lưu '{fieldName}'
+173	Đã lưu '{visTitle}'
+174	Đối tượng đã lưu
+175	Trường đã lưu "{fieldParameter}" không dùng được với phép gộp "{aggType}". Hãy chọn trường khác.
+176	Đối tượng đã lưu
+177	Xóa đối tượng đã lưu
+178	Đối tượng đã lưu không thuộc workspace này
+179	Thiếu đối tượng đã lưu
+180	Đối tượng đã lưu
+181	Đã chọn truy vấn đã lưu {savedQueryName}. Nhấn để bỏ mọi thay đổi.
+182	Nút truy vấn đã lưu {savedQueryName}
+183	Tìm kiếm đã lưu: {title}
+184	Đã lưu {newTitle}
+185	Lưu '{title}' sẽ tạo tiêu đề trùng lặp.
+186	Lưu biểu đồ thất bại
+187	Đang lưu xung đột…
+188	Đang lưu...
+189	Thang
+190	Co giãn giá trị số liệu (ngừng hỗ trợ)
+191	Co giãn theo giới hạn dữ liệu
+192	Kiểu thang
+193	Điểm tròn co giãn
+194	Lên lịch và chia sẻ
+195	Chi tiết lịch
+196	Kiểu lịch
+197	Script
+198	Script không hợp lệ. Xem phần xem trước script để biết chi tiết
+199	Bắt buộc nhập script
+200	Trường scripted
+201	Trường scripted dùng để hiển thị và gộp nhóm giá trị được tính toán. Vì vậy chúng có thể rất chậm và nếu làm sai có thể khiến OpenSearch Dashboards không dùng được. Không có lưới an toàn ở đây. Gõ sai một chữ là lỗi bất ngờ sẽ xuất hiện khắp nơi!
+202	Đã tắt script
+203	Tổng quan tìm kiếm
+204	Tìm kiếm và tìm ra nhận định.
+205	Tìm nguồn dữ liệu
+206	Tìm trường
+207	Tìm kiếm khi tải trang
+208	Tìm tên workspace
+209	Đang tìm
+210	Tìm kiếm…
+211	Khóa bí mật
+212	Xem truy vấn đã lưu
+213	Xem {numeralJsLink}
+214	Chọn dashboard
+215	Chọn nguồn dữ liệu hoặc index để đặt câu hỏi.
+216	Chọn kiểu nguồn dữ liệu để bắt đầu.
+217	Chọn trường
+218	Chọn trường thời gian chính để dùng với bộ lọc thời gian chung.
+219	Chọn tìm kiếm đã lưu
+220	Chọn mục đích sử dụng.
+221	Chọn biểu đồ
+222	Chọn kiểu biểu đồ
+223	Chọn phép gộp
+224	Chọn phép gộp
+225	Chọn index để đặt câu hỏi
+226	Chọn khoảng
+227	Chọn một tùy chọn hoặc nhập giá trị riêng. Ví dụ: 30s, 20m, 24h, 2d, 1w, 1M
+228	Chọn kiểu điều khiển
+229	Chọn dashboard
+230	Chọn trường dữ liệu
+231	Chọn trường...
+232	Chọn tệp
+233	Chọn index pattern
+234	Chọn trường của index pattern
+235	Chọn index pattern...

@@ -1,0 +1,300 @@
+1	Inverts the color ranges
+2	Metric
+3	Use color for
+4	Percentage mode
+5	Ranges
+6	Settings
+7	Show title
+8	Metric font size in points
+9	Style
+10	Metric
+11	Split group
+12	Table visualization
+13	Percentage column
+14	Don’t show
+15	Max rows per page
+16	{title} percentages
+17	Show metrics for every bucket/level
+18	Show partial rows
+19	Show rows that have partial data. This will still calculate metrics for every bucket/level, even if they are not displayed.
+20	Show total
+21	Total function
+22	Split rows
+23	Metric
+24	Split table
+25	Filter for value
+26	Filter for value: {filterContent}
+27	Filter out value
+28	Filter out value: {filterContent}
+29	Sort asc
+30	Sort desc
+31	Data Table
+32	Min
+33	Count
+34	Count
+35	Max
+36	Sum
+37	The container is too small to display the entire cloud. Tags might be cropped or omitted.
+38	The number of tags has been truncated to avoid long draw times.
+39	bucket dimension configuration
+40	Tagcloud visualization
+41	metric dimension configuration
+42	Orientation of words inside tagcloud
+43	Orientation of words inside tagcloud
+44	Multiple
+45	Multiple
+46	Right angled
+47	Linear
+48	Square root
+49	Single
+50	Tag size
+51	Tags
+52	A group of words, sized according to their importance
+53	Tag Cloud
+54	Font size range in pixels
+55	Orientations
+56	Show label
+57	Text scale
+58	Add
+59	Re-enable
+60	Clone
+61	Temporarily Disable
+62	Temporarily Disable
+63	Maximum buckets
+64	Min
+65	Std. Deviation
+66	Value Count
+67	Count
+68	Moving Average
+69	Cumulative Sum
+70	Variance
+71	Positive Only
+72	Serial Difference
+73	Sum
+74	Percentile
+75	Overall Average
+76	Overall Min
+77	Overall Sum
+78	Overall Max
+79	Series Agg
+80	Overall Variance
+81	Overall Std. Deviation
+82	Overall Sum of Sq.
+83	Percentile Rank
+84	Cardinality
+85	Static Value
+86	Positive Rate
+87	Filter Ratio
+88	Math
+89	Top Hit
+90	Sum
+91	Max
+92	Positive Rate
+93	Derivative
+94	Sum of Sq.
+95	Add Metric
+96	Delete Metric
+97	Metric Aggregations
+98	Parent Pipeline Aggregations
+99	Sibling Pipeline Aggregations
+100	Special Aggregations
+101	Average
+102	Count
+103	Filter Ratio
+104	Positive Rate
+105	Min
+106	Percentile
+107	Percentile Rank
+108	Static Value
+109	Max
+110	Std. Deviation
+111	Sum
+112	Sum of Squares
+113	Top Hit
+114	Value Count
+115	Variance
+116	Bucket Script
+117	Cumulative Sum
+118	Derivative
+119	Moving Average
+120	Positive Only
+121	Serial Difference
+122	Overall Average
+123	Select aggregation
+124	Overall Max
+125	Overall Min
+126	Overall Std. Deviation
+127	Overall Sum
+128	Overall Sum of Squares
+129	Overall Variance
+130	Series Agg
+131	Math
+132	Math
+133	Add data source
+134	Data sources
+135	Fields (required - comma separated paths)
+136	Click the button below to create an annotation data source.
+137	Icon (required)
+138	Ignore global filters?
+139	Ignore panel filters?
+140	Index name (required)
+141	Query string
+142	eg.{rowTemplateExample}
+143	Row template (required)
+144	Time field (required)
+145	per {unitValue} {unitString}
+146	Math
+147	Bucket Script
+148	Filter Ratio
+149	{lookupMetricType} of {metricField}
+150	{lookupMetricType} of {targetLabel}
+151	{lookupMetricType} of {targetLabel} ({additionalLabel})
+152	Series Agg ({metricFunction})
+153	Static Value of {metricValue}
+154	Filter Ratio
+155	Static Value of {metricValue}
+156	Unknown
+157	Aggregation
+158	Variables are keys on the {params} object, i.e. {paramsName}. To access the bucket interval (in milliseconds) use {paramsInterval}.
+159	Painless Script
+160	Variables
+161	Clear
+162	Color picker, not accessible
+163	Color picker ({value}), not accessible
+164	Press up/down to adjust the chart size
+165	background
+166	text
+167	> greater than
+168	>= greater than or equal
+169	if metric is
+170	< less than
+171	<= less than or equal
+172	Set {primaryName} to
+173	and {secondaryName} to
+174	Value
+175	Aggregation
+176	Metric
+177	Bytes
+178	Custom
+179	Decimal places
+180	Duration
+181	See {numeralJsLink}
+182	Format string
+183	From
+184	Number
+185	Percent
+186	To
+187	Data Formatter
+188	Aggregation
+189	Metric
+190	Units (1s, 1m, etc)
+191	Weeks
+192	Days
+193	Picoseconds
+194	Microseconds
+195	Milliseconds
+196	Hours
+197	Years
+198	Microseconds
+199	Nanoseconds
+200	Minutes
+201	Months
+202	Human readable
+203	The request for this panel failed
+204	Unable to load index_pattern fields
+205	Select field...
+206	Aggregation
+207	Denominator
+208	Field
+209	Metric Aggregation
+210	Numerator
+211	TSVB visualization
+212	Data
+213	Metrics
+214	Add Series
+215	Clone Series
+216	Delete Series
+217	Label
+218	Toggle series editor
+219	Background color:
+220	Color rules
+221	Data
+222	Gauge line width
+223	Gauge max (empty for auto)
+224	Gauge style
+225	Ignore global filter?
+226	Inner color:
+227	Inner line width
+228	Options
+229	Panel filter
+230	Panel options
+231	Style
+232	Circle
+233	Half Circle
+234	months
+235	weeks
+236	hours
+237	months
+238	seconds
+239	years
+240	years
+241	Asterisk
+242	Bolt
+243	Comment
+244	Bug
+245	Exclamation Circle
+246	Map Marker
+247	Exclamation Triangle
+248	Fire
+249	Flag
+250	Heart
+251	Heart
+252	Map Pin
+253	Star
+254	Tag
+255	Bomb
+256	Data source
+257	Drop last bucket?
+258	Examples: auto, 1m, 1d, 7d, 1y, >=1m
+259	Interval
+260	Use an asterisk (*) to match multiple indices. Spaces and the characters , /, ?, ", <, >, | are not allowed.
+261	Use an asterisk (*) to match multiple indices. Spaces and the characters , /, ?, ", <, >, | are not allowed.
+262	Time field
+263	Entire time range
+264	This setting controls the timespan used for matching documents.\n                "Entire timerange" will match all the documents selected in the timepicker.\n                "Last value" will match only the documents for the specified interval from the end of the timerange.
+265	Data timerange mode
+266	Last value
+267	Select
+268	Index name
+269	Bottom
+270	Middle
+271	Top
+272	Data
+273	Metrics
+274	Add series
+275	Clone series
+276	Delete series
+277	Label
+278	Toggle series editor
+279	Variable name
+280	Background color:
+281	Custom CSS (supports Less)
+282	Data
+283	Ignore global filter?
+284	Open links in new tab?
+285	Options
+286	Panel filter
+287	Panel options
+288	Show scrollbars?
+289	Style
+290	Vertical alignment:
+291	There is also a special variable named {all} which you can use to access the entire tree. This is useful for creating lists with data from a group by:
+292	The following variables can be used in the Markdown by using the Handlebar (mustache) syntax. {handlebarLink} on the available expressions.
+293	Click here for documentation
+294	Name
+295	No variables available for the selected data metrics.
+296	Value
+297	Aggregation
+298	This field uses basic math expressions (see {link}) - Variables are keys on the {params} object, i.e. {paramsName} To access all the data use {paramsValues} for an array of the values and {paramsTimestamps} for an array of the timestamps. {paramsTimestamp} is available for the current bucket's timestamp, {paramsIndex} is available for the current bucket's index, and {paramsInterval}s available for the interval in milliseconds.
+299	TinyMath
+300	Expression

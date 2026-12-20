@@ -1,0 +1,123 @@
+1	When set to true, groups together any buckets with missing fields
+2	Terms
+3	Generates a serialized agg config for a Histogram agg
+4	Generates a serialized agg config for a Date Range agg
+5	Generates a serialized agg config for a Filter agg
+6	Generates a serialized agg config for a Filter agg
+7	Generates a serialized agg config for a Geo Hash agg
+8	Generates a serialized agg config for a Geo Tile agg
+9	Generates a serialized agg config for a Histogram agg
+10	Generates a serialized agg config for a Ip Range agg
+11	Generates a serialized agg config for a Range agg
+12	Generates a serialized agg config for a Shard Delay agg
+13	Generates a serialized agg config for a Significant Terms agg
+14	Generates a serialized agg config for a Terms agg
+15	Generates a serialized agg config for a Avg agg
+16	Generates a serialized agg config for a Avg Bucket agg
+17	Generates a serialized agg config for a Max Bucket agg
+18	Generates a serialized agg config for a Min Bucket agg
+19	Generates a serialized agg config for a Sum Bucket agg
+20	Generates a serialized agg config for a Cardinality agg
+21	Generates a serialized agg config for a Count agg
+22	Generates a serialized agg config for a Cumulative Sum agg
+23	Generates a serialized agg config for a Derivative agg
+24	Generates a serialized agg config for a Geo Bounds agg
+25	Generates a serialized agg config for a Geo Centroid agg
+26	Generates a serialized agg config for a Max agg
+27	Generates a serialized agg config for a Median agg
+28	Generates a serialized agg config for a Min agg
+29	Generates a serialized agg config for a Moving Average agg
+30	Generates a serialized agg config for a Percentile Ranks agg
+31	Generates a serialized agg config for a Percentiles agg
+32	Generates a serialized agg config for a Serial Differencing agg
+33	Generates a serialized agg config for a Standard Deviation agg
+34	Generates a serialized agg config for a Sum agg
+35	Generates a serialized agg config for a Top Hit agg
+36	Unable to retrieve max and min values to auto-scale histogram buckets. This may lead to poor visualization performance.
+37	Average Bucket
+38	Average {field}
+39	Average
+40	Represents a custom label for this aggregation
+41	Schema to use for this aggregation
+42	Advanced json to include when the agg is sent to OpenSearch
+43	Specifies whether this aggregation should be enabled
+44	Represents a custom label for this aggregation
+45	Field to use for this aggregation
+46	Agg config to use for building sibling pipeline aggregations
+47	Represents a custom label for this aggregation
+48	Agg config to use for building sibling pipeline aggregations
+49	Schema to use for this aggregation
+50	ID for this aggregation
+51	Advanced json to include when the agg is sent to OpenSearch
+52	Agg config to use for building sibling pipeline aggregations
+53	Agg config to use for building sibling pipeline aggregations
+54	Represents a custom label for this aggregation
+55	Agg config to use for building sibling pipeline aggregations
+56	Schema to use for this aggregation
+57	ID for this aggregation
+58	Advanced json to include when the agg is sent to OpenSearch
+59	Agg config to use for building sibling pipeline aggregations
+60	Agg config to use for building sibling pipeline aggregations
+61	Represents a custom label for this aggregation
+62	Agg config to use for building sibling pipeline aggregations
+63	Schema to use for this aggregation
+64	ID for this aggregation
+65	Advanced json to include when the agg is sent to OpenSearch
+66	Agg config to use for building sibling pipeline aggregations
+67	Agg config to use for building sibling pipeline aggregations
+68	Represents a custom label for this aggregation
+69	Agg config to use for building sibling pipeline aggregations
+70	Schema to use for this aggregation
+71	ID for this aggregation
+72	Advanced json to include when the agg is sent to OpenSearch
+73	Agg config to use for building sibling pipeline aggregations
+74	Represents a custom label for this aggregation
+75	Schema to use for this aggregation
+76	Advanced json to include when the agg is sent to OpenSearch
+77	ID for this aggregation
+78	Represents a custom label for this aggregation
+79	Field to use for this aggregation
+80	Represents a custom label for this aggregation
+81	Schema to use for this aggregation
+82	Specifies whether this aggregation should be enabled
+83	Represents a custom label for this aggregation
+84	Count
+85	Count
+86	cumulative sum
+87	Cumulative Sum
+88	Path to the metric of interest
+89	Represents a custom label for this aggregation
+90	Agg config to use for building parent pipeline aggregations
+91	Schema to use for this aggregation
+92	ID for this aggregation
+93	Represents a custom label for this aggregation
+94	Agg config to use for building parent pipeline aggregations
+95	Id for finding agg config to use for building parent pipeline aggregations
+96	Path to the metric of interest
+97	Represents a custom label for this aggregation
+98	Agg config to use for building parent pipeline aggregations
+99	Schema to use for this aggregation
+100	ID for this aggregation
+101	Represents a custom label for this aggregation
+102	Agg config to use for building parent pipeline aggregations
+103	Id for finding agg config to use for building parent pipeline aggregations
+104	derivative
+105	Derivative
+106	Geo Bounds
+107	Geo Bounds
+108	Geo Centroid
+109	Geo Centroid
+110	Represents a custom label for this aggregation
+111	Schema to use for this aggregation
+112	Advanced json to include when the agg is sent to OpenSearch
+113	ID for this aggregation
+114	Represents a custom label for this aggregation
+115	Field to use for this aggregation
+116	Represents a custom label for this aggregation
+117	Schema to use for this aggregation
+118	Advanced json to include when the agg is sent to OpenSearch
+119	ID for this aggregation
+120	Represents a custom label for this aggregation
+121	Field to use for this aggregation
+122	Represents a custom label for this aggregation
+123	Schema to use for this aggregation

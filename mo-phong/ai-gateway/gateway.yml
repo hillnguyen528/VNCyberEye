@@ -1,0 +1,97 @@
+# CyberEye-aiguard Gateway — cấu hình CHO MÔI TRƯỜNG MÔ PHỎNG (sinh từ ai-guard/gateway/gateway.yml, phần dlp: giữ nguyên; tests/test_static.py kiểm tra).
+# Gateway 10.66.0.40:8443 trong mạng mô phỏng; "dịch vụ AI bên ngoài" là mophong-ai (10.66.0.210) giả lập API Anthropic/OpenAI.
+# Khoá dưới đây CHỈ dùng trong môi trường mô phỏng (mạng mophong cô lập): vce-mophong-demo-key  — máy KT-PC07 (mophong-nhanvien) dùng ở kịch bản 09.
+
+listen: ":8443"
+max_body_mb: 32
+fail_closed: true
+block_message: "CyberEye-aiguard Gateway đã chặn yêu cầu vì chứa dữ liệu không được phép gửi ra ngoài đơn vị"
+
+output:
+  path: /logs/events.json        # = ./logs/ai-gateway/events.json, Wazuh manager đọc (wazuh/localfile.xml)
+  usage_minutes: 5
+  log_allowed_requests: true     # mô phỏng: ghi cả yêu cầu sạch để thấy toàn cảnh (chỉ siêu dữ liệu)
+
+upstreams:
+  anthropic: {base_url: http://10.66.0.210:8080, api_key_env: SIM_AI_KEY, external: true}
+  openai:    {base_url: http://10.66.0.210:8080, api_key_env: SIM_AI_KEY, external: true}
+
+users:
+  - {name: ketoan01, department: phong-ke-toan, key_sha256: 1ca572fdb979c756423b553c17c7c86d248a3d18d7e47f4e24e3d6deb6b8398d}
+
+dlp:
+  # Hành động theo độ mật: block | redact | alert | allow
+  level_actions: {"TUYỆT MẬT": block, "TỐI MẬT": block, "MẬT": block, "NHÃN": block, "TỪ KHOÁ": alert}
+  sensitivity_labels: [Mật, Tối mật, Tuyệt mật, Confidential, Highly Confidential, Secret]
+
+  # Dấu độ mật — cùng định dạng với data_protection.markers của aiguard-policy.yml
+  markers:
+    - {name: 'Dấu TUYỆT MẬT', level: 'TUYỆT MẬT', pattern: '(?m)^[ \t]*TUYỆT[ \t]+MẬT[ \t]*$'}
+    - {name: 'Dấu TỐI MẬT',   level: 'TỐI MẬT',   pattern: '(?m)^[ \t]*TỐI[ \t]+MẬT[ \t]*$'}
+    - {name: 'Dấu MẬT',       level: 'MẬT',       pattern: '(?m)^[ \t]*MẬT[ \t]*$'}
+    - {name: 'Độ mật: Tuyệt mật', level: 'TUYỆT MẬT', pattern: '(?i)độ[ \t]+mật[ \t]*[:：][ \t]*tuyệt[ \t]+mật'}
+    - {name: 'Độ mật: Tối mật',   level: 'TỐI MẬT',   pattern: '(?i)độ[ \t]+mật[ \t]*[:：][ \t]*tối[ \t]+mật'}
+    - {name: 'Độ mật: Mật',       level: 'MẬT',       pattern: '(?i)độ[ \t]+mật[ \t]*[:：][ \t]*mật\b'}
+    - {name: 'Chỉ dẫn phạm vi lưu hành', level: 'MẬT', pattern: '(?i)chỉ[ \t]+người[ \t]+có[ \t]+tên[ \t]+mới[ \t]+được[ \t]+bóc[ \t]+bì|(?m)^[ \t]*(TÀI LIỆU THU HỒI|KHÔNG PHỔ BIẾN)[ \t]*$'}
+    # Từ khoá riêng của đơn vị — ví dụ, sửa theo thực tế:
+    - {name: 'Tài liệu nội bộ', level: 'TỪ KHOÁ', pattern: '(?m)^[ \t]*TÀI LIỆU NỘI BỘ[ \t]*$'}
+
+  # Mẫu dữ liệu nhạy cảm. redact = che rồi gửi tiếp; block = chặn cả yêu cầu; alert = chỉ ghi nhận.
+  patterns:
+    - {name: 'Khoá riêng tư',        action: block,  pattern: '-----BEGIN (RSA |EC |OPENSSH |DSA |PGP |ENCRYPTED )?PRIVATE KEY( BLOCK)?-----'}
+    - {name: 'Khoá AWS',             action: redact, pattern: '\b(AKIA|ASIA)[0-9A-Z]{16}\b'}
+    - {name: 'Khoá API AI',          action: redact, pattern: '\bsk-(ant-|proj-)?[A-Za-z0-9_\-]{20,}'}
+    - {name: 'Token GitHub/GitLab',  action: redact, pattern: '\b(gh[pousr]_[A-Za-z0-9]{36,}|glpat-[A-Za-z0-9_\-]{20,})\b'}
+    - {name: 'JWT',                  action: redact, pattern: '\beyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}'}
+    - {name: 'Mật khẩu trong cấu hình', action: redact, replace: '$1=[MẬT KHẨU]', pattern: '(?i)(password|passwd|pwd|mat_?khau|secret|api_?key)\s*[:=]\s*["\x27]?[^\s"\x27,;]{6,}'}
+    - {name: 'Chuỗi kết nối CSDL',   action: redact, pattern: '(?i)\b(postgres(ql)?|mysql|mongodb(\+srv)?|redis|sqlserver)://[^\s:@/]+:[^\s@/]+@[^\s"\x27]+'}
+    - {name: 'Số CCCD',              action: redact, pattern: '(?i)(cccd|căn cước|cmnd|chứng minh)[^0-9\n]{0,25}\b0[0-9]{11}\b'}
+    - {name: 'Số điện thoại VN',     action: redact, pattern: '(?:\+84|\b0)(3|5|7|8|9)[0-9]{8}\b'}
+    - {name: 'Số thẻ thanh toán',    action: redact, pattern: '\b(?:4[0-9]{3}|5[1-5][0-9]{2}|9704)[ \-]?[0-9]{4}[ \-]?[0-9]{4}[ \-]?[0-9]{4}\b'}
+    - {name: 'IP nội bộ',            action: alert,  pattern: '\b10\.(?:[0-9]{1,3}\.){2}[0-9]{1,3}\b|\b192\.168\.[0-9]{1,3}\.[0-9]{1,3}\b'}
+    # Ví dụ từ khoá dự án/mật danh — sửa theo thực tế:
+    - {name: 'Mật danh dự án',       action: block,  pattern: '(?i)\bdự án (HOA SEN|BẠCH ĐẰNG)\b'}
+
+  # Dấu vân tay: đặt bản sao các tài liệu mật vào đây (trên máy gateway). Gateway băm từng đoạn 8 từ;
+  # câu hỏi chứa ≥3 đoạn trùng với một tài liệu → chặn, kể cả khi đã xoá dấu độ mật, đổi định dạng, đổi xuống dòng.
+  # Chỉ giữ giá trị băm trong bộ nhớ, không lưu nội dung.
+  fingerprints:
+    dirs: [/etc/cybereye-aiguard-gateway/tai-lieu-mat]   # = mo-phong/ai-gateway/tai-lieu-mat
+    shingle_words: 8
+    min_matches: 3
+    action: block
+
+  attachments:
+    scan: true              # đọc file đính kèm: docx, xlsx, pptx, odt, txt, csv, pdf (cần pdftotext)
+    max_mb: 20
+    redact_in_file: block   # luật "redact" khớp trong file đính kèm → không che được → chặn
+  images: alert             # ảnh không quét được nội dung: allow | alert | block
+# ---------------- Chat AI trên WEB (extension trình duyệt ai-guard/browser) ----------------
+# Extension gửi câu hỏi / văn bản dán / file tới gateway TRƯỚC khi trang web gửi đi, dùng chung luật dlp ở trên.
+# Ép buộc: cài extension bằng chính sách Chrome/Edge (ai-guard/browser/README.md) + chặn DNS các trang AI không được phép.
+web:
+  enabled: true
+  # allowed_origins: [chrome-extension://<id của extension sau khi đóng gói>]   # rỗng = mọi extension
+  fail_closed: true          # không liên lạc được gateway → extension chặn gửi
+  default_action: dlp        # trang AI không có trong danh sách: dlp | allow | block
+  upload: scan               # file đính kèm: scan | block
+  sites:
+    - {match: chatgpt.com,           name: ChatGPT,          action: dlp}
+    - {match: chat.openai.com,       name: ChatGPT,          action: dlp}
+    - {match: claude.ai,             name: Claude,           action: dlp}
+    - {match: gemini.google.com,     name: Gemini,           action: dlp}
+    - {match: aistudio.google.com,   name: Google AI Studio, action: dlp}
+    - {match: notebooklm.google.com, name: NotebookLM,       action: dlp, upload: block}
+    - {match: copilot.microsoft.com, name: Copilot,          action: dlp}
+    - {match: m365.cloud.microsoft,  name: Microsoft 365 Copilot, action: dlp}
+    - {match: perplexity.ai,         name: Perplexity,       action: dlp}
+    - {match: chat.mistral.ai,       name: Mistral,          action: dlp}
+    - {match: grok.com,              name: Grok,             action: block}
+    - {match: chat.deepseek.com,     name: DeepSeek,         action: block}
+    - {match: chat.qwen.ai,          name: Qwen,             action: block}
+    - {match: kimi.com,              name: Kimi,             action: block}
+    - {match: meta.ai,               name: Meta AI,          action: dlp}
+    - {match: poe.com,               name: Poe,              action: dlp}
+    - {match: you.com,               name: You.com,          action: dlp}
+    # AI nội bộ của đơn vị (giao diện web) — không cần kiểm tra:
+    # - {match: ai.example.com, name: AI nội bộ, action: allow}

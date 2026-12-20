@@ -1,0 +1,218 @@
+1	Select metric…
+2	Select saved search
+3	Select scale...
+4	Select size
+5	Select use case
+6	Select visualization
+7	Select which types to export
+8	Select...
+9	Selected language {currentLanguage} is not supported. Defaulting to {defaultLanguage}.
+10	Self managed
+11	Semantic vector search
+12	Separate axis?
+13	September
+14	Serial Diff
+15	Serial Difference
+16	Series Agg
+17	Series Agg ({metricFunction})
+18	Series Agg is not compatible with the table visualization.
+19	Server responding with '404' when attempting to fetch {name}. Make sure the file exists at that location.
+20	Service Name
+21	Set N buckets at the start or end of a series to null to fit the "partial bucket issue"
+22	Set as a default Data Source.
+23	Set as default
+24	Set as default index
+25	Set as default index.
+26	Set as my default
+27	Set as my default workspace
+28	Set axis extents
+29	Set color for value {legendDataLabel}
+30	Set default notifications on index operation statuses.
+31	Set logarithmic base, 10 by default
+32	Set props on the seriesList vs on each series
+33	Set the position and style of the legend on the plot
+34	Set up automatic data snapshots.
+35	Set up privacy
+36	Set up search
+37	Set {primaryName} to
+38	Sets the point to whichever is higher, the existing value, or the one passed. 
+39	Sets the point to whichever is lower, the existing value, or the one passed. 
+40	Settings and setup overview
+41	Shade (0 to 1):
+42	Shade cells within a matrix
+43	Shaded circle markers
+44	Shaded geohash grid
+45	Shape field
+46	Shard
+47	Shard failures
+48	Share Visualization
+49	Share this {objectType}
+50	Short URL
+51	Show Get started with Search
+52	Show Get started with {useCaseName}
+53	Show X-axis lines
+54	Show advanced settings
+55	Show all buckets, not only the buckets with results
+56	Show all shapes
+57	Show all values
+58	Show axis lines and labels
+59	Show details
+60	Show dots
+61	Show empty buckets
+62	Show focused values
+63	Show label
+64	Show labels
+65	Show legend
+66	Show legend?
+67	Show less
+68	Show line
+69	Show metrics for every bucket/level
+70	Show metrics on a thematic map. Use one of the provided base maps, or add your own. Darker colors represent higher values.
+71	Show missing values
+72	Show or hide lines
+73	Show outline
+74	Show panel title
+75	Show partial rows
+76	Show points or not
+77	Show region map warning
+78	Show rows that have partial data. This will still calculate metrics for every bucket/level, even if they are not displayed.
+79	Show scale
+80	Show scrollbars?
+81	Show suffix
+82	Show the seriesList as bars
+83	Show the seriesList as lines
+84	Show threshold line
+85	Show title
+86	Show top level only
+87	Show total
+88	Show trend arrows?
+89	Show values
+90	Show values on chart
+91	Shows labels under the metric values.
+92	Shows metric in percentage mode. Requires colorRange to be set.
+93	Sibling Pipeline Aggregations
+94	Sibling pipeline aggregations
+95	Sigma
+96	Signal
+97	Signal values data grid
+98	Silhouette
+99	Simple
+100	Simplify time-series data management.
+101	Single
+102	Single click
+103	Size
+104	Size of points
+105	Slice size
+106	Small
+107	Snapshot
+108	Snapshot URLs encode the current state of the {objectType} in the URL itself. Edits to the saved {objectType} won't be visible via this URL.
+109	Some indices may be hidden. Try to {link} anyway.
+110	Some quandl sources return multiple series, which one should I use? 1 based index.
+111	Something went wrong while editing the aggregation
+112	Something went wrong while loading your saved object. The object may be corrupted or does not match the latest schema
+113	Sort
+114	Sort asc
+115	Sort desc
+116	Sort on
+117	Source
+118	Source filters
+119	Source filters can be used to exclude one or more fields when fetching the document source. This happens when viewing a document in the Discover app, or with a table displaying results from a saved search in the Dashboard app. Each row is built using the source of a single document, and if you have documents with large or unimportant fields you may benefit from filtering those out at this lower level.
+120	Spaces and the characters {characterList} are not allowed.
+121	Spatial filter parameters
+122	Spec
+123	Special Aggregations
+124	Specify OpenSearch Dashboards free form text query
+125	Specify OpenSearch Dashboards generic filters
+126	Specify OpenSearch Dashboards time range filter
+127	Specify a data source to query from. This will only work if multiple data sources is enabled
+128	Specify saved search ID to be used for queries and filters
+129	Specify settings for your {indexPattern} {indexPatternName}.
+130	Specify the name of the variable.
+131	Specify the value for the variable. When unspecified, the input context is used.
+132	Split by {modelType} is unsupported.
+133	Split chart
+134	Split chart by rows or columns.
+135	Split chart must be first in the configuration.
+136	Split color theme
+137	Split group
+138	Split rows
+139	Split series
+140	Split slices
+141	Split table
+142	Split table in columns
+143	Split table in rows
+144	Square root
+145	Stack
+146	Stack lines, often misleading. At least use some fill if you use this.
+147	Stacked
+148	Stacked within series
+149	Standard Deviation
+150	Standard Deviation of {fieldDisplayName}
+151	Standard Deviation of {field}
+152	Star
+153	Start by adding your data
+154	Start creating your visualization by selecting a type for that visualization.
+155	Start creating your visualization by selecting a type for that visualization. Hit escape to close this modal. Hit Tab key to go further.
+156	Start searching
+157	State
+158	Static Value
+159	Static Value of {metricValue}
+160	Stats are not ready yet. Please try again later.
+161	Status Check
+162	Std. Deviation
+163	Step Size
+164	Step {currentStepNumber} of {totalStepNumber}: Configure data source
+165	Step {currentStepNumber} of {totalStepNumber}: Configure settings
+166	Step {currentStepNumber} of {totalStepNumber}: Define an index pattern
+167	Stepped
+168	Steps
+169	Stored fields are not available
+170	Straight
+171	Style
+172	Style settings
+173	Sub aggregation
+174	Sub label
+175	Subsequent modifications to this saved search are reflected in the visualization. To disable automatic updates, remove the link.
+176	Success
+177	Successfully created report definition.
+178	Successfully deleted report definition.
+179	Successfully disabled schedule.
+180	Successfully downloaded report.
+181	Successfully enabled schedule.
+182	Successfully generated report.
+183	Successfully imported {importCount} {useUpdatedUX, select, true {assets} other {objects}}.
+184	Successfully updated report definition.
+185	Sum
+186	Sum Bucket
+187	Sum of Sq.
+188	Sum of Squares
+189	Sum of {field}
+190	Summary based on first {sampleSize} records
+191	Sun
+192	Sunday
+193	Support for JSON files is going away
+194	Syntax
+195	TSVB
+196	TSVB visualization
+197	Table visualization
+198	Tag
+199	Tag Cloud
+200	Tag size
+201	Tagcloud visualization
+202	Tags
+203	Target buckets
+204	Target workspace
+205	Template
+206	Temporarily Disable
+207	Terms
+208	Terms list might be incomplete because the request is taking too long. 
+209	Test connection
+210	Text color
+211	Text scale
+212	Text search
+213	Thank you for the feedback. Try again by adjusting your question so that I have the opportunity to better assist you.
+214	The Graphite URL provided by you is invalid. Please update your config from OpenSearch Dashboards' Advanced Settings.
+215	The ID in the {opensearchDashboardsIndexPattern} index.
+216	The URI-escaped value
+217	The URL of the WMS web service.
+218	The access level changed

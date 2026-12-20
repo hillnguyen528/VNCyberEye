@@ -1,0 +1,189 @@
+1	New Dashboard
+2	{entityName}
+3	Share
+4	Add
+5	Add
+6	Clone
+7	Cancel
+8	Clone dashboard
+9	Confirm Clone
+10	Confirm Clone
+11	Click {confirmClone} to clone the dashboard with the duplicate title.
+12	A dashboard with the title {newDashboardName} already exists.
+13	Please enter a new name for your dashboard.
+14	Edit
+15	Show panel titles
+16	Use margins between panels
+17	Options
+18	Options
+19	Clone
+20	Save your dashboard
+21	Description
+22	This changes the time filter to the currently selected time each time this dashboard is loaded.
+23	Store time with dashboard
+24	Options
+25	Share
+26	{title} Copy
+27	Add a panel to the dashboard
+28	Add a panel to the dashboard
+29	Create new
+30	share
+31	Cancel editing and switch to view-only mode
+32	clone
+33	add
+34	edit
+35	save
+36	full screen
+37	Full Screen Mode
+38	options
+39	Options
+40	save
+41	cancel
+42	share
+43	options
+44	clone
+45	The url "dashboard/create" was removed in 6.0. Please update your bookmarks.
+46	Configure and organize notification channels.
+47	Batch concurrent searches
+48	Request Preference
+49	Custom request preference
+50	Ignore filter(s)
+51	Max Concurrent Shard Requests
+52	None
+53	On data source change
+54	Custom
+55	Allows you to set which shards handle your search requests.\n          <ul>\n            <li><strong>{sessionId}:</strong> restricts operations to execute all search requests on the same shards.\n              This has the benefit of reusing shard caches across requests.</li>\n            <li><strong>{custom}:</strong> allows you to define a your own preference.\n              Use <strong>'courier:customRequestPreference'</strong> to customize your preference value.</li>\n            <li><strong>{none}:</strong> means do not set a preference.\n              This might provide better performance because requests can be spread across all shard copies.\n              However, results might be inconsistent because different shards might be in different refresh states.</li>\n          </ul>
+56	Request preference
+57	Extend Numeric Precision
+58	Per response
+59	Advanced
+60	Per query
+61	Allows you to set how often the data frame schema is updated.\n          <ul>\n            <li><strong>{perSource}:</strong> hydrates the schema when the data source changes.\n              For example, any time the index pattern is change the data frame schema is hydrated.</li>\n            <li><strong>{perQuery}:</strong> hydrates the schema per query to the data source.\n              Could be expensive, but ensures the schema of the data frame fits the result set.</li>\n            <li><strong>{perResponse}:</strong> hydrates the schema if the data source returns a schema.\n              <strong>Not Implemented</strong>.</li>\n            <li><strong>{advanced}:</strong> hydrates the schema in intervals. If the schema hasn't changed the interval increases.\n              If the schema has changed the interval resets. <strong>Not Implemented</strong>.</li>\n          </ul>\n          <strong>Experimental</strong>: Requires query enhancements enabled.
+62	Default index
+63	Highlight results
+64	numeral format
+65	Bytes format
+66	numeral format
+67	Currency format
+68	Map of the format name to use by default for each field type. 
+69	Field type format name
+70	Numeral language
+71	{numeralLanguageLink} locale
+72	Formatting locale
+73	numeral format
+74	Number format
+75	numeral format
+76	Percent format
+77	Target bars
+78	Maximum bars
+79	History limit
+80	Index pattern placeholder
+81	Meta fields
+82	Pin filters by default
+83	Allow leading wildcards in query
+84	Data frame hydration strategy
+85	Enable query enhancements
+86	Options
+87	Query string options
+88	Include all fields in search request
+89	Maximum datasets in recents list
+90	Additional query languages blocklist
+91	DQL
+92	Lucene
+93	Query language used by the query bar. DQL is a new language built specifically for OpenSearch Dashboards.
+94	Session ID
+95	Shorten fields
+96	Options
+97	{optionsLink} for the OpenSearch sort parameter
+98	Set this property to false to prevent the filter editor from suggesting values for fields.
+99	Filter editor suggest values
+100	Last 30 minutes
+101	Last 24 hours
+102	The list of ranges to show in the Quick section of the time filter. This should be an array of objects, 
+103	Last 7 days
+104	Last 90 days
+105	Last 1 hour
+106	Last 30 days
+107	Last 1 year
+108	accepted formats
+109	Time filter quick ranges
+110	The timefilter's default refresh interval. The "value" needs to be specified in milliseconds.
+111	Time filter refresh interval
+112	Last 15 minutes
+113	The timefilter selection to use when OpenSearch Dashboards is started without one
+114	Time filter defaults
+115	This week
+116	{gte} {from} and {lt} {to}
+117	Default Group
+118	 - Opens in Log Explorer
+119	View all available data
+120	Boolean
+121	Bytes
+122	Color
+123	Date
+124	Date nanos
+125	Weeks
+126	Days
+127	Milliseconds
+128	Minutes
+129	Hours
+130	Years
+131	Microseconds
+132	Nanoseconds
+133	Seconds
+134	Months
+135	Human Readable
+136	minus
+137	Weeks
+138	Days
+139	Seconds
+140	Hours
+141	Years
+142	Minutes
+143	Months
+144	Years
+145	Milliseconds
+146	Duration
+147	IP address
+148	Number
+149	Percentage
+150	Relative date
+151	Static lookup
+152	String
+153	URL Param Decode
+154	Upper Case
+155	- None -
+156	Base64 Decode
+157	Short Dots
+158	Title Case
+159	URL Param Decode
+160	Truncated string
+161	Url
+162	Audio
+163	Audio
+164	Link
+165	Loads an index pattern
+166	index pattern id to load
+167	Run AggConfig aggregation
+168	This request queries OpenSearch to fetch the data for the visualization.
+169	Data
+170	Add an alert vis layer
+171	Add an anomaly vis layer
+172	Sample query for PPL
+173	Sample query for SQL
+174	Sample query for PPL
+175	Sample query for SQL
+176	Query language changed to {supportedLanguage}.
+177	Language Changed
+178	Edit script
+179	Error executing Painless script: '{script}'.
+180	Invalid calendar interval: {interval}, value must be 1
+181	Invalid interval format: {interval}
+182	Buckets
+183	None
+184	None
+185	{fieldName} ranges
+186	Represents a custom label for this aggregation
+187	Specifies whether to use drop_partials for this aggregation
+188	Schema to use for this aggregation
+189	With extended_bounds setting, you now can "force" the histogram aggregation to start building buckets on a specific min value and also keep on building buckets up to a max value 

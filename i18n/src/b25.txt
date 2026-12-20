@@ -1,0 +1,74 @@
+1	Create a workspace to get started.
+2	Contact your administrator to create a workspace or to be added to an existing one.
+3	Recently updated
+4	Recently viewed
+5	Manage workspaces
+6	View all
+7	Actions
+8	Data sources
+9	Description
+10	Last updated
+11	Name
+12	Description
+13	Organize collaborative projects with use-case-specific workspaces.
+14	{selectedCount, plural, one {Delete # workspace} other {Delete # workspaces}}
+15	Maximum number of workspaces ({length}) reached
+16	Manage
+17	Manage
+18	Workspaces
+19	Search workspace name
+20	Overview
+21	Overview
+22	Workspace
+23	Hide Get started with {useCaseName}
+24	Show Get started with {useCaseName}
+25	Page settings
+26	Overview
+27	Invalid workspace permission
+28	Viewed {timeLabel}
+29	Not visited recently
+30	Create a workspace to get start
+31	Contact your administrator to create a workspace or to be added to an existing one
+32	No workspace available
+33	You can assign workspace administrators once the workspace is created.
+34	You can assign workspace administrators once the workspace is created.
+35	Anyone can edit
+36	You can add collaborators who can edit workspace and assign workspace administrators once the workspace is created.
+37	You can add collaborators who can edit workspace and assign workspace administrators once the workspace is created.
+38	Anyone can view
+39	You can add collaborators who can view or edit workspace and assign workspace administrators once the workspace is created.
+40	You can add collaborators who can view or edit workspace and assign workspace administrators once the workspace is created.
+41	Only collaborators can access the workspace.
+42	Can not find target saved objects.
+43	Invalid permission, please contact OSD admin
+44	Failed to set workspace {name} as default workspace.
+45	Default workspace been set to {name}
+46	Collaborators
+47	Create a workspace
+48	Workspace Detail
+49	Workspace details
+50	Workspace Initial
+51	Workspaces
+52	Dismiss get started section on analytics overview page
+53	Dismiss get started section on essential overview page
+54	Failed to update workspace
+55	Update workspace successfully
+56	Enhance your security posture with advanced analytics
+57	Get start with just the basics
+58	Essentials
+59	Gain visibility into your application and infrastructure
+60	Observability
+61	Discover and query your data with ease
+62	Search
+63	Security Analytics
+64	By changing the last administrator to a lesser access, only application administrators will be able to manage this workspace
+65	By removing the last administrator, only application administrators will be able to manage this workspace
+66	Create a workspace
+67	Add collaborators
+68	Currently you’re the only user who has access to the workspace as an owner. Share this workspace by adding collaborators.
+69	Your workspace doesn’t have any collaborators.
+70	Create workspace
+71	Organize collaborative projects in use-case-specific workspaces.
+72	There are no workspace to display. Create workspace to get started.
+73	No workspace available
+74	Workspaces

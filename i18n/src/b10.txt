@@ -1,0 +1,147 @@
+1	Set default notifications on index operation statuses.
+2	Configure and manage indexes.
+3	Reduce data granularity by rolling up old data into summarized indexes.
+4	Simplify time-series data management.
+5	Create  summarized views of your data organized by specific fields.
+6	Back up and restore your cluster's indexes and state. Setup a policy to automate snapshot creation and deletion.
+7	Configure remote storage for snapshots.
+8	Define components for your index templates.
+9	Back up your indexes.
+10	Manage your indexes with state polices, templates and aliases. You can also roll up or transform your indexes.
+11	Cancel
+12	Create field
+13	Delete
+14	Save field
+15	Alias
+16	Actions
+17	Add color
+18	Background color
+19	Delete color format
+20	Delete color format
+21	Example
+22	Pattern (regular expression)
+23	Range (min:max)
+24	Text color
+25	Create scripted field
+26	Beta
+27	An index pattern can match a single source, for example, {single}, or {multiple} data sources, {star}.
+28	Read documentation
+29	Check for new data
+30	Some indices may be hidden. Try to {link} anyway.
+31	create an index pattern
+32	Think you already have data?
+33	Want to learn more?
+34	Ready to try OpenSearch Dashboards? First, you need data.
+35	Read documentation
+36	Include system and hidden indices
+37	Failed to load remote clusters
+38	Failed to load indices
+39	Checking for OpenSearch data
+40	Data Source
+41	Data source name
+42	Use an asterisk ({asterisk}) to match multiple indices.
+43	Spaces and the characters {characterList} are not allowed.
+44	Index pattern name
+45	index-name-*
+46	A {indexPatternName} cannot contain spaces or the characters: {characterList}
+47	Looking for matching indices…
+48	Next step
+49	Rows per page: {perPage}
+50	Your index pattern can match {sourceCount, plural, one {your # source} other {any of your # sources} }.
+51	No OpenSearch indices match your pattern.
+52	No OpenSearch indices match your pattern. To view the matching system indices, toggle the switch above.
+53	{indicesLength, plural, one {# index} other {# indices} }
+54	The index pattern you've entered doesn't match any indices. You can match {indicesLength, plural, one {your} other {any of your} } {strongIndices}, below.
+55	Your index pattern doesn't match any indices, but you have {strongIndices} which {matchedIndicesLength, plural, one {looks} other {look} } similar.
+56	{matchedIndicesLength, plural, one {index} other {# indices} }
+57	Your index pattern matches {sourceCount} {sourceCount, plural, one {source} other {sources} }.
+58	There's already an index pattern called {query}
+59	Unable to find existing data sources
+60	Search data sources
+61	Search data sources
+62	Use external data source connection
+63	Use default data source
+64	Step {currentStepNumber} of {totalStepNumber}: Configure data source
+65	Pick a data source within which to configure index patterns.
+66	Step {currentStepNumber} of {totalStepNumber}: Define an index pattern
+67	Back
+68	Back
+69	Create index pattern
+70	Creating index pattern…
+71	Error
+72	Loading…
+73	The indices which match this index pattern don't contain any time fields.
+74	Time field
+75	I don't want to use the time filter
+76	The indices which match this index pattern don't contain any time fields.
+77	Hide advanced settings
+78	Custom index pattern ID
+79	OpenSearch Dashboards will provide a unique identifier for each index pattern. If you do not want to use this unique ID, enter a custom one.
+80	custom-index-pattern-id
+81	Show advanced settings
+82	Custom index pattern ID already exists.
+83	Refresh
+84	Select a primary time field for use with the global time filter.
+85	Step {currentStepNumber} of {totalStepNumber}: Configure settings
+86	Specify settings for your {indexPattern} {indexPatternName}.
+87	Create {indexPatternName}
+88	Index
+89	Documentation
+90	Moment.js format pattern (Default: {defaultPattern})
+91	An error occurred while trying to use this format configuration: {message}
+92	- Default -
+93	Format (Default: {defaultFormat})
+94	Cancel
+95	Delete
+96	Deleted '{fieldName}'
+97	Saved '{fieldName}'
+98	Delete field '{fieldName}'
+99	You can't recover a deleted field.{separator}Are you sure you want to do this?
+100	Scripting disabled
+101	All inline scripting has been disabled in OpenSearch. You must enable inline scripting for at least one language in order to use scripted fields in OpenSearch Dashboards.
+102	Decimal places
+103	Input format
+104	Output format
+105	Show suffix
+106	Decimal places must be between 0 and 20
+107	Edit {fieldName}
+108	Perform full aggregations against any data
+109	Perform full aggregations against any data
+110	index pattern
+111	Delete index pattern?
+112	Delete index pattern?
+113	Index pattern details
+114	All languages
+115	All field types
+116	Search
+117	Search
+118	Search fields
+119	Additional field information
+120	These fields can be used in visualization aggregations
+121	These fields can be used in visualization aggregations
+122	Edit
+123	Edit
+124	Fields that are excluded from _source when it is fetched
+125	Fields that are excluded from _source when it is fetched
+126	Searchable
+127	Is aggregatable
+128	Is excluded
+129	Is searchable
+130	Multiple type field
+131	The type of this field changes across indices. It is unavailable for many analysis functions.
+132	Name
+133	This field represents the time that events occurred.
+134	This field represents the time that events occurred.
+135	These fields can be used in the filter bar
+136	These fields can be used in the filter bar
+137	Format
+138	Default
+139	This action resets the popularity counter of each field.
+140	{conflictFieldsLength, plural, one {A field is} other {# fields are}} defined as several types (string, integer, etc) across the indices that match this pattern. You may still be able to use these conflict fields in parts of OpenSearch Dashboards, but they will be unavailable for functions that require OpenSearch Dashboards to know their type. Correcting this issue will require reindexing your data.
+141	Refresh field list.
+142	Refresh
+143	Refresh field list
+144	Delete
+145	This action resets the popularity counter of each field.
+146	Remove index pattern.
+147	Remove index pattern.

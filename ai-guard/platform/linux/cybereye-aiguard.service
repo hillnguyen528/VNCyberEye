@@ -1,0 +1,25 @@
+# CyberEye-aiguard — systemd unit (Ubuntu 22.04/24.04, Debian, RHEL)
+[Unit]
+Description=CyberEye-aiguard
+After=network-online.target wazuh-agent.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/opt/vncybereye/aiguard/cybereye-aiguard run
+Restart=always
+RestartSec=10
+# Cần root để đọc /proc của mọi người dùng và kết thúc tiến trình; vẫn khoá bớt phần còn lại.
+ProtectSystem=strict
+ReadWritePaths=/var/log/vncybereye-aiguard
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+LockPersonality=yes
+MemoryMax=200M
+CPUQuota=20%
+
+[Install]
+WantedBy=multi-user.target

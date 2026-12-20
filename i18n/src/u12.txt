@@ -1,0 +1,146 @@
+1	Workspace privacy is the default access level configured for all. Collaborators will have permissions based on their individual level access and user group participation. Workspace permissions are resolved by the least restrictive option.\n\nFor example, if workspace privacy is set to "Anyone can edit", any collaborator with "Read only" permission will also be able to edit the workspace assets as if their permission is "Read and write", since "Anyone can edit" is the least restrictive permission.\n\nSimilarly, if a workspace collaborator is added with individual permissions, but they belong to a group with less restrictive access, the least restrictive access permission will take precedence.\n\nFor example, if "userA' is added as a collaborator with "read and write" permissions, but they belong to "userGroupB", which has "Admin" permissions, the permissions granted to "userGroupB" will take precedence.
+2	Workspaces
+3	Worldbank API path. This is usually everything after the domain, before the querystring. E.g.: {apiPathExample}.
+4	Worldbank country identifier. Usually the country's 2 letter code
+5	Worldbank request succeeded, but there was no data for {code}
+6	Write a query, add some filters, or simply hit Refresh to retrieve results for the current query.
+7	X-axis
+8	X-axis lines can't show for histograms.
+9	Y-axes
+10	Y-axis
+11	Y-axis lines
+12	Year to date
+13	Yes
+14	You are not in any workspace yet.
+15	You are now previewing the newest OpenSearch Dashboards theme with improved light and dark modes. You or your administrator can change to the previous theme by visiting {advancedSettingsLink}.
+16	You can add collaborators who can edit workspace and assign workspace administrators once the workspace is created.
+17	You can add collaborators who can view or edit workspace and assign workspace administrators once the workspace is created.
+18	You can assign workspace administrators once the workspace is created.
+19	You can create different visualizations based on your data.
+20	You can only choose use cases with more features than the current use case.
+21	You can share this URL with people to let them load the most recent saved version of this {objectType}.
+22	You can use scripted fields in visualizations and display them in your documents. However, you cannot search scripted fields.
+23	You can't recover a deleted field.{separator}Are you sure you want to do this?
+24	You can't recover deleted {entityNamePlural}.
+25	You cannot call migrate on a non-deprecated generator.
+26	You have data in OpenSearch.
+27	You have no accelerations
+28	You have no permission to perform this operation
+29	You have {totalItems} {entityNamePlural}, but your {listingLimitText} setting prevents the table below from displaying more than {listingLimitValue}. You can change this setting under {advancedSettingsLink}.
+30	You must provide a valid visualization type
+31	You must provide either an indexPattern or a savedSearchId
+32	You need at least 2 points to use double exponential smoothing
+33	You've reached the maximum number of zoom levels. To zoom all the way in, you can configure your own map server. Please go to { wms } for more information.
+34	Your center location for managing the OpenSearch Stack.
+35	Your file is downloading in the background
+36	Your file is downloading in the background. 
+37	Your index pattern can match {sourceCount, plural, one {your # source} other {any of your # sources} }.
+38	Your index pattern doesn't match any indices, but you have {strongIndices} which {matchedIndicesLength, plural, one {looks} other {look} } similar.
+39	Your index pattern matches {sourceCount} {sourceCount, plural, one {source} other {sources} }.
+40	Your query attempted to fetch too much data. Reducing the time range or changing the interval used usually fixes the issue.
+41	Your query has timed out. Contact your system administrator to review your index strategy or increase the run time.
+42	Your specification requires a {schemaParam} field with a valid URL for\nVega (see {vegaSchemaUrl}) or\nVega-Lite (see {vegaLiteSchemaUrl}).\nThe URL is an identifier only. OpenSearch Dashboards and your browser will never access this URL.
+43	Your workspace doesn’t have any collaborators.
+44	[Flights] Airline Carrier
+45	[Flights] Airport Connections (Hover Over Airport)
+46	[Flights] Average Ticket Price
+47	[Flights] Controls
+48	[Flights] Delay Buckets
+49	[Flights] Delay Type
+50	[Flights] Delays & Cancellations
+51	[Flights] Departures Count Map
+52	[Flights] Destination Weather
+53	[Flights] Flight Cancellations
+54	[Flights] Flight Count and Average Ticket Price
+55	[Flights] Flight Delays
+56	[Flights] Flight Log
+57	[Flights] Flights Status on Maps Destination Location
+58	[Flights] Global Flight Dashboard
+59	[Flights] Markdown Instructions
+60	[Flights] Origin Country vs. Destination Country
+61	[Flights] Total Flight Cancellations
+62	[Flights] Total Flight Delays
+63	[Flights] Total Flights
+64	[Logs] File Type Scatter Plot
+65	[Logs] Goals
+66	[Logs] Heatmap
+67	[Logs] Host, Visits and Bytes Table
+68	[Logs] Input Controls
+69	[Logs] Markdown Instructions
+70	[Logs] Response Codes Over Time + Annotations
+71	[Logs] Source and Destination Sankey Chart
+72	[Logs] Unique Visitors vs. Average Bytes
+73	[Logs] Visitors Map
+74	[Logs] Visitors by OS
+75	[Logs] Web Traffic
+76	[No Title]
+77	[eCommerce] Average Sales Price
+78	[eCommerce] Average Sold Quantity
+79	[eCommerce] Controls
+80	[eCommerce] Markdown
+81	[eCommerce] Orders
+82	[eCommerce] Promotion Tracking
+83	[eCommerce] Revenue Dashboard
+84	[eCommerce] Sales Count Map
+85	[eCommerce] Sales by Category
+86	[eCommerce] Sales by Gender
+87	[eCommerce] Sold Products per Day
+88	[eCommerce] Top Selling Products
+89	[eCommerce] Total Revenue
+90	[experimental] Pull data from graphite. Configure your graphite server in OpenSearch Dashboards's Advanced Settings
+91	actions
+92	and {secondaryName} to
+93	auto
+94	background
+95	bucket
+96	bucket dimension configuration
+97	color not provided
+98	comparison operator to use for comparison, valid operators are eq (equal), 
+99	copied
+100	create a new index pattern
+101	create an index pattern
+102	cumulative sum
+103	custom cron expression
+104	custom-index-pattern-id
+105	data
+106	dataSourceEmptyMenuHeaderLink
+107	dataSourceErrorMenuHeaderLink
+108	default value in case theming info is not available.
+109	derivative
+110	disable legend
+111	disable usage data here.
+112	doc['some_field'].value
+113	eg. {templateExample}
+114	eg.{rowTemplateExample}
+115	eg.{templateExample}
+116	enable usage data here.
+117	equal
+118	error when getting report definition details: {error}
+119	every
+120	experimental
+121	field
+122	frequency
+123	greater than
+124	greater than equal
+125	hours
+126	https://connectionurl.com
+127	if metric is
+128	index pattern
+129	index-name-*
+130	left or right
+131	less than
+132	less than equal
+133	loading…
+134	map
+135	maps
+136	metric
+137	metric dimension configuration
+138	moment.js format pattern. Default: {defaultTimeFormat}
+139	monotonically increasing numbers
+140	months
+141	moving avg
+142	must be a number or a seriesList
+143	must be between {min} and {max}
+144	native Java APIs
+145	on the
+146	optional

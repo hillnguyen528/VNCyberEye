@@ -1,0 +1,171 @@
+1	The time it took to process the query. 
+2	Query time
+3	The time it took to process the query. 
+4	The time of the request from the browser to OpenSearch and back. 
+5	Request time
+6	The time of the request from the browser to OpenSearch and back. 
+7	Your query has timed out. Contact your system administrator to review your index strategy or increase the run time.
+8	Unable to load saved query {savedQueryId}
+9	An error occured while saving your query{errorMessage}
+10	Selected language {currentLanguage} is not supported. Defaulting to {defaultLanguage}.
+11	Unsupported Language Selected
+12	The view you are trying to access does not exist. Please check the URL and try again.
+13	View not found
+14	Failed to get data set: 
+15	Local cluster
+16	Amazon OpenSearch Service
+17	Amazon OpenSearch Serverless
+18	You have no permission to perform this operation
+19	Create Acceleration
+20	Accelerate query performing through OpenSearch Indexing
+21	You have no accelerations
+22	Accelerate this object
+23	Accelerate
+24	Query in Discover
+25	Query in Discover
+26	Associations
+27	Actions
+28	Name
+29	Type
+30	Manage objects associated with this data sources.
+31	Associated objects
+32	Connect to Prometheus with OpenSearch and OpenSearch Dashboards. 
+33	Connect to Amazon S3 via AWS Glue Data Catalog. 
+34	Authentication Method
+35	Connection Details
+36	Access Key
+37	AWS access key
+38	Enter the authentication details to access the endpoint.
+39	Enter the authentication details to access the endpoint. If no authentication is required, select {buttonLabel}.
+40	Cancel
+41	Connect to OpenSearch Cluster
+42	Creation of the Data Source failed with some errors.
+43	Create a new data source connection to help you retrieve data from an external OpenSearch compatible source.
+44	Description {optionalLabel}
+45	Description of the data source
+46	https://connectionurl.com
+47	Endpoint URL
+48	Unable to fetch some resources.
+49	optional
+50	Password
+51	Password to connect to data source
+52	Region
+53	AWS Region, e.g. us-west-2
+54	Secret Key
+55	AWS secret key
+56	Service Name
+57	Test connection
+58	Failed Connecting to the endpoint using the provided authentication method.
+59	Connecting to the endpoint using the provided authentication method was successful.
+60	Title
+61	Title
+62	Username
+63	Username to connect to data source
+64	Create data source connection
+65	Select a data source type to get started.
+66	Create Data Source
+67	AWS SigV4
+68	No authentication
+69	Username & Password
+70	Data Source Connection
+71	Add a compatible data source.
+72	Connect your data sources to get started.
+73	No compatible data sources are available.
+74	No data sources connected yet.
+75	dataSourceEmptyMenuHeaderLink
+76	dataSourceErrorMenuHeaderLink
+77	Refresh the page
+78	Failed to fetch data sources
+79	Create data source connection
+80	Create direct query connection
+81	Error occurred while deleting selected records for Data sources. Please try it again
+82	Error occurred while fetching the records for Data sources.
+83	Manage data sources
+84	Select a data source
+85	Data source
+86	Connect Amazon S3
+87	Create data source
+88	Connect OpenSearch Cluster
+89	Connect Prometheus
+90	Data sources
+91	Cancel
+92	Data source
+93	Data Sources
+94	Delete
+95	Any objects created using data from these sources, including Index Patterns, Visualizations, and Observability Panels, will be impacted.
+96	This action will delete the selected data source connections
+97	{selectionSize, plural, one {Delete # connection} other {Delete # connections}}
+98	This action cannot be undone.
+99	Manage direct query data source connections.
+100	Description
+101	Create and manage data source connections.
+102	{selectionSize, plural, one {Remove # association} other {Remove # associations}}
+103	Learn more
+104	Manage direct query data source connections.
+105	Create and manage data source connections.
+106	Delete data source connection(s)
+107	No Data Source Connections have been created yet.
+108	Related connections
+109	{selectionSize, plural, one {Remove # association} other {Remove # associations}}
+110	Remove association
+111	Remove association
+112	Set as default
+113	Data Sources
+114	Type
+115	Type
+116	View associated data sources for {name}.
+117	Create and manage data source connections.
+118	Cancel
+119	Data source
+120	Delete
+121	Any objects created using data from these sources, including Index Patterns, Visualizations, and Observability Panels, will be impacted.
+122	An error occurred while attempting to delete the selected data sources. Please try it again
+123	This action will delete the selected data source connections
+124	{selectionSize, plural, one {Delete # connection} other {Delete # connections}}
+125	This action cannot be undone.
+126	Related connections
+127	Could not fetch OpenSearch and Direct Query Connections
+128	Could not fetch data sources
+129	Delete data source connection(s)
+130	Related connections
+131	No default data source has been set. Please select a new default data source.
+132	Type
+133	Type
+134	Authentication Method
+135	Authentication
+136	Cancel
+137	Cancel changes
+138	Confirm Updated password
+139	Confirm Updated password
+140	Connection Details
+141	Credential
+142	Data Source not found!
+143	Delete
+144	Any objects created using data from these sources, including Index Patterns, Visualizations, and Observability Panels, will be impacted.
+145	Unable to delete the Data Source due to some errors. Please try it again.
+146	Delete this Data Source
+147	Delete data source connection
+148	This action cannot be undone.
+149	Description {optionalLabel}
+150	Description of the data source
+151	Updating the Data Source failed with some errors.
+152	Endpoint
+153	Endpoint URL
+154	Unable to find the Data Source.
+155	Updated access key
+156	Updated access key
+157	Updated password
+158	Updated password
+159	Updated secret key
+160	Updated secret key
+161	This connection information is used for reference in tables and when adding to a data source connection
+162	Object Details
+163	Password
+164	Passwords do not match
+165	Password to connect to data source
+166	Region
+167	Save changes
+168	Service Name
+169	Set as a default Data Source.
+170	Unable to find a default datasource. Please set a new default datasource.
+171	Failed Connecting to the endpoint using the provided authentication method.

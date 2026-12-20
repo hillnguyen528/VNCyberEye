@@ -1,0 +1,146 @@
+1	Quyền riêng tư workspace là mức truy cập mặc định cấu hình cho mọi người. Cộng tác viên có quyền theo mức truy cập riêng và nhóm người dùng họ tham gia. Quyền workspace được xác định theo tùy chọn ít hạn chế nhất.\n\nVí dụ, nếu quyền riêng tư đặt là "Ai cũng sửa được", cộng tác viên có quyền "Chỉ đọc" cũng sửa được tài nguyên workspace như có quyền "Đọc và ghi", vì "Ai cũng sửa được" là quyền ít hạn chế nhất.\n\nTương tự, nếu cộng tác viên được thêm với quyền riêng nhưng thuộc một nhóm có quyền ít hạn chế hơn, quyền ít hạn chế nhất sẽ được ưu tiên.\n\nVí dụ, nếu "userA" được thêm với quyền "đọc và ghi" nhưng thuộc "userGroupB" có quyền "Quản trị", quyền của "userGroupB" sẽ được ưu tiên.
+2	Workspace
+3	Đường dẫn API Worldbank. Thường là mọi thứ sau tên miền và trước querystring. Ví dụ: {apiPathExample}.
+4	Mã quốc gia Worldbank. Thường là mã 2 chữ cái của quốc gia
+5	Request Worldbank thành công nhưng không có dữ liệu cho {code}
+6	Viết truy vấn, thêm bộ lọc, hoặc chỉ cần bấm Làm mới để lấy kết quả cho truy vấn hiện tại.
+7	Trục X
+8	Không hiện được đường trục X cho histogram.
+9	Các trục Y
+10	Trục Y
+11	Đường trục Y
+12	Từ đầu năm đến nay
+13	Có
+14	Bạn chưa thuộc workspace nào.
+15	Bạn đang xem trước giao diện mới nhất của OpenSearch Dashboards với chế độ sáng và tối cải tiến. Bạn hoặc quản trị viên có thể đổi về giao diện cũ tại {advancedSettingsLink}.
+16	Sau khi tạo workspace, bạn có thể thêm cộng tác viên được sửa workspace và chỉ định quản trị viên workspace.
+17	Sau khi tạo workspace, bạn có thể thêm cộng tác viên được xem hoặc sửa workspace và chỉ định quản trị viên workspace.
+18	Sau khi tạo workspace, bạn có thể chỉ định quản trị viên workspace.
+19	Bạn có thể tạo nhiều loại biểu đồ khác nhau dựa trên dữ liệu.
+20	Bạn chỉ chọn được mục đích sử dụng có nhiều tính năng hơn mục đích hiện tại.
+21	Bạn có thể chia sẻ URL này để người khác mở phiên bản đã lưu mới nhất của {objectType}.
+22	Bạn có thể dùng trường scripted trong biểu đồ và hiển thị chúng trong tài liệu. Tuy nhiên không tìm kiếm được trên trường scripted.
+23	Không thể khôi phục trường đã xóa.{separator}Bạn có chắc muốn làm vậy?
+24	Không thể khôi phục {entityNamePlural} đã xóa.
+25	Không thể gọi migrate trên bộ sinh chưa bị đánh dấu ngừng hỗ trợ.
+26	Bạn đã có dữ liệu trong OpenSearch.
+27	Bạn chưa có tăng tốc nào
+28	Bạn không có quyền thực hiện thao tác này
+29	Bạn có {totalItems} {entityNamePlural}, nhưng thiết lập {listingLimitText} khiến bảng dưới chỉ hiện tối đa {listingLimitValue}. Có thể đổi thiết lập này trong {advancedSettingsLink}.
+30	Bạn phải cung cấp kiểu biểu đồ hợp lệ
+31	Bạn phải cung cấp indexPattern hoặc savedSearchId
+32	Cần ít nhất 2 điểm để dùng làm mượt hàm mũ kép
+33	Bạn đã đạt mức phóng tối đa. Để phóng to hết cỡ, có thể cấu hình máy chủ bản đồ riêng. Xem { wms } để biết thêm.
+34	Trung tâm quản lý OpenSearch Stack của bạn.
+35	Tệp đang được tải về ở chế độ nền
+36	Tệp đang được tải về ở chế độ nền.
+37	Index pattern của bạn có thể khớp {sourceCount, plural, one {# nguồn} other {một trong # nguồn} }.
+38	Index pattern của bạn không khớp index nào, nhưng có {strongIndices} {matchedIndicesLength, plural, one {trông} other {trông} } tương tự.
+39	Index pattern của bạn khớp {sourceCount} {sourceCount, plural, one {nguồn} other {nguồn} }.
+40	Truy vấn đã cố lấy quá nhiều dữ liệu. Giảm khoảng thời gian hoặc đổi khoảng gộp thường sẽ khắc phục được.
+41	Truy vấn bị quá thời gian. Hãy liên hệ quản trị viên hệ thống để xem lại chiến lược index hoặc tăng thời gian chạy.
+42	Đặc tả của bạn cần trường {schemaParam} với URL hợp lệ cho\nVega (xem {vegaSchemaUrl}) hoặc\nVega-Lite (xem {vegaLiteSchemaUrl}).\nURL chỉ là định danh. OpenSearch Dashboards và trình duyệt sẽ không bao giờ truy cập URL này.
+43	Workspace của bạn chưa có cộng tác viên nào.
+44	[Chuyến bay] Hãng hàng không
+45	[Chuyến bay] Kết nối sân bay (rê chuột lên sân bay)
+46	[Chuyến bay] Giá vé trung bình
+47	[Chuyến bay] Điều khiển
+48	[Chuyến bay] Nhóm độ trễ
+49	[Chuyến bay] Loại trễ
+50	[Chuyến bay] Trễ và hủy chuyến
+51	[Chuyến bay] Bản đồ số chuyến khởi hành
+52	[Chuyến bay] Thời tiết nơi đến
+53	[Chuyến bay] Chuyến bị hủy
+54	[Chuyến bay] Số chuyến và giá vé trung bình
+55	[Chuyến bay] Chuyến bị trễ
+56	[Chuyến bay] Nhật ký chuyến bay
+57	[Chuyến bay] Trạng thái chuyến trên bản đồ nơi đến
+58	[Chuyến bay] Dashboard chuyến bay toàn cầu
+59	[Chuyến bay] Hướng dẫn Markdown
+60	[Chuyến bay] Quốc gia đi và quốc gia đến
+61	[Chuyến bay] Tổng số chuyến bị hủy
+62	[Chuyến bay] Tổng số chuyến bị trễ
+63	[Chuyến bay] Tổng số chuyến
+64	[Log] Biểu đồ phân tán theo loại tệp
+65	[Log] Mục tiêu
+66	[Log] Bản đồ nhiệt
+67	[Log] Bảng host, lượt truy cập và byte
+68	[Log] Điều khiển nhập liệu
+69	[Log] Hướng dẫn Markdown
+70	[Log] Mã phản hồi theo thời gian + chú thích
+71	[Log] Biểu đồ Sankey nguồn và đích
+72	[Log] Khách duy nhất và byte trung bình
+73	[Log] Bản đồ khách truy cập
+74	[Log] Khách truy cập theo hệ điều hành
+75	[Log] Lưu lượng web
+76	[Không có tiêu đề]
+77	[Thương mại điện tử] Giá bán trung bình
+78	[Thương mại điện tử] Số lượng bán trung bình
+79	[Thương mại điện tử] Điều khiển
+80	[Thương mại điện tử] Markdown
+81	[Thương mại điện tử] Đơn hàng
+82	[Thương mại điện tử] Theo dõi khuyến mãi
+83	[Thương mại điện tử] Dashboard doanh thu
+84	[Thương mại điện tử] Bản đồ số đơn bán
+85	[Thương mại điện tử] Doanh số theo danh mục
+86	[Thương mại điện tử] Doanh số theo giới tính
+87	[Thương mại điện tử] Sản phẩm bán mỗi ngày
+88	[Thương mại điện tử] Sản phẩm bán chạy nhất
+89	[Thương mại điện tử] Tổng doanh thu
+90	[thử nghiệm] Lấy dữ liệu từ graphite. Cấu hình máy chủ graphite trong Thiết lập nâng cao của OpenSearch Dashboards
+91	hành động
+92	và {secondaryName} thành
+93	tự động
+94	nền
+95	nhóm
+96	cấu hình chiều nhóm
+97	chưa cung cấp màu
+98	toán tử dùng để so sánh, các toán tử hợp lệ: eq (bằng), ne (khác), lt (nhỏ hơn), lte (nhỏ hơn hoặc bằng), gt (lớn hơn), gte (lớn hơn hoặc bằng)
+99	đã sao chép
+100	tạo index pattern mới
+101	tạo index pattern
+102	tổng tích lũy
+103	biểu thức cron tùy chỉnh
+104	custom-index-pattern-id
+105	dữ liệu
+106	dataSourceEmptyMenuHeaderLink
+107	dataSourceErrorMenuHeaderLink
+108	giá trị mặc định khi không có thông tin giao diện.
+109	đạo hàm
+110	tắt chú giải
+111	tắt dữ liệu sử dụng tại đây.
+112	doc['some_field'].value
+113	ví dụ {templateExample}
+114	ví dụ {rowTemplateExample}
+115	ví dụ {templateExample}
+116	bật dữ liệu sử dụng tại đây.
+117	bằng
+118	lỗi khi lấy chi tiết định nghĩa báo cáo: {error}
+119	mỗi
+120	thử nghiệm
+121	trường
+122	tần suất
+123	lớn hơn
+124	lớn hơn hoặc bằng
+125	giờ
+126	https://connectionurl.com
+127	nếu số liệu
+128	index pattern
+129	index-name-*
+130	trái hoặc phải
+131	nhỏ hơn
+132	nhỏ hơn hoặc bằng
+133	đang tải…
+134	bản đồ
+135	bản đồ
+136	số liệu
+137	cấu hình chiều số liệu
+138	mẫu định dạng moment.js. Mặc định: {defaultTimeFormat}
+139	số tăng đơn điệu
+140	tháng
+141	TB trượt
+142	phải là số hoặc seriesList
+143	phải nằm trong khoảng {min} đến {max}
+144	API Java gốc
+145	vào ngày
+146	tùy chọn

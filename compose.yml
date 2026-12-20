@@ -1,0 +1,396 @@
+# VNCyberEye — Wazuh 4.14 + Suricata + Zeek (+ môi trường tấn công mô phỏng, tuỳ chọn)
+# Nguồn gốc Wazuh: https://github.com/wazuh/wazuh-docker (single-node, v4.14.11)
+# Cổng mở ra ngoài: chỉ 1514/1515 cho Wazuh agent (AGENT_BIND). Dashboard đi qua Traefik (mạng traefik_proxy).
+# Môi trường mô phỏng (profile "mo-phong"): chỉ chạy khi COMPOSE_PROFILES=mo-phong (setup.sh --mo-phong).
+name: vncybereye
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+services:
+  # ---------------- SIEM: Wazuh ----------------
+  wazuh.manager:
+    image: wazuh/wazuh-manager:4.14.11
+    hostname: wazuh.manager
+    restart: unless-stopped
+    logging: *logging
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+      nofile: { soft: 655360, hard: 655360 }
+    environment:
+      - INDEXER_URL=https://wazuh.indexer:9200
+      - INDEXER_USERNAME=admin
+      - INDEXER_PASSWORD=${INDEXER_ADMIN_PASSWORD}
+      - FILEBEAT_SSL_VERIFICATION_MODE=full
+      - SSL_CERTIFICATE_AUTHORITIES=/etc/ssl/root-ca.pem
+      - SSL_CERTIFICATE=/etc/ssl/filebeat.pem
+      - SSL_KEY=/etc/ssl/filebeat.key
+      - API_USERNAME=wazuh-wui
+      - API_PASSWORD=${API_PASSWORD}
+    volumes:
+      - wazuh_api_configuration:/var/ossec/api/configuration
+      - wazuh_etc:/var/ossec/etc
+      - wazuh_logs:/var/ossec/logs
+      - wazuh_queue:/var/ossec/queue
+      - wazuh_var_multigroups:/var/ossec/var/multigroups
+      - wazuh_integrations:/var/ossec/integrations
+      - wazuh_active_response:/var/ossec/active-response/bin
+      - wazuh_agentless:/var/ossec/agentless
+      - wazuh_wodles:/var/ossec/wodles
+      - filebeat_etc:/etc/filebeat
+      - filebeat_var:/var/lib/filebeat
+      - ./config/wazuh_indexer_ssl_certs/root-ca-manager.pem:/etc/ssl/root-ca.pem
+      - ./config/wazuh_indexer_ssl_certs/wazuh.manager.pem:/etc/ssl/filebeat.pem
+      - ./config/wazuh_indexer_ssl_certs/wazuh.manager-key.pem:/etc/ssl/filebeat.key
+      - ./config/wazuh_cluster/wazuh_manager.conf:/wazuh-config-mount/etc/ossec.conf
+      - ./wazuh/vncybereye_rules.xml:/wazuh-config-mount/etc/rules/vncybereye_rules.xml
+      - ./wazuh/vi_overwrite_rules.xml:/wazuh-config-mount/etc/rules/vi_overwrite_rules.xml
+      - ./ai-guard/wazuh/cybereye_aiguard_rules.xml:/wazuh-config-mount/etc/rules/cybereye_aiguard_rules.xml
+      - ./wazuh/vncybereye_audit_rules.xml:/wazuh-config-mount/etc/rules/vncybereye_audit_rules.xml   # nhật ký hoạt động người dùng dashboard
+      - ./wazuh/vncybereye_packs_rules.xml:/wazuh-config-mount/etc/rules/vncybereye_packs_rules.xml   # gói bảo vệ (trang Bảo vệ hệ thống, vncybereye/packs)
+      - ./wazuh/local_internal_options.conf:/wazuh-config-mount/etc/local_internal_options.conf   # không mất log khi dồn, tương quan đúng
+      - ./logs:/vce-logs:ro
+      - ./wazuh/agent.conf:/wazuh-config-mount/etc/shared/default/agent.conf
+      # mật khẩu đăng ký agent (use_password yes, wazuh/manager_conf.py): setup.sh ghi từ AGENT_ENROLL_PASSWORD trong .env; máy lạ không tự đăng ký được
+      - ./config/authd.pass:/wazuh-config-mount/etc/authd.pass:ro
+      # nhóm máy ai-guard: chính sách AI đã ký do VNCyberEye › Chính sách AI ghi (dashboard chỉ ghi được thư mục này, chỉ khi chữ ký hợp lệ)
+      - ./data/ai-guard-group:/var/ossec/etc/shared/ai-guard
+    ports:   # máy được giám sát kết nối về đây (đăng ký cần mật khẩu, xem AGENT_ENROLL_PASSWORD)
+      - "${AGENT_BIND:-0.0.0.0}:1514:1514"
+      - "${AGENT_BIND:-0.0.0.0}:1515:1515"
+    networks:
+      default:
+      mophong: { ipv4_address: 10.66.0.5 }
+
+  wazuh.indexer:
+    image: wazuh/wazuh-indexer:4.14.11
+    hostname: wazuh.indexer
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      - "OPENSEARCH_JAVA_OPTS=-Xms1g -Xmx1g"
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+      nofile: { soft: 65536, hard: 65536 }
+    volumes:
+      - wazuh-indexer-data:/var/lib/wazuh-indexer
+      - ./config/wazuh_indexer_ssl_certs/root-ca.pem:/usr/share/wazuh-indexer/config/certs/root-ca.pem
+      - ./config/wazuh_indexer_ssl_certs/wazuh.indexer-key.pem:/usr/share/wazuh-indexer/config/certs/wazuh.indexer.key
+      - ./config/wazuh_indexer_ssl_certs/wazuh.indexer.pem:/usr/share/wazuh-indexer/config/certs/wazuh.indexer.pem
+      - ./config/wazuh_indexer_ssl_certs/admin.pem:/usr/share/wazuh-indexer/config/certs/admin.pem
+      - ./config/wazuh_indexer_ssl_certs/admin-key.pem:/usr/share/wazuh-indexer/config/certs/admin-key.pem
+      - ./config/wazuh_indexer/wazuh.indexer.yml:/usr/share/wazuh-indexer/config/opensearch.yml
+      - ./config/wazuh_indexer/internal_users.yml:/usr/share/wazuh-indexer/config/opensearch-security/internal_users.yml
+
+  wazuh.dashboard:
+    image: wazuh/wazuh-dashboard:4.14.11
+    hostname: wazuh.dashboard
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      - INDEXER_USERNAME=admin
+      - INDEXER_PASSWORD=${INDEXER_ADMIN_PASSWORD}
+      - WAZUH_API_URL=https://wazuh.manager
+      - DASHBOARD_USERNAME=kibanaserver
+      - DASHBOARD_PASSWORD=${KIBANASERVER_PASSWORD}
+      - API_USERNAME=wazuh-wui
+      - API_PASSWORD=${API_PASSWORD}
+      # VNCyberEye › Thêm máy: địa chỉ agent dùng để kết nối tới máy chủ; để trống = tên miền đang truy cập
+      - MANAGER_PUBLIC_ADDR=${MANAGER_PUBLIC_ADDR:-}
+      # VNCyberEye › Chính sách AI: khoá CÔNG KHAI Ed25519 (base64, nội dung aiguard-policy.pub) để kiểm chữ ký trước khi áp dụng; trống = chưa nhận chính sách mới
+      - AIGUARD_PUBKEY=${AIGUARD_PUBKEY:-}
+      # VNCyberEye › Thêm máy: mật khẩu đăng ký agent đưa vào lệnh cài — CHỈ quản trị viên thấy
+      - AGENT_ENROLL_PASSWORD=${AGENT_ENROLL_PASSWORD:-}
+    volumes:
+      - ./config/wazuh_indexer_ssl_certs/wazuh.dashboard.pem:/usr/share/wazuh-dashboard/certs/wazuh-dashboard.pem
+      - ./config/wazuh_indexer_ssl_certs/wazuh.dashboard-key.pem:/usr/share/wazuh-dashboard/certs/wazuh-dashboard-key.pem
+      - ./config/wazuh_indexer_ssl_certs/root-ca.pem:/usr/share/wazuh-dashboard/certs/root-ca.pem
+      - ./config/wazuh_dashboard/opensearch_dashboards.yml:/usr/share/wazuh-dashboard/config/opensearch_dashboards.yml
+      - ./config/wazuh_dashboard/wazuh.yml:/usr/share/wazuh-dashboard/data/wazuh/config/wazuh.yml
+      - wazuh-dashboard-config:/usr/share/wazuh-dashboard/data/wazuh/config
+      - wazuh-dashboard-custom:/usr/share/wazuh-dashboard/plugins/wazuh/public/assets/custom
+      # Việt hoá: locale vi-VN (i18n/vi-VN.json, nạp qua .i18nrc.json của plugin wazuhCore)
+      - ./i18n/vi-VN.json:/usr/share/wazuh-dashboard/plugins/wazuhCore/translations/vi-VN.json:ro
+      - ./i18n/i18nrc.json:/usr/share/wazuh-dashboard/plugins/wazuhCore/.i18nrc.json:ro
+      # Việt hoá chuỗi viết cứng trong bundle Wazuh (i18n/src/patch.py tạo ra)
+      - ./i18n/bundles/wazuh:/usr/share/wazuh-dashboard/plugins/wazuh/target/public:ro
+      # VNCyberEye: các trang quản trị tiếng Việt NẰM TRONG Wazuh dashboard (plugin; một nền tảng, một lần đăng nhập)
+      - ./vncybereye:/usr/share/wazuh-dashboard/plugins/vncybereye:ro
+      # nhật ký hoạt động người dùng (plugin ghi, manager đọc qua /vce-logs/vncybereye → quy tắc 1006xx)
+      - ./logs/vncybereye:/var/log/vncybereye
+      - ./ai-guard/policy/aiguard-policy.yml:/usr/share/wazuh-dashboard/data/vncybereye/aiguard-policy.mau.yml:ro   # bản mẫu cho biểu mẫu Chính sách AI khi nhóm chưa có chính sách
+      - ./data/ai-guard-group:/usr/share/wazuh-dashboard/data/vncybereye/ai-guard-group   # chính sách AI (cùng thư mục với nhóm ai-guard của manager)
+      - ./data/agent-packages:/usr/share/wazuh-dashboard/data/vncybereye/agent-packages:ro   # bộ cài agent cho máy không có Internet (wazuh/fetch-agent-packages.sh)
+      - ./i18n/bundles/wazuhCore:/usr/share/wazuh-dashboard/plugins/wazuhCore/target/public:ro
+      - ./i18n/bundles/osd-data:/usr/share/wazuh-dashboard/src/plugins/data/target/public:ro   # thanh lọc trong trang Wazuh (i18n/patch_osd_data.py)
+      # lõi dashboard (i18n/dashboard_core.py): giao diện đăng nhập VNCyberEye + build.number đổi theo bundle để phá cache 1 năm
+      - ./i18n/dashboard-core/package.json:/usr/share/wazuh-dashboard/package.json:ro
+      - ./i18n/dashboard-core/legacy_light_theme.css:/usr/share/wazuh-dashboard/src/core/server/core_app/assets/legacy_light_theme.css:ro
+      # logo VNCyberEye thay Wazuh: màn hình chờ, logo góc trái, icon tab (brand/build_dashboard.py)
+      - ./brand/dashboard/logos:/usr/share/wazuh-dashboard/src/core/server/core_app/assets/logos:ro
+      - ./brand/dashboard/favicons:/usr/share/wazuh-dashboard/src/core/server/core_app/assets/favicons:ro
+      - ./brand/login-bg.svg:/usr/share/wazuh-dashboard/src/core/server/core_app/assets/wazuh_login_bg.svg:ro
+      # trang đăng nhập: nút "Đăng nhập", ô "Tên đăng nhập"/"Mật khẩu", báo lỗi tiếng Việt
+      - ./i18n/bundles/securityDashboards/securityDashboards.chunk.5.js:/usr/share/wazuh-dashboard/plugins/securityDashboards/target/public/securityDashboards.chunk.5.js:ro
+      - ./i18n/bundles/securityDashboards/securityDashboards.chunk.5.js.br:/usr/share/wazuh-dashboard/plugins/securityDashboards/target/public/securityDashboards.chunk.5.js.br:ro
+      - ./i18n/bundles/securityDashboards/securityDashboards.chunk.5.js.gz:/usr/share/wazuh-dashboard/plugins/securityDashboards/target/public/securityDashboards.chunk.5.js.gz:ro
+      # nhãn EUI (Refresh, Add filter, Rows per page…) đã Việt hoá: trang Wazuh nằm ngoài I18nProvider nên cần vá chữ mặc định (i18n/patch_eui.py)
+      - ./i18n/bundles/osd-ui-shared-deps/osd-ui-shared-deps.@elastic.js:/usr/share/wazuh-dashboard/node_modules/@osd/ui-shared-deps/target/osd-ui-shared-deps.@elastic.js:ro
+      - ./i18n/bundles/osd-ui-shared-deps/osd-ui-shared-deps.@elastic.js.br:/usr/share/wazuh-dashboard/node_modules/@osd/ui-shared-deps/target/osd-ui-shared-deps.@elastic.js.br:ro
+      - ./i18n/bundles/osd-ui-shared-deps/osd-ui-shared-deps.@elastic.js.gz:/usr/share/wazuh-dashboard/node_modules/@osd/ui-shared-deps/target/osd-ui-shared-deps.@elastic.js.gz:ro
+    depends_on: [wazuh.indexer, wazuh.manager]
+    networks:
+      default:
+      traefik_proxy:
+        aliases: [vncybereye-dashboard]
+
+  # SSO từ cổng đăng nhập bên ngoài: <tên-miền>/sso?t=... → user <SSO_USER_PREFIX><username> chỉ đọc
+  sso:
+    image: node:22-alpine
+    restart: unless-stopped
+    logging: *logging
+    command: ["node", "/app/server.js"]
+    user: "node"
+    mem_limit: 128m
+    environment:
+      - SSO_SECRET=${SSO_SECRET}
+      - INDEXER_ADMIN_PASSWORD=${INDEXER_ADMIN_PASSWORD}
+      - SSO_USER_PREFIX=${SSO_USER_PREFIX:-sso.}
+      - SSO_BACKEND_ROLE=${SSO_BACKEND_ROLE:-sso_viewer}
+      - SSO_PORTAL_URL=${SSO_PORTAL_URL:-}
+    volumes:
+      - ./sso:/app:ro
+      - ./config/wazuh_indexer_ssl_certs/root-ca.pem:/certs/root-ca.pem:ro
+    depends_on: [wazuh.indexer, wazuh.dashboard]
+    networks:
+      default:
+      traefik_proxy:
+        aliases: [vncybereye-sso]
+
+  # ---------------- Cảm biến mạng (NSM) ----------------
+  suricata:
+    image: jasonish/suricata:7.0
+    restart: unless-stopped
+    logging: *logging
+    network_mode: host
+    cap_add: [NET_ADMIN, NET_RAW, SYS_NICE]
+    entrypoint: ["/bin/sh", "/cfg/entrypoint.sh"]
+    environment:   # giao diện mạng và dải mạng nội bộ cần giám sát (.env)
+      - SENSOR_IFACE=${SENSOR_IFACE:-}
+      - HOME_NET=${HOME_NET:-}
+    volumes:
+      - ./suricata:/cfg:ro
+      - ./logs/suricata:/var/log/suricata
+      - suricata-rules:/var/lib/suricata
+
+  zeek:
+    image: zeek/zeek:lts
+    restart: unless-stopped
+    logging: *logging
+    network_mode: host
+    cap_add: [NET_ADMIN, NET_RAW]
+    working_dir: /logs
+    entrypoint: ["/bin/sh", "/cfg/run.sh"]
+    environment:
+      - SENSOR_IFACE=${SENSOR_IFACE:-}   # giữ sẵn file log cho Wazuh, xem zeek/run.sh
+    volumes:
+      - ./logs/zeek:/logs
+      - ./zeek:/cfg:ro
+
+  # ======================= Môi trường tấn công mô phỏng (profile mo-phong) =======================
+  # Dùng để trình diễn và kiểm tra phát hiện; KHÔNG cần cho vận hành thật. Mạng cô lập 10.66.0.0/24, không ra Internet.
+  # CyberEye-aiguard Gateway mẫu (cấu hình mo-phong/ai-gateway). Gateway thật của đơn vị: ai-guard/gateway/README.md
+  ai-gateway:         # AIGW01: yêu cầu AI của máy mô phỏng đi qua đây; DLP chặn/che dữ liệu mật trước khi ra ngoài
+    profiles: [mo-phong]
+    build: ./ai-guard/agent
+    image: vncybereye/cybereye-aiguard-gateway:1
+    hostname: aigw01
+    restart: unless-stopped
+    logging: *logging
+    mem_limit: 256m
+    read_only: true
+    environment:
+      - SIM_AI_KEY=mophong-upstream-key-khong-phai-khoa-that
+    volumes:
+      - ./mo-phong/ai-gateway/gateway.yml:/etc/cybereye-aiguard-gateway/gateway.yml:ro
+      - ./mo-phong/ai-gateway/tai-lieu-mat:/etc/cybereye-aiguard-gateway/tai-lieu-mat:ro
+      - ./logs/ai-gateway:/logs
+    networks: { mophong: { ipv4_address: 10.66.0.40 } }
+
+  mophong-ai:             # "Dịch vụ AI bên ngoài" giả lập (API kiểu Anthropic/OpenAI), ở vùng "Internet" mô phỏng
+    profiles: [mo-phong]
+    image: node:22-alpine
+    restart: unless-stopped
+    logging: *logging
+    mem_limit: 96m
+    user: "node"
+    command: ["node", "/app/server.js"]
+    volumes: [./mo-phong/ai-mock:/app:ro]
+    networks: { mophong: { ipv4_address: 10.66.0.210 } }
+
+  # ---------------- Máy mô phỏng ----------------
+  # 10.66.0.0/25  = mạng nội bộ công ty (HOME_NET)
+  # 10.66.0.128/25 = "Internet" (kẻ tấn công, máy chủ C2)
+  mophong-web:            # Web server nội bộ WEB01
+    profiles: [mo-phong]
+    image: nginx:1.27-alpine
+    hostname: web01
+    restart: unless-stopped
+    logging: *logging
+    volumes:
+      - ./mo-phong/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./logs/hosts/web01:/var/log/mophong
+      - ./data/web01-html:/usr/share/nginx/html
+    networks: { mophong: { ipv4_address: 10.66.0.10 } }
+
+  mophong-dns:            # DNS nội bộ DNS01 (dnsmasq)
+    profiles: [mo-phong]
+    build: ./mo-phong
+    image: vncybereye/mophong-tools:1
+    hostname: dns01
+    restart: unless-stopped
+    logging: *logging
+    command: ["dnsmasq", "-k", "--conf-file=/mo-phong/dnsmasq.conf"]
+    cap_add: [NET_ADMIN]
+    volumes: [./mo-phong:/mo-phong:ro]
+    networks: { mophong: { ipv4_address: 10.66.0.20 } }
+
+  mophong-ssh:            # Máy chủ SSH nội bộ SRV-SSH01 (mật khẩu yếu), log ra auth.log
+    profiles: [mo-phong]
+    build: { context: ./mo-phong, dockerfile: Dockerfile.ssh }
+    image: vncybereye/mophong-ssh:1
+    hostname: srv-ssh01
+    restart: unless-stopped
+    logging: *logging
+    volumes: [./logs/hosts/srv-ssh01:/var/log/mophong]
+    networks: { mophong: { ipv4_address: 10.66.0.30 } }
+
+  mophong-nhanvien:       # Máy nhân viên KT-PC07: sinh traffic bình thường, bị nhiễm mã độc ở kịch bản C2
+    profiles: [mo-phong]
+    image: vncybereye/mophong-tools:1
+    hostname: kt-pc07
+    restart: unless-stopped
+    logging: *logging
+    command: ["/bin/sh", "/mo-phong/kich-ban/binh-thuong.sh"]
+    volumes: [./mo-phong:/mo-phong:ro]
+    dns: [10.66.0.20]
+    networks: { mophong: { ipv4_address: 10.66.0.50 } }
+
+  mophong-attacker:       # Kẻ tấn công ngoài Internet
+    profiles: [mo-phong]
+    image: vncybereye/mophong-tools:1
+    restart: unless-stopped
+    logging: *logging
+    command: ["sleep", "infinity"]
+    cap_add: [NET_ADMIN, NET_RAW]   # thêm IP nguồn ngẫu nhiên trong 10.66.0.128/25
+    volumes: [./mo-phong:/mo-phong:ro]
+    dns: [10.66.0.20]
+    networks: { mophong: { ipv4_address: 10.66.0.200 } }
+
+  mophong-c2:             # Máy chủ điều khiển (C2) của kẻ tấn công
+    profiles: [mo-phong]
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    logging: *logging
+    volumes: [./mo-phong/nginx-c2.conf:/etc/nginx/conf.d/default.conf:ro]
+    networks: { mophong: { ipv4_address: 10.66.0.201 } }
+
+  # ---------------- Wazuh agent cho các máy mô phỏng (dùng chung network namespace → IP trùng máy) ----------------
+  agent-web01:
+    profiles: [mo-phong]
+    image: wazuh/wazuh-agent:4.14.11
+    restart: unless-stopped
+    logging: *logging
+    network_mode: "service:mophong-web"
+    mem_limit: 256m
+    environment:
+      - WAZUH_MANAGER_SERVER=10.66.0.5
+      - WAZUH_REGISTRATION_SERVER=10.66.0.5
+      - WAZUH_AGENT_NAME=WEB01
+      - WAZUH_AGENT_GROUP=default
+      - WAZUH_REGISTRATION_PASSWORD=${AGENT_ENROLL_PASSWORD:-}
+    # agent_*_etc giữ client.keys: thiếu nó, container tạo lại sẽ xin đăng ký lại, manager từ chối vì trùng tên → máy MẤT GIÁM SÁT tới 1 giờ.
+    # 00-clear-stale-lock: dọn khoá khởi động cũ sau khi container bị dừng ngang (nếu không agent không bao giờ chạy lại)
+    volumes: [./logs/hosts/web01:/mo-phong/logs:ro, ./data/web01-html:/mo-phong/html:ro, agent_web01_etc:/var/ossec/etc, ./mo-phong/agent/00-clear-stale-lock:/etc/cont-init.d/00-clear-stale-lock:ro]
+    depends_on: [mophong-web, wazuh.manager]
+
+  agent-ssh01:
+    profiles: [mo-phong]
+    image: wazuh/wazuh-agent:4.14.11
+    restart: unless-stopped
+    logging: *logging
+    network_mode: "service:mophong-ssh"
+    mem_limit: 256m
+    environment:
+      - WAZUH_MANAGER_SERVER=10.66.0.5
+      - WAZUH_REGISTRATION_SERVER=10.66.0.5
+      - WAZUH_AGENT_NAME=SRV-SSH01
+      - WAZUH_AGENT_GROUP=default
+      - WAZUH_REGISTRATION_PASSWORD=${AGENT_ENROLL_PASSWORD:-}
+    volumes: [./logs/hosts/srv-ssh01:/mo-phong/logs:ro, agent_ssh01_etc:/var/ossec/etc, ./mo-phong/agent/00-clear-stale-lock:/etc/cont-init.d/00-clear-stale-lock:ro]
+    depends_on: [mophong-ssh, wazuh.manager]
+
+  agent-dns01:
+    profiles: [mo-phong]
+    image: wazuh/wazuh-agent:4.14.11
+    restart: unless-stopped
+    logging: *logging
+    network_mode: "service:mophong-dns"
+    mem_limit: 256m
+    environment:
+      - WAZUH_MANAGER_SERVER=10.66.0.5
+      - WAZUH_REGISTRATION_SERVER=10.66.0.5
+      - WAZUH_AGENT_NAME=DNS01
+      - WAZUH_AGENT_GROUP=default
+      - WAZUH_REGISTRATION_PASSWORD=${AGENT_ENROLL_PASSWORD:-}
+    volumes: [agent_dns01_etc:/var/ossec/etc, ./mo-phong/agent/00-clear-stale-lock:/etc/cont-init.d/00-clear-stale-lock:ro]
+    depends_on: [mophong-dns, wazuh.manager]
+
+  agent-ktpc07:
+    profiles: [mo-phong]
+    image: wazuh/wazuh-agent:4.14.11
+    restart: unless-stopped
+    logging: *logging
+    network_mode: "service:mophong-nhanvien"
+    mem_limit: 256m
+    environment:
+      - WAZUH_MANAGER_SERVER=10.66.0.5
+      - WAZUH_REGISTRATION_SERVER=10.66.0.5
+      - WAZUH_AGENT_NAME=KT-PC07
+      - WAZUH_AGENT_GROUP=default
+      - WAZUH_REGISTRATION_PASSWORD=${AGENT_ENROLL_PASSWORD:-}
+    volumes: [agent_ktpc07_etc:/var/ossec/etc, ./mo-phong/agent/00-clear-stale-lock:/etc/cont-init.d/00-clear-stale-lock:ro]
+    depends_on: [mophong-nhanvien, wazuh.manager]
+
+networks:
+  default:
+  traefik_proxy:
+    external: true
+  mophong:
+    internal: true          # cô lập: traffic tấn công không thoát ra Internet
+    driver_opts:
+      com.docker.network.bridge.name: br-mophong
+    ipam:
+      config: [{ subnet: 10.66.0.0/24 }]
+
+volumes:
+  wazuh_api_configuration:
+  wazuh_etc:
+  wazuh_logs:
+  wazuh_queue:
+  wazuh_var_multigroups:
+  wazuh_integrations:
+  wazuh_active_response:
+  wazuh_agentless:
+  wazuh_wodles:
+  filebeat_etc:
+  filebeat_var:
+  wazuh-indexer-data:
+  agent_web01_etc:
+  agent_ssh01_etc:
+  agent_dns01_etc:
+  agent_ktpc07_etc:
+  wazuh-dashboard-config:
+  wazuh-dashboard-custom:
+  suricata-rules:

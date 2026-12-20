@@ -1,0 +1,157 @@
+<!-- Bộ rule tiếng Việt cho VNCyberEye (Suricata + Zeek). ID 100100–100299 -->
+
+<group name="suricata,ids,vncybereye,">
+  <rule id="100101" level="12">
+    <if_sid>86601</if_sid>
+    <field name="alert.severity">^1$</field>
+    <description>Suricata [NGHIÊM TRỌNG]: $(alert.signature) | $(src_ip) → $(dest_ip):$(dest_port)</description>
+  </rule>
+  <rule id="100102" level="8">
+    <if_sid>86601</if_sid>
+    <field name="alert.severity">^2$</field>
+    <description>Suricata [TRUNG BÌNH]: $(alert.signature) | $(src_ip) → $(dest_ip):$(dest_port)</description>
+  </rule>
+  <rule id="100103" level="5">
+    <if_sid>86601</if_sid>
+    <description>Suricata [THẤP]: $(alert.signature) | $(src_ip) → $(dest_ip):$(dest_port)</description>
+  </rule>
+  <rule id="100100" level="12">
+    <if_sid>100101, 100102, 100103</if_sid>
+    <field name="alert.signature" type="pcre2">^\[VCE\]</field>
+    <description>Suricata [VCE]: $(alert.signature) | $(src_ip) → $(dest_ip):$(dest_port)</description>
+    <group>vce_alert,</group>
+  </rule>
+</group>
+
+<group name="zeek,nsm,vncybereye,">
+  <rule id="100200" level="0">
+    <decoded_as>json</decoded_as>
+    <field name="zeek_log">\.+</field>
+    <description>Zeek: sự kiện mạng</description>
+  </rule>
+  <rule id="100201" level="3">
+    <if_sid>100200</if_sid>
+    <field name="zeek_log">^conn$</field>
+    <description>Zeek kết nối: $(id_orig_h) → $(id_resp_h):$(id_resp_p)/$(proto) [$(conn_state)]</description>
+    <group>zeek_conn,</group>
+  </rule>
+  <rule id="100202" level="3">
+    <if_sid>100200</if_sid>
+    <field name="zeek_log">^dns$</field>
+    <description>Zeek DNS: $(id_orig_h) hỏi $(query) ($(qtype_name)) → $(rcode_name)</description>
+    <group>zeek_dns,</group>
+  </rule>
+  <rule id="100203" level="3">
+    <if_sid>100200</if_sid>
+    <field name="zeek_log">^http$</field>
+    <description>Zeek HTTP: $(id_orig_h) $(method) $(host)$(uri) → $(status_code)</description>
+    <group>zeek_http,</group>
+  </rule>
+  <rule id="100204" level="3">
+    <if_sid>100200</if_sid>
+    <field name="zeek_log">^ssh$</field>
+    <description>Zeek SSH: $(id_orig_h) → $(id_resp_h):$(id_resp_p) client=$(client)</description>
+    <group>zeek_ssh,</group>
+  </rule>
+  <rule id="100205" level="3">
+    <if_sid>100200</if_sid>
+    <field name="zeek_log">^ssl$</field>
+    <description>Zeek TLS: $(id_orig_h) → $(server_name) $(version)</description>
+    <group>zeek_ssl,</group>
+  </rule>
+  <rule id="100206" level="6">
+    <if_sid>100200</if_sid>
+    <field name="zeek_log">^notice$</field>
+    <description>Zeek notice: $(note) - $(msg)</description>
+    <group>zeek_notice,</group>
+  </rule>
+
+  <!-- Kết nối thất bại: bị từ chối / không phản hồi -->
+  <rule id="100207" level="3">
+    <if_sid>100201</if_sid>
+    <field name="conn_state">^REJ$|^S0$|^RSTOS0$|^RSTR$|^SH$|^OTH$</field>
+    <description>Zeek: kết nối thất bại $(id_orig_h) → $(id_resp_h):$(id_resp_p) [$(conn_state)]</description>
+    <group>zeek_conn,</group>
+  </rule>
+
+  <!-- ===== Tương quan / phát hiện ===== -->
+  <rule id="100210" level="10" frequency="25" timeframe="60">
+    <if_matched_sid>100207</if_matched_sid>
+    <same_field>id_orig_h</same_field>
+    <description>Zeek: Phát hiện QUÉT CỔNG từ $(id_orig_h) (≥25 kết nối thất bại/60 giây)</description>
+    <mitre><id>T1046</id></mitre>
+    <group>vce_alert,recon,</group>
+  </rule>
+  <rule id="100211" level="10" frequency="4" timeframe="120">
+    <if_matched_sid>100204</if_matched_sid>
+    <same_field>id_orig_h</same_field>
+    <description>Zeek: Nhiều phiên SSH liên tiếp từ $(id_orig_h) - nghi DÒ MẬT KHẨU</description>
+    <mitre><id>T1110</id></mitre>
+    <group>vce_alert,authentication_failures,</group>
+  </rule>
+  <rule id="100218" level="13">
+    <if_sid>100204</if_sid>
+    <field name="auth_success">^true$</field>
+    <field name="auth_attempts" type="pcre2">^([3-9]|\d{2,})$</field>
+    <description>Zeek: ĐĂNG NHẬP SSH THÀNH CÔNG sau $(auth_attempts) lần thử từ $(id_orig_h) → $(id_resp_h) - nghi bị dò trúng mật khẩu</description>
+    <mitre><id>T1110.001</id><id>T1078</id></mitre>
+    <group>vce_alert,authentication_success,</group>
+  </rule>
+  <rule id="100219" level="8">
+    <if_sid>100204</if_sid>
+    <field name="auth_attempts" type="pcre2">^([3-9]|\d{2,})$</field>
+    <description>Zeek: $(auth_attempts) lần thử đăng nhập SSH thất bại trong 1 phiên từ $(id_orig_h)</description>
+    <mitre><id>T1110</id></mitre>
+    <group>vce_alert,authentication_failures,</group>
+  </rule>
+  <!-- if_matched_sid chỉ đếm sự kiện có rule CUỐI là 100204. Phiên có ≥3 lần thử dừng ở 100219,
+       nên 100211 không bao giờ thấy chúng; 100220 tương quan riêng các phiên đó (kiểu hydra). -->
+  <rule id="100220" level="10" frequency="3" timeframe="120">
+    <if_matched_sid>100219</if_matched_sid>
+    <same_field>id_orig_h</same_field>
+    <description>Zeek: $(id_orig_h) mở nhiều phiên SSH, mỗi phiên thử mật khẩu nhiều lần - DÒ MẬT KHẨU (brute force)</description>
+    <mitre><id>T1110</id></mitre>
+    <group>vce_alert,authentication_failures,</group>
+  </rule>
+  <rule id="100212" level="10">
+    <if_sid>100202</if_sid>
+    <field name="query" type="pcre2">(?i)[a-z0-9]{40,}\.</field>
+    <description>Zeek: Nghi DNS TUNNELING - $(id_orig_h) truy vấn tên miền dài bất thường</description>
+    <mitre><id>T1048</id></mitre>
+    <group>vce_alert,exfiltration,</group>
+  </rule>
+  <rule id="100213" level="10">
+    <if_sid>100203</if_sid>
+    <field name="uri" type="pcre2">(?i)union(\s|%20|\+|/\*.*?\*/)+select</field>
+    <description>Zeek: SQL INJECTION trong URI từ $(id_orig_h): $(uri)</description>
+    <mitre><id>T1190</id></mitre>
+    <group>vce_alert,web_attack,</group>
+  </rule>
+  <rule id="100214" level="10">
+    <if_sid>100203</if_sid>
+    <field name="uri" type="pcre2">(?i)(\.\.|%2e%2e)(/|%2f)</field>
+    <description>Zeek: PATH TRAVERSAL từ $(id_orig_h): $(uri)</description>
+    <mitre><id>T1083</id></mitre>
+    <group>vce_alert,web_attack,</group>
+  </rule>
+  <rule id="100215" level="8">
+    <if_sid>100203</if_sid>
+    <field name="user_agent" type="pcre2">(?i)sqlmap|nikto|nmap</field>
+    <description>Zeek: Công cụ tấn công web từ $(id_orig_h) (UA: $(user_agent))</description>
+    <mitre><id>T1595</id></mitre>
+    <group>vce_alert,web_attack,</group>
+  </rule>
+  <rule id="100216" level="8">
+    <if_sid>100203</if_sid>
+    <field name="user_agent" type="pcre2">(?i)beaconbot</field>
+    <description>Zeek: User-Agent lạ $(user_agent) từ $(id_orig_h) → $(host)</description>
+    <group>vce_alert,malware,</group>
+  </rule>
+  <rule id="100217" level="12" frequency="5" timeframe="120">
+    <if_matched_sid>100216</if_matched_sid>
+    <same_field>id_orig_h</same_field>
+    <description>Zeek: BEACON C2 định kỳ từ $(id_orig_h) → $(host) - máy có thể đã nhiễm mã độc</description>
+    <mitre><id>T1071.001</id></mitre>
+    <group>vce_alert,malware,</group>
+  </rule>
+</group>

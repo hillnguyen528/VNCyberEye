@@ -1,0 +1,305 @@
+# CyberEye-aiguard — chính sách sử dụng AI (dùng chung Windows / macOS / Linux)
+#
+# Phân phối: đặt file này + aiguard-policy.yml.sig vào /var/ossec/etc/shared/<nhóm>/ trên Wazuh manager.
+# Wazuh agent tự đồng bộ về máy trạm; CyberEye-aiguard tự nạp lại khi file đổi.
+# Mỗi lần sửa phải ký lại:  cybereye-aiguard sign aiguard-policy.key aiguard-policy.yml
+#
+# Chế độ:
+#   audit      — chỉ phát hiện và báo cáo (mặc định khi triển khai lần đầu)
+#   restricted — kết thúc công cụ trong danh sách cấm; công cụ chưa phân loại → cảnh báo
+#   strict     — mọi công cụ không nằm trong danh sách cho phép đều bị kết thúc
+# Chặn TRƯỚC khi chạy là việc của WDAC / Santa / fapolicyd (xem docs/CyberEye-aiguard.md).
+
+version: "2026.12.06-1"
+mode: audit
+
+interval:
+  scan_seconds: 3          # quét tiến trình mới
+  network_seconds: 15      # quét kết nối tới dịch vụ AI
+  inventory_minutes: 360   # kiểm kê công cụ đã cài
+  heartbeat_seconds: 3600     # mỗi giờ 1 sự kiện sức khoẻ (rule 100350)
+
+allowed:
+  - ollama
+  - lm-studio
+  - internal-ai
+
+denied:
+  - claude-code
+  - codex-cli
+  - gemini-cli
+  - opencode
+  - aider
+  - cursor-agent
+  - copilot-cli
+  - qwen-code
+  - goose
+  - amp
+  - crush
+
+# Hồ sơ theo phòng ban / nhóm máy — hồ sơ đầu tiên khớp hostname được áp dụng.
+profiles:
+  - name: phong-phat-trien
+    hosts: ['^PC-DEV-', '^DEV-']
+    mode: audit
+    allow: [claude-code, codex-cli]
+  - name: may-chu
+    hosts: ['^SRV-', '^WEB', '^DNS']
+    mode: strict
+  - name: ke-toan-hanh-chinh
+    hosts: ['^KT-', '^PC-ADMIN-']
+    mode: restricted
+
+privacy:
+  tool_cmdline: minimal    # chỉ giữ chương trình + tên cờ → không lộ prompt
+  child_cmdline: masked    # lệnh do AI Agent chạy: giữ nguyên nhưng che bí mật, cắt 256 ký tự
+  max_cmdline: 256
+
+response:
+  notify_user: true
+  protected_processes:
+    [system, smss, csrss, wininit, winlogon, services, lsass, svchost, explorer,
+     launchd, kernel_task, windowserver, loginwindow, finder,
+     systemd, init, sshd, gnome-shell, plasmashell, xorg,
+     wazuh-agent, wazuh-agentd, ossec-agent, aiguard]
+
+network:
+  enabled: true
+  web_ai: log              # trình duyệt vào ChatGPT/Claude/Gemini: log | alert
+  unknown_client: alert    # script/ứng dụng lạ gọi API AI (SDK Python, curl...)
+  browsers: [chrome, msedge, firefox, safari, brave, opera, vivaldi, arc, chromium, "google chrome", "microsoft edge",
+             "brave browser", com.apple.webkit.networking, plugin-container, zen]
+  ignore_processes: [cybereye-aiguard-gateway]
+
+child_watch:
+  max_depth: 6
+  names: [cmd, powershell, pwsh, wscript, cscript, mshta, rundll32, regsvr32, certutil, bitsadmin,
+          bash, sh, zsh, fish, dash, python, python3, curl, wget, scp, sftp, ssh, rsync, nc, ncat,
+          ftp, git, docker, kubectl, aws, az, gcloud, osascript, security, sudo]
+  high_risk: [certutil, bitsadmin, mshta, rundll32, regsvr32, wscript, cscript,
+              curl, wget, scp, sftp, rsync, nc, ncat, ftp, security, sudo]
+
+# ================= Data Guard: bảo vệ dữ liệu mật khỏi AI =================
+# 1) protected_paths: vùng cấm AI Agent (và mọi tiến trình con của nó) truy cập.
+#    Phát hiện qua: thư mục làm việc (cwd), dòng lệnh, file đang mở → sự kiện ai_data_access (rule 100390/100391).
+#    Chặn TRƯỚC: `cybereye-aiguard protect -format claude|santa|fapolicyd` sinh cấu hình từ chính danh sách này.
+# 2) scan: quét máy tìm tài liệu mật (dấu độ mật, nhãn Purview, từ khoá) → data_classified (100395–100397).
+#    auto_protect: tài liệu mật tìm được tự động được đưa vào vùng cấm AI, kể cả khi nằm ngoài protected_paths.
+# Chỉ ghi đường dẫn, độ mật, dấu hiệu khớp, SHA-256 — KHÔNG đọc/gửi nội dung tài liệu ra khỏi máy.
+data_protection:
+  enabled: true
+  on_access: kill_agent        # alert | kill_process (tiến trình đang đọc) | kill_agent (cả AI Agent)
+  protected_paths:
+    - '{home}/Documents/Mat'
+    - '{home}/Documents/TaiLieuMat'
+    - '{home}/Desktop/Mat'
+    - 'D:/HoSoMat'
+    - 'D:/TaiLieuMat'
+    - '//fileserver/mat'        # ổ mạng (Windows UNC) — cần khớp đúng cách ổ được ánh xạ
+    - '/srv/mat'
+    - '/data/tailieumat'
+  scan:
+    enabled: true
+    interval_hours: 24
+    roots: ['{home}/Documents', '{home}/Desktop', '{home}/Downloads', 'D:/', '/srv', '/data']
+    exclude: ['{home}/Documents/Zalo Received Files/Cache', 'D:/$RECYCLE.BIN', 'D:/System Volume Information']
+    extensions: [.docx, .xlsx, .pptx, .odt, .ods, .odp, .pdf, .txt, .md, .csv, .rtf]
+    max_file_mb: 25
+    max_files: 200000
+    auto_protect: true
+    protect_parent_dir: false   # true: cấm AI cả thư mục chứa tài liệu mật
+    sensitivity_labels: [Mật, Tối mật, Tuyệt mật, Confidential, Highly Confidential, Secret]
+  # Dấu hiệu nhận biết (regex Go, văn bản đã chuẩn hoá NFC, mỗi đoạn văn một dòng).
+  # Dấu độ mật đóng riêng một dòng → không nhầm với "bảo mật", "mật khẩu".
+  markers:
+    - {name: 'Dấu TUYỆT MẬT', level: 'TUYỆT MẬT', pattern: '(?m)^[ \t]*TUYỆT[ \t]+MẬT[ \t]*$'}
+    - {name: 'Dấu TỐI MẬT',   level: 'TỐI MẬT',   pattern: '(?m)^[ \t]*TỐI[ \t]+MẬT[ \t]*$'}
+    - {name: 'Dấu MẬT',       level: 'MẬT',       pattern: '(?m)^[ \t]*MẬT[ \t]*$'}
+    - {name: 'Độ mật: Tuyệt mật', level: 'TUYỆT MẬT', pattern: '(?i)độ[ \t]+mật[ \t]*[:：][ \t]*tuyệt[ \t]+mật'}
+    - {name: 'Độ mật: Tối mật',   level: 'TỐI MẬT',   pattern: '(?i)độ[ \t]+mật[ \t]*[:：][ \t]*tối[ \t]+mật'}
+    - {name: 'Độ mật: Mật',       level: 'MẬT',       pattern: '(?i)độ[ \t]+mật[ \t]*[:：][ \t]*mật\b'}
+    - {name: 'Chỉ dẫn phạm vi lưu hành', level: 'MẬT', pattern: '(?i)chỉ[ \t]+người[ \t]+có[ \t]+tên[ \t]+mới[ \t]+được[ \t]+bóc[ \t]+bì|(?m)^[ \t]*(TÀI LIỆU THU HỒI|KHÔNG PHỔ BIẾN)[ \t]*$'}
+    # Từ khoá riêng của đơn vị — ví dụ, sửa theo thực tế:
+    - {name: 'Tài liệu nội bộ', level: 'TỪ KHOÁ', pattern: '(?m)^[ \t]*TÀI LIỆU NỘI BỘ[ \t]*$'}
+
+ai_domains:
+  - {name: api.anthropic.com,                 vendor: Anthropic, kind: api}
+  - {name: claude.ai,                         vendor: Anthropic, kind: web}
+  - {name: api.openai.com,                    vendor: OpenAI,    kind: api}
+  - {name: chatgpt.com,                       vendor: OpenAI,    kind: web}
+  - {name: chat.openai.com,                   vendor: OpenAI,    kind: web}
+  - {name: generativelanguage.googleapis.com, vendor: Google,    kind: api}
+  - {name: cloudcode-pa.googleapis.com,       vendor: Google,    kind: api}
+  - {name: gemini.google.com,                 vendor: Google,    kind: web}
+  - {name: api.githubcopilot.com,             vendor: GitHub,    kind: api}
+  - {name: api2.cursor.sh,                    vendor: Cursor,    kind: api}
+  - {name: openrouter.ai,                     vendor: OpenRouter, kind: api}
+  - {name: api.deepseek.com,                  vendor: DeepSeek,  kind: api}
+  - {name: chat.deepseek.com,                 vendor: DeepSeek,  kind: web}
+  - {name: copilot.microsoft.com,             vendor: Microsoft, kind: web}
+  - {name: m365.cloud.microsoft,              vendor: Microsoft, kind: web}
+  - {name: perplexity.ai,                     vendor: Perplexity,kind: web}
+  - {name: grok.com,                          vendor: xAI,       kind: web}
+  - {name: chat.mistral.ai,                   vendor: Mistral,   kind: web}
+  - {name: aistudio.google.com,               vendor: Google,    kind: web}
+  - {name: notebooklm.google.com,             vendor: Google,    kind: web}
+  - {name: chat.qwen.ai,                      vendor: Alibaba,   kind: web}
+  - {name: kimi.com,                          vendor: Moonshot,  kind: web}
+  - {name: meta.ai,                           vendor: Meta,      kind: web}
+  - {name: poe.com,                           vendor: Quora,     kind: web}
+  - {name: you.com,                           vendor: You.com,   kind: web}
+  - {name: api.mistral.ai,                    vendor: Mistral,   kind: api}
+  - {name: api.groq.com,                      vendor: Groq,      kind: api}
+  - {name: api.x.ai,                          vendor: xAI,       kind: api}
+  - {name: dashscope-intl.aliyuncs.com,       vendor: Alibaba,   kind: api}
+  - {name: api.moonshot.ai,                   vendor: Moonshot,  kind: api}
+  - {name: opencode.ai,                       vendor: OpenCode,  kind: api}
+
+# Danh mục chữ ký. THỨ TỰ QUAN TRỌNG: chữ ký đầu tiên khớp thắng →
+# ứng dụng desktop (nhận diện theo đường dẫn exe) phải đứng trước CLI cùng tên (vd. Claude Desktop vs claude CLI).
+# Mọi regex không phân biệt hoa thường; [\\/] khớp cả \ (Windows) lẫn / (macOS, Linux).
+signatures:
+  # ---- Ứng dụng desktop ----
+  - id: claude-desktop
+    name: Claude Desktop
+    vendor: Anthropic
+    category: desktop-app
+    exe_patterns: ['Claude\.app/Contents/', '[\\/]AnthropicClaude[\\/]', '[\\/]WindowsApps[\\/]Claude_']
+  - id: chatgpt-desktop
+    name: ChatGPT Desktop
+    vendor: OpenAI
+    category: desktop-app
+    exe_patterns: ['ChatGPT\.app/Contents/', '[\\/]WindowsApps[\\/]OpenAI\.ChatGPT']
+  - id: cursor
+    name: Cursor IDE
+    vendor: Anysphere
+    category: ide-agent
+    exe_patterns: ['Cursor\.app/Contents/', '[\\/]Programs[\\/]cursor[\\/]', '[\\/]cursor[\\/]cursor$', '\.AppImage.*cursor']
+  - id: windsurf
+    name: Windsurf IDE
+    vendor: Codeium
+    category: ide-agent
+    exe_patterns: ['Windsurf\.app/Contents/', '[\\/]Programs[\\/]Windsurf[\\/]', '[\\/]windsurf[\\/]windsurf$']
+  - id: lm-studio
+    name: LM Studio
+    vendor: LM Studio
+    category: local-llm
+    exe_patterns: ['LM Studio\.app/Contents/', '[\\/]LM-Studio[\\/]', '[\\/]lm-studio[\\/]']
+    install_paths: ['{home}/.lmstudio']
+
+  # ---- AI Agent dòng lệnh ----
+  - id: claude-code
+    name: Claude Code
+    vendor: Anthropic
+    category: cli-agent
+    process_names: [claude]
+    exe_patterns: ['[\\/]claude[\\/]versions[\\/]']
+    cmdline_patterns:
+      - '@anthropic-ai[\\/]claude-code'
+      - '^\S*node(\.exe)?"?\s+"?\S*[\\/]claude"?(\s|$)'
+    install_paths: ['{home}/.claude', '{home}/.local/bin/claude*', '{home}/.local/share/claude', '{npm_global}/@anthropic-ai/claude-code']
+  - id: codex-cli
+    name: OpenAI Codex CLI
+    vendor: OpenAI
+    category: cli-agent
+    process_names: [codex]
+    cmdline_patterns: ['@openai[\\/]codex', '^\S*node(\.exe)?"?\s+"?\S*[\\/]codex"?(\s|$)']
+    install_paths: ['{home}/.codex', '{npm_global}/@openai/codex']
+  - id: gemini-cli
+    name: Gemini CLI
+    vendor: Google
+    category: cli-agent
+    process_names: [gemini]
+    cmdline_patterns: ['@google[\\/]gemini-cli', '^\S*node(\.exe)?"?\s+"?\S*[\\/]gemini"?(\s|$)']
+    install_paths: ['{home}/.gemini', '{npm_global}/@google/gemini-cli']
+  - id: opencode
+    name: OpenCode
+    vendor: SST
+    category: cli-agent
+    process_names: [opencode]
+    cmdline_patterns: ['opencode-ai[\\/]', '[\\/]opencode(\.exe)?"?(\s|$)']
+    install_paths: ['{home}/.opencode', '{home}/.config/opencode', '{npm_global}/opencode-ai']
+  - id: aider
+    name: Aider
+    vendor: Aider
+    category: cli-agent
+    process_names: [aider]
+    cmdline_patterns: ['[\\/]aider(\.exe)?"?(\s|$)', '\s-m\s+aider(\s|$)']
+    install_paths: ['{home}/.aider*', '{home}/.local/bin/aider*']
+  - id: cursor-agent
+    name: Cursor Agent CLI
+    vendor: Anysphere
+    category: cli-agent
+    process_names: [cursor-agent]
+    install_paths: ['{home}/.local/bin/cursor-agent', '{home}/.cursor/cli-config.json']
+  - id: copilot-cli
+    name: GitHub Copilot CLI
+    vendor: GitHub
+    category: cli-agent
+    cmdline_patterns: ['@github[\\/]copilot[\\/]', '^\S*node(\.exe)?"?\s+"?\S*[\\/]copilot"?(\s|$)']
+    install_paths: ['{npm_global}/@github/copilot']
+  - id: qwen-code
+    name: Qwen Code
+    vendor: Alibaba
+    category: cli-agent
+    process_names: [qwen]
+    cmdline_patterns: ['@qwen-code[\\/]', '^\S*node(\.exe)?"?\s+"?\S*[\\/]qwen"?(\s|$)']
+    install_paths: ['{home}/.qwen', '{npm_global}/@qwen-code/qwen-code']
+  - id: goose
+    name: Goose
+    vendor: Block
+    category: cli-agent
+    process_names: [goose]
+    install_paths: ['{home}/.config/goose']
+  - id: amp
+    name: Amp
+    vendor: Sourcegraph
+    category: cli-agent
+    cmdline_patterns: ['@sourcegraph[\\/]amp']
+    install_paths: ['{npm_global}/@sourcegraph/amp']
+  - id: crush
+    name: Crush
+    vendor: Charm
+    category: cli-agent
+    process_names: [crush]
+
+  # ---- LLM chạy cục bộ ----
+  - id: ollama
+    name: Ollama
+    vendor: Ollama
+    category: local-llm
+    process_names: [ollama, "ollama app"]
+    install_paths: ['{home}/.ollama']
+  - id: llama-cpp
+    name: llama.cpp server
+    vendor: ggml
+    category: local-llm
+    process_names: [llama-server, llama-cli]
+
+  # ---- Extension AI trong IDE (chạy bên trong tiến trình IDE → chỉ nhận diện qua kiểm kê + kết nối mạng) ----
+  - id: ext-claude-code
+    name: Claude Code (extension IDE)
+    vendor: Anthropic
+    category: ide-extension
+    install_paths: ['{home}/.vscode/extensions/anthropic.claude-code-*', '{home}/.cursor/extensions/anthropic.claude-code-*']
+  - id: ext-copilot
+    name: GitHub Copilot (extension IDE)
+    vendor: GitHub
+    category: ide-extension
+    install_paths: ['{home}/.vscode/extensions/github.copilot-*']
+  - id: ext-cline
+    name: Cline / Roo Code (extension IDE)
+    vendor: Cline
+    category: ide-extension
+    install_paths: ['{home}/.vscode/extensions/saoudrizwan.claude-dev-*', '{home}/.vscode/extensions/rooveterinaryinc.roo-cline-*',
+                    '{home}/.cursor/extensions/saoudrizwan.claude-dev-*']
+  - id: ext-continue
+    name: Continue (extension IDE)
+    vendor: Continue
+    category: ide-extension
+    install_paths: ['{home}/.vscode/extensions/continue.continue-*']
+  - id: ext-codex
+    name: OpenAI Codex (extension IDE)
+    vendor: OpenAI
+    category: ide-extension
+    install_paths: ['{home}/.vscode/extensions/openai.chatgpt-*', '{home}/.cursor/extensions/openai.chatgpt-*']

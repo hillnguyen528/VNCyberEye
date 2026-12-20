@@ -1,0 +1,160 @@
+1	Bạn có thể đổi kích thước khung soạn thảo và khung kết quả bằng cách kéo thanh ngăn ở giữa.
+2	Gửi request tới OpenSearch bằng nút tam giác màu xanh.
+3	Dùng menu cờ lê cho các tiện ích khác.
+4	Vài mẹo nhanh, nhân lúc bạn đang chú ý
+5	Khi gõ request, Console sẽ gợi ý để bạn chấp nhận bằng Enter/Tab. Gợi ý dựa trên cấu trúc request cũng như các index và kiểu dữ liệu của bạn.
+6	Console hiểu request ở dạng rút gọn, tương tự cURL:
+7	Khung thẻ
+8	Thẻ
+9	Nội dung
+10	Đã chọn
+11	Không khả dụng
+12	Sao chép
+13	Nhấn Enter để bắt đầu tương tác với đoạn mã.
+14	Khi xong, nhấn Escape để thôi chỉnh sửa.
+15	Khi xong, nhấn Escape để thôi tương tác với đoạn mã.
+16	Tất cả thao tác
+17	Đã mở hộp chọn màu. Nhấn Tab để duyệt qua các màu hoặc Escape để đóng.
+18	Đã mở hộp chọn màu. Nhấn Tab để duyệt qua các màu hoặc Escape để đóng.
+19	Chọn màu {swatch}
+20	Bỏ điểm màu này
+21	Đã mở biểu mẫu sửa điểm màu. Nhấn Tab để duyệt qua các ô hoặc Escape để đóng.
+22	{label}: {readOnly} {disabled} Bộ chọn điểm màu. Mỗi điểm gồm một số và màu tương ứng. Dùng phím mũi tên lên/xuống để chọn từng điểm. Nhấn Enter để tạo điểm mới.
+23	Mở menu điều hướng
+24	Chọn giá trị "hue" của chế độ màu HSV
+25	Đóng ảnh toàn màn hình {alt}
+26	Mở ảnh toàn màn hình {alt}
+27	Liên kết ngoài
+28	Dùng phím mũi tên để di chuyển trên ô chuyển màu. Tọa độ sau mỗi lần nhấn dùng để tính "saturation" và "value" của chế độ màu HSV, trong khoảng 0 đến 1. Trái/phải giảm/tăng "saturation". Lên/xuống giảm/tăng "value".
+29	Dùng phím mũi tên để di chuyển trên ô chuyển màu. Tọa độ sau mỗi lần nhấn dùng để tính "saturation" và "value" của chế độ màu HSV, trong khoảng 0 đến 1. Trái/phải giảm/tăng "saturation". Lên/xuống giảm/tăng "value".
+30	{stepStatus}
+31	Bước {step}: {title}{titleAppendix}
+32	Bước
+33	có cảnh báo
+34	hoàn tất
+35	Mật độ hiển thị
+36	{nodeLabel} là con của {ariaLabel}
+37	Có thể duyệt nhanh danh sách này bằng phím mũi tên.
+38	Xanh
+39	Đỏ
+40	Vàng
+41	Không lấy được trạng thái máy chủ. Có thể máy chủ đang tắt?
+42	Không lấy được trạng thái máy chủ, mã trạng thái {responseStatus}
+43	Tổng heap
+44	Tải
+45	Thời gian phản hồi trung bình
+46	Số request mỗi giây
+47	Thời gian phản hồi tối đa
+48	Số request mỗi giây
+49	Trạng thái OpenSearch Dashboards: {opensearchDashboardsStatus}
+50	Lỗi khi tải trạng thái
+51	BẢN DỰNG {buildNum}
+52	COMMIT {buildSha}
+53	Trạng thái plugin
+54	ID
+55	Trạng thái
+56	Giao diện tối
+57	Ngày đầu tuần
+58	định dạng
+59	Khoảng thời gian ISO8601
+60	Các giá trị xác định định dạng dùng khi dữ liệu theo thời gian được hiển thị theo thứ tự, và mốc thời gian cần thích ứng với khoảng cách giữa các phép đo. Khóa là khoảng thời gian ISO8601.
+61	Định dạng ngày co giãn
+62	Múi giờ không hợp lệ: {timezone}
+63	Múi giờ dùng để định dạng ngày
+64	Định dạng ngày
+65	Định dạng ngày có nano giây
+66	date_nanos
+67	Ngày trong tuần không hợp lệ: {dayOfWeek}
+68	Phải là URL tương đối.
+69	Thiết lập này chỉ định trang mặc định khi mở OpenSearch Dashboards. Đường dẫn phải là URL tương đối.
+70	Trang mặc định
+71	Tắt hiệu ứng chuyển động
+72	Chiều cao tối đa của ô bảng
+73	Hỗ trợ Markdown
+74	Thời gian hiện thông báo banner
+75	Thông báo banner tùy chỉnh
+76	Thời gian hiện thông báo lỗi
+77	Thời gian hiện thông báo thông tin
+78	Thời gian hiện thông báo cảnh báo
+79	Hiện đại
+80	Kiểu menu bên
+81	Lưu URL trong session storage
+82	<p>Chuyển giữa giao diện của phiên bản hiện tại và phiên bản kế tiếp của OpenSearch Dashboards. Cần tải lại trang để áp dụng.</p><p><a href="{href}">{linkText}</a></p>
+83	Phiên bản giao diện
+84	Bộ phát hiện liên quan
+85	Thêm bộ phát hiện bất thường
+86	Tài liệu
+87	Thêm monitor cảnh báo
+88	Monitor liên quan
+89	Tài liệu
+90	Thu nhỏ
+91	Phóng to panel
+92	Thêm biểu đồ có sẵn
+93	Tạo mới
+94	Không tìm thấy đối tượng phù hợp.
+95	Đã thêm {savedObjectName}
+96	hoặc đối tượng mới vào dashboard này
+97	Lỗi khi lưu. Lỗi: {errorMessage}
+98	Bỏ các thay đổi của dashboard?
+99	Tiếp tục chỉnh sửa
+100	Khi đã bỏ, các thay đổi sẽ không lấy lại được.
+101	Bỏ các thay đổi của dashboard?
+102	Tiêu đề dashboard bản sao
+103	Không tải được dashboard
+104	Nút tạo biểu đồ mới
+105	Dashboard
+106	Dashboard
+107	Không tải được dashboard.
+108	Lỗi khi xóa dashboard
+109	Chưa lưu được dashboard '{dashTitle}'. Lỗi: {errorMessage}
+110	Đã lưu dashboard '{dashTitle}'
+111	Thanh bộ lọc
+112	Bao gồm
+113	Bộ lọc thời gian
+114	Thanh bộ lọc
+115	Menu trên
+116	Dashboard này còn trống. Hãy thêm nội dung!
+117	Dashboard này còn trống.
+118	dashboard
+119	Hiển thị và chia sẻ tập hợp biểu đồ và tìm kiếm đã lưu.
+120	Hiển thị và chia sẻ tập hợp biểu đồ và tìm kiếm đã lưu.
+121	Dashboard
+122	Bấm
+123	Dashboard
+124	trên thanh menu phía trên để bắt đầu thêm panel.
+125	Sửa
+126	Thêm mục có sẵn
+127	Sửa dashboard
+128	Tạo
+129	Bạn có thể gộp dữ liệu từ mọi ứng dụng {appName} vào một dashboard để xem tất cả ở một nơi.
+130	Tạo dashboard mới
+131	Mới dùng {appName}? {sampleDataInstallLink} để dùng thử.
+132	Cài dữ liệu mẫu
+133	Tạo dashboard đầu tiên
+134	Dashboard
+135	Có vẻ bạn chưa có dashboard nào.
+136	Lần cập nhật cuối của đối tượng đã lưu
+137	Lần cập nhật cuối của đối tượng đã lưu
+138	Cập nhật lần cuối
+139	dashboard
+140	Dashboard
+141	Tiêu đề
+142	Loại
+143	Thêm vào thư viện
+144	Thư viện
+145	Nhân bản panel
+146	Panel bản sao
+147	Dữ liệu trong URL không hợp lệ
+148	Panel này liên kết với một mục trong thư viện. Sửa panel có thể ảnh hưởng các dashboard khác.
+149	Thay panel
+150	bản sao
+151	Không chuyển đổi được dữ liệu panel để tương thích "6.1.0", panel thiếu trường col và/hoặc row
+152	Không chuyển đổi được dữ liệu panel để tương thích "6.3.0", panel thiếu trường: {key}
+153	Bỏ liên kết với mục thư viện
+154	placeholder
+155	Dashboard mới
+156	Đang sửa {title}
+157	Đang sửa {title}
+158	{title}
+159	Đang sửa dashboard mới
+160	Đang sửa dashboard mới

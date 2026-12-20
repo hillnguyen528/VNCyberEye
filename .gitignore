@@ -1,0 +1,27 @@
+# Bí mật & dữ liệu chỉ có trên máy chủ (/opt/vncybereye) — KHÔNG commit
+.env
+.env.*
+config/
+data/
+logs/
+wazuh-docker/
+*.pem
+*.key
+
+# Rác
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+
+# CyberEye-aiguard — binary build
+ai-guard/dist/
+# chứng chỉ + CA local (local/tls.sh)
+local/tls/
+
+# Công cụ nội bộ / báo cáo bảo mật / bản build
+.codebrain/
+sast/
+dist/
+.claude/settings*.json
+*.log

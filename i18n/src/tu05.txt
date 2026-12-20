@@ -1,0 +1,225 @@
+1	Nhập, xuất và quản lý tìm kiếm đã lưu, biểu đồ và dashboard.
+2	Nhập index pattern, biểu đồ và dashboard có sẵn.
+3	Trong
+4	Ở chế độ toàn màn hình, nhấn ESC để thoát.
+5	Gồm bộ lọc
+6	Gồm {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} liên quan
+7	Gồm index hệ thống và index ẩn
+8	Gồm bộ lọc thời gian
+9	Index
+10	Xung đột index pattern
+11	Tên index
+12	Tên index (bắt buộc)
+13	Index pattern
+14	ID index pattern
+15	Chi tiết index pattern
+16	Tên index pattern
+17	Index pattern: {title}
+18	Index cần truy vấn, chấp nhận ký tự đại diện. Ghi tên Index Pattern để dùng trường scripted và gợi ý tên trường cho các tham số metric, split và timefield.
+19	Không tìm thấy index {index}
+20	Nạp dữ liệu
+21	Nạp dữ liệu
+22	Nạp dữ liệu của bạn
+23	Tài liệu nạp dữ liệu
+24	Màu bên trong:
+25	Độ dày đường bên trong
+26	Đầu vào
+27	Biểu đồ điều khiển nhập liệu
+28	Định dạng đầu vào
+29	Xem đối tượng đã lưu này
+30	Inspector
+31	Cài dữ liệu mẫu để thử nghiệm với OpenSearch.
+32	Kiểu hướng dẫn
+33	Không đủ quyền. Hãy liên hệ quản trị viên OpenSearch Dashboards.
+34	Lỗi nội bộ: trình biên dịch Vega-Lite lẽ ra phải sinh một đối tượng projection duy nhất
+35	Khoảng
+36	Khoảng phải là số.
+37	Khoảng sẽ được tự co giãn nếu giá trị đã nhập tạo nhiều nhóm hơn mức {histogramMaxBars} trong Thiết lập nâng cao
+38	Khoảng: {panelInterval}
+39	Khoảng được tự chọn dựa trên dữ liệu có sẵn. Số cột tối đa không bao giờ vượt {histogramMaxBars} trong Thiết lập nâng cao
+40	Giới thiệu giao diện mới của OpenSearch Dashboards
+41	JSON không hợp lệ
+42	Đặc tả Vega không hợp lệ
+43	Nguồn dữ liệu không hợp lệ
+44	Độ đậm chữ không hợp lệ: '{weight}'
+45	Định dạng khoảng không hợp lệ.
+46	Quyền không hợp lệ, hãy liên hệ quản trị viên OSD
+47	Căn lề chữ không hợp lệ: '{align}'
+48	Khoảng thời gian đã chọn không hợp lệ.
+49	Kiểu biểu đồ không hợp lệ "{visType}"
+50	Quyền workspace không hợp lệ
+51	Định dạng {inputLabel} không hợp lệ
+52	Đảo các dải màu
+53	Gộp nhóm được
+54	Bị loại trừ
+55	Tìm kiếm được
+56	In nghiêng chữ?
+57	URL của mục
+58	Đầu vào JSON
+59	Tháng 1
+60	Trường nối
+61	Tháng 7
+62	Tháng 6
+63	Khóa
+64	Nhãn
+65	Mẫu nhãn
+66	Độ dày viền nhãn
+67	Màu nhãn
+68	Nhãn trục
+69	Nhãn cho giá trị thiếu
+70	Nhãn cho nhóm khác
+71	Mẫu nhãn
+72	Trợ giúp mẫu nhãn
+73	Nội dung nhãn
+74	Nhãn không được để trống
+75	Nhãn
+76	Thiết lập nhãn
+77	Độ trễ
+78	Đã cập nhật trang đích
+79	Ngôn ngữ
+80	Ngôn ngữ dùng cho trường
+81	Lớn
+82	Cập nhật lần cuối
+83	Phép gộp nhóm cuối phải là "Date Histogram" hoặc "Histogram" khi dùng phép gộp số liệu "{type}".
+84	Giá trị cuối
+85	Vĩ độ
+86	Tùy chọn lớp
+87	Lớp đang ẩn
+88	Lớp bị ẩn ngoài khoảng phóng {min}–{max}
+89	Thiết lập lớp
+90	Các lớp
+91	Tìm hiểu thêm
+92	Tìm hiểu thêm trong tài liệu
+93	Tìm hiểu thêm trong tài liệu
+94	Tìm hiểu thêm trong tài liệu
+95	Tìm hiểu thêm.
+96	Rời đi
+97	Rời trình soạn biểu đồ khi còn thay đổi chưa lưu?
+98	Để trống để giữ nguyên giá trị
+99	Rời workspace
+100	Để trống nghĩa là dùng số nhóm từ phản hồi.
+101	Trái
+102	{legacyContext} kiểu cũ có thể là {trueValue} (bỏ qua bộ chọn thời gian), hoặc tên trường thời gian, ví dụ {timestampParam}
+103	{urlParam} kiểu cũ: {legacyUrl} nên đổi thành {result}
+104	Giá trị chú giải của chuỗi. Có thể dùng $1, $2… trong chuỗi để khớp với các nhóm bắt của regex
+105	Nhỏ hơn
+106	Tìm kiếm từ vựng (từ khóa) khớp tài liệu dựa trên từ hoặc cụm từ chính xác. Tìm văn bản bằng cú pháp query string dễ đọc hoặc tạo truy vấn phức tạp, tùy biến bằng Query DSL — ngôn ngữ truy vấn của OpenSearch.
+107	Đường
+108	Màu đường
+109	Kiểu đường
+110	Kiểu nét
+111	Độ dày đường
+112	Độ rộng đường
+113	Tuyến tính
+114	Liên kết tới tìm kiếm đã lưu. Bấm để tìm hiểu thêm hoặc bỏ liên kết.
+115	Đã liên kết với tìm kiếm đã lưu
+116	Vượt giới hạn danh sách
+117	Nạp đối tượng OpenSearch Dashboards
+118	Đang tải ...
+119	Cụm cục bộ
+120	Log
+121	Kinh độ
+122	Đang tìm index khớp…
+123	Cận dưới
+124	{label} dưới
+125	Biểu thức Lucene
+126	Đặt làm trang đích của tôi
+127	Quản lý đối tượng đã lưu của Dashboards và kết nối nguồn dữ liệu. Bạn cũng có thể sửa thiết lập nâng cao của Dashboards.
+128	Quản lý và chia sẻ tài nguyên của {workspace}.
+129	Quản lý và chia sẻ tài nguyên của bạn.
+130	Quản lý và chia sẻ tài nguyên dùng chung.
+131	Quản lý và chia sẻ đối tượng đã lưu. Để sửa dữ liệu gốc của đối tượng, hãy vào ứng dụng tương ứng.
+132	Quản lý tài nguyên
+133	Quản lý kết nối nguồn dữ liệu truy vấn trực tiếp.
+134	Quản lý cách phát hiện thay đổi trong dữ liệu
+135	Quản lý index pattern để lấy dữ liệu từ OpenSearch.
+136	Quản lý đối tượng gắn với các nguồn dữ liệu này.
+137	Quản lý dữ liệu mẫu
+138	Quản lý ai được xem hoặc sửa workspace và chỉ định quản trị viên workspace ở trang {collaboratorsLink}.
+139	Quản lý quyền truy cập workspace.
+140	Quản lý workspace
+141	Quản lý dữ liệu và bản sao lưu của cụm
+142	Quản lý dữ liệu
+143	Quản lý index pattern, đối tượng đã lưu, thiết lập Wazuh dashboard và hơn thế.
+144	Quản lý index bằng chính sách trạng thái, template và alias. Bạn cũng có thể roll up hoặc biến đổi index.
+145	Quản lý giấy phép và nâng cấp Stack
+146	Quản lý
+147	Menu quản lý
+148	Điểm đánh dấu bản đồ
+149	Ghim bản đồ
+150	Kiểu bản đồ
+151	Mapping API
+152	Xung đột mapping:
+153	Bản đồ
+154	Biểu đồ Markdown
+155	Kích thước điểm đánh dấu
+156	Khớp
+157	Toán
+158	Lớn nhất
+159	Nhóm lớn nhất
+160	Số cột tối đa
+161	Vượt số nhóm tối đa: {bucketCount} trên {maxBuckets} cho phép.
+162	Số bổ sung liên kết tối đa
+163	Số dòng tối đa mỗi trang
+164	{field} lớn nhất
+165	Số nhóm tối đa
+166	Đã đạt số workspace tối đa ({length})
+167	Độ chính xác tối đa của bản đồ ô
+168	Giá trị lớn nhất của một hoặc nhiều chuỗi trong seriesList tại từng vị trí, trong mỗi chuỗi của seriesList đầu vào
+169	Tháng 5
+170	Trung vị
+171	{field} trung vị
+172	Vừa
+173	Số liệu
+174	Phép gộp số liệu
+175	Phép gộp số liệu
+176	Cỡ chữ số liệu (point)
+177	Số liệu thiếu {field}
+178	Biểu đồ số liệu
+179	Số liệu: {metric}
+180	Số liệu
+181	Số liệu & trục
+182	Giữa
+183	Nhỏ nhất
+184	Nhóm nhỏ nhất
+185	Min và Max không lọc kết quả mà mở rộng giới hạn của tập kết quả.
+186	Min phải lớn hơn 0 khi chọn thang log.
+187	Min phải nhỏ hơn Max.
+188	Min phải nhỏ hơn hoặc bằng Max.
+189	Giá trị nhỏ nhất
+190	{field} nhỏ nhất
+191	Khoảng tối thiểu
+192	Giá trị nhỏ nhất của một hoặc nhiều chuỗi trong seriesList tại từng vị trí, trong mỗi chuỗi của seriesList đầu vào
+193	Hàm khác: {operators}
+194	Thiếu nguồn dữ liệu
+195	Thiếu thành phần Series cho kiểu panel: {panelType}
+196	Thiếu nguồn dữ liệu: {ds}
+197	Thiếu cấu hình panel cho “{modelType}”
+198	Thiếu tham chiếu.
+199	Chế độ
+200	Chế độ:
+201	Mô hình
+202	Mô hình hóa, dự đoán và phát hiện.
+203	Đổi cột khi đổi index pattern
+204	Kéo để đổi độ ưu tiên
+205	Sửa đối tượng chỉ dành cho người dùng nâng cao. Thuộc tính đối tượng không được kiểm tra hợp lệ, đối tượng sai có thể gây lỗi, mất dữ liệu hoặc tệ hơn. Trừ khi người am hiểu mã nguồn bảo bạn vào đây, có lẽ bạn không nên ở đây.
+206	Mẫu định dạng Moment.js (mặc định: {defaultPattern})
+207	T2
+208	Giám sát và khám phá dữ liệu bằng công cụ trực quan hóa động.
+209	Từ đầu tháng đến nay
+210	Thêm
+211	Chuyển điều khiển xuống
+212	Chuyển điều khiển lên
+213	Trung bình trượt
+214	TB trượt
+215	Nhiều
+216	Trường nhiều kiểu
+217	Nhân
+218	Chọn nhiều
+219	Phải là bội số của khoảng cấu hình: {interval}
+220	Phải là số
+221	Phải nằm trong khoảng {min} đến {max}
+222	Phải từ 1 đến 10000
+223	Phải chỉ định độ dài mùa và cỡ mẫu >= 2
+224	Workspace của tôi
+225	Tên

@@ -1,0 +1,52 @@
+# CyberEye-aiguard — rule Fibratus (Windows, ETW thời gian thực)
+# Bổ sung cho cybereye-aiguard.exe: bắt được cả tiến trình sống rất ngắn mà vòng quét 3 giây bỏ lỡ.
+# Cài: copy các file *.yml vào %PROGRAMFILES%\Fibratus\Rules\ ; bật alertsenders.eventlog trong fibratus.yml
+#      → Wazuh đọc kênh Application (provider Fibratus) → rule 100370.
+# Lưu ý: CHƯA kiểm thử trên Windows 11 thật — chạy `fibratus rules validate` trước khi triển khai.
+# Không đưa %ps.child.cmdline vào output để tránh lộ prompt người dùng.
+
+name: CyberEye-aiguard - AI coding agent CLI started
+id: 26a36216-244f-4620-922f-5271513ced2e
+version: 1.0.0
+description: |
+  Phát hiện khởi chạy AI Agent dòng lệnh (Claude Code, Codex CLI, Gemini CLI, OpenCode, Aider,
+  Copilot CLI, Qwen Code...), kể cả khi chạy qua node.exe hoặc python.exe.
+labels:
+  tactic.id: TA0002
+  tactic.name: Execution
+  tactic.ref: https://attack.mitre.org/tactics/TA0002/
+condition: >
+  spawn_process
+    and
+  (
+    ps.child.name iin
+      (
+        'claude.exe', 'codex.exe', 'opencode.exe', 'aider.exe', 'gemini.exe',
+        'cursor-agent.exe', 'goose.exe', 'crush.exe', 'qwen.exe'
+      )
+      or
+    ps.child.cmdline imatches
+      (
+        '*\\@anthropic-ai\\claude-code\\*',
+        '*\\@openai\\codex\\*',
+        '*\\@google\\gemini-cli\\*',
+        '*\\opencode-ai\\*',
+        '*\\@github\\copilot\\*',
+        '*\\@qwen-code\\*',
+        '*\\@sourcegraph\\amp\\*',
+        '* -m aider*'
+      )
+  )
+    and
+  ps.child.exe not imatches
+    (
+      '?:\\Users\\*\\AppData\\Local\\AnthropicClaude\\*',
+      '?:\\Program Files\\WindowsApps\\Claude_*'
+    )
+output: >
+  CyberEye-aiguard: %ps.child.name (%ps.child.exe) được khởi chạy bởi %ps.name — người dùng %ps.child.username
+severity: medium
+# Chế độ strict: bỏ chú thích để Fibratus kết thúc tiến trình ngay khi phát hiện.
+# action:
+#   - name: kill
+min-engine-version: 2.0.0

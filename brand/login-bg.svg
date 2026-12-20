@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Nền trang đăng nhập VNCyberEye: xanh đêm, quầng sáng nhẹ, lưới chấm mờ -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2140"/><stop offset="1" stop-color="#050E1C"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".28" r=".55"><stop offset="0" stop-color="#1F6FD1" stop-opacity=".35"/><stop offset="1" stop-color="#1F6FD1" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8FB7E8" opacity=".10"/></pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect width="1600" height="1000" fill="url(#dots)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+</svg>

@@ -1,0 +1,188 @@
+1	Tên trùng với một truy vấn đã lưu
+2	Tên không hợp lệ. Hãy nhập tên hợp lệ.
+3	Bắt buộc nhập tên
+4	Bắt buộc nhập tên, tên phải duy nhất và không có khoảng trắng ở đầu hoặc cuối.
+5	Bắt buộc nhập tên. Hãy nhập tên.
+6	Tên trường
+7	Tên:
+8	Không gian tên
+9	Sinh truy vấn từ ngôn ngữ tự nhiên cho {languages}
+10	Rời khỏi trang?
+11	Tìm kiếm neural sparse
+12	Tìm kiếm neural sparse kết hợp nhiều ưu điểm của tìm kiếm từ vựng và ngữ nghĩa.
+13	Trường scripted mới
+14	Biểu đồ mới
+15	Trục mới…
+16	Index pattern mới
+17	Giá trị tối thiểu mới
+18	Đã có phiên bản mới!
+19	Trường scripted mới
+20	Biểu đồ mới
+21	{visTypeName} mới
+22	Mới!
+23	Bản tin
+24	Menu bản tin - đã đọc hết
+25	Menu bản tin - có mục chưa đọc
+26	Bước tiếp theo
+27	Không
+28	Chưa có kết nối nguồn dữ liệu nào được tạo.
+29	Không có index OpenSearch nào khớp pattern của bạn.
+30	Không có index OpenSearch nào khớp pattern của bạn. Để xem các index hệ thống khớp, hãy bật công tắc phía trên.
+31	Không có tài nguyên nào để hiển thị
+32	Không xác thực
+33	Không có nguồn dữ liệu tương thích nào.
+34	Không có nguồn dữ liệu tương thích nào. Hãy thêm một nguồn dữ liệu tương thích.
+35	Không có dữ liệu
+36	Không tìm thấy dữ liệu
+37	Chưa kết nối nguồn dữ liệu nào.
+38	Không có dữ liệu để hiển thị cho các số liệu đã chọn
+39	Chưa đặt nguồn dữ liệu mặc định. Hãy chọn nguồn dữ liệu mặc định mới.
+40	Không có tài liệu nào khớp truy vấn và bộ lọc. Hãy mở rộng khoảng thời gian hoặc bỏ bớt bộ lọc.
+41	Không tìm thấy bộ sinh có id {id}
+42	Không tìm thấy index hoặc tìm kiếm đã lưu phù hợp.
+43	Không có tin mới?
+44	Không có định nghĩa báo cáo nào để hiển thị
+45	Không có báo cáo nào để hiển thị
+46	Chưa ghi nhận request nào
+47	Không có kết quả.
+48	Không có kết quả. Bạn cần chọn trường để nhóm cho biểu đồ này.
+49	Không tìm thấy kết quả
+50	Không có hàm: {name}
+51	Không tìm thấy giá trị
+52	Không có biến nào cho các số liệu đã chọn.
+53	Không có workspace nào
+54	Không có workspace
+55	Không có {entityNamePlural} nào.
+56	Không có {entityNamePlural} nào khớp tìm kiếm.
+57	Không nhập {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} nào
+58	Nút
+59	Bình thường
+60	Chưa truy cập gần đây
+61	Lưu ý multi-field sẽ hiện nhầm là khớp trong bảng dưới. Các bộ lọc này chỉ áp dụng cho trường trong tài liệu nguồn gốc, nên multi-field khớp không thực sự bị lọc.
+62	Tháng 11
+63	Giờ hãy tạo index pattern.
+64	Số từ 0 đến 10 biểu thị độ mờ của màu tô
+65	Số màu
+66	Số cột chia chú giải
+67	Số tùy chọn
+68	Số điểm dùng để tính độ lệch chuẩn.
+69	Số điểm, hoặc biểu thức ngày (ví dụ 1d, 1M) để tính trung bình. Nếu dùng biểu thức ngày, nó phải khớp với khoảng hiện được chọn trong bộ chọn khoảng. Nếu không, kết quả có thể kỳ lạ.
+70	Số dòng
+71	Số term
+72	Số hoặc chuỗi dùng để nhân. SeriesList nhiều chuỗi sẽ được áp dụng theo nhãn.
+73	Số hoặc chuỗi dùng để chia. SeriesList nhiều chuỗi sẽ được áp dụng theo nhãn.
+74	Số hoặc chuỗi cần trừ khỏi đầu vào. SeriesList nhiều chuỗi sẽ được áp dụng theo nhãn.
+75	Số hoặc chuỗi cần cộng với chuỗi đầu vào. SeriesList nhiều chuỗi sẽ được áp dụng theo nhãn.
+76	Số bắt đầu. Về cơ bản là cộng số này vào đầu chuỗi
+77	Mẫu định dạng Numeral.js (mặc định: {defaultPattern})
+78	Tử số
+79	Chuẩn OGC
+80	Chi tiết đối tượng
+81	ID đối tượng
+82	Giới hạn danh sách đối tượng
+83	Số đối tượng mỗi trang
+84	Tháng 10
+85	Dịch thời gian chuỗi đi (1m, 1h, 1w, 1d)
+86	Dịch thời điểm lấy chuỗi theo biểu thức ngày, ví dụ -1M để sự kiện tháng trước hiển thị như đang diễn ra hiện tại. Dịch chuỗi tương đối với điểm cuối của khoảng thời gian đã chọn trong biểu đồ bằng giá trị "timerange", ví dụ "timerange:-2" sẽ dịch lùi hai lần khoảng thời gian tổng của biểu đồ.
+87	Theo yêu cầu
+88	Vào ngày
+89	Một trong {functions}
+90	Một hoặc nhiều trường bị lỗi. Hãy kiểm tra và thử lại.
+91	Chỉ dùng cho trường kiểu "string"
+92	Chỉ cộng tác viên mới truy cập được workspace.
+93	Chỉ truy cập được trường kiểu số, logic, ngày và geo_point
+94	Chỉ lấy dữ liệu quanh phạm vi bản đồ
+95	Chỉ dùng cho trường kiểu "string". Khi bật, tài liệu thiếu trường sẽ được đưa vào biểu đồ.
+96	Mở Inspector cho biểu đồ
+97	Open Search
+98	Mở trong tab mới
+99	Mở liên kết trong tab mới
+100	Mở liên kết trong tab mới?
+101	OpenSearch Dashboards
+102	Trợ giúp Vega của OpenSearch Dashboards
+103	OpenSearch Dashboards không tải được biểu đồ "{type}". Hãy kiểm tra plugin bị thiếu hoặc kiểu biểu đồ không tương thích.
+104	Hiện OpenSearch Dashboards có một giới hạn đặc biệt với script painless: không được chứa hàm có tên.
+105	OpenSearch Dashboards giúp bạn trực quan hóa dữ liệu theo cách của bạn. Bắt đầu với một câu hỏi và xem câu trả lời dẫn bạn tới đâu.
+106	OpenSearch Dashboards không lưu được mục lịch sử trong phiên làm việc 
+107	Bắt đầu nhanh OpenSearch Dashboards
+108	OpenSearch Dashboards cần index pattern để xác định index bạn muốn khám phá. Index pattern có thể trỏ tới một index cụ thể, ví dụ dữ liệu log hôm qua, hoặc mọi index chứa dữ liệu log.
+109	OpenSearch Dashboards sẽ cấp một định danh duy nhất cho mỗi index pattern. Nếu không muốn dùng ID này, hãy nhập ID tùy chỉnh.
+110	Tài liệu OpenSearch
+111	Nguồn dữ liệu OpenSearch
+112	Không tìm thấy index OpenSearch: {index}
+113	Index OpenSearch cần truy vấn
+114	Tham số size của searchAPI OpenSearch
+115	OpenSearch {sqlDocsLink}. Giới hạn của ngôn ngữ OpenSearch SQL/PPL xem {limitationDocsLink}.
+116	Mở liên kết trong tab mới
+117	Tùy chọn dựa trên giá trị của điều khiển cha. Bị tắt nếu chưa đặt điều khiển cha.
+118	Danh sách tùy chọn
+119	Thứ tự
+120	Sắp xếp nhóm theo tổng
+121	Sắp xếp theo
+122	Tổ chức dự án cộng tác trong các workspace theo mục đích sử dụng.
+123	Tổ chức dự án cộng tác bằng workspace theo mục đích sử dụng.
+124	Gom nhiều index dưới các tên index ảo.
+125	Hướng của từ trong đám mây từ
+126	Hướng
+127	Đầu ra
+128	Định dạng đầu ra
+129	Trung bình toàn bộ
+130	TB toàn bộ
+131	Lớn nhất toàn bộ
+132	Nhỏ nhất toàn bộ
+133	Độ lệch chuẩn toàn bộ
+134	Tổng toàn bộ
+135	Tổng bình phương toàn bộ
+136	Tổng bình phương toàn bộ
+137	Phương sai toàn bộ
+138	Ghi đè index pattern?
+139	Ghi đè màu tự động
+140	Đã từ chối xác nhận ghi đè
+141	Ghi đè {type}?
+142	Đã ghi đè
+143	PPL
+144	Tài liệu PPL
+145	Không tìm thấy trang
+146	Thiết lập trang
+147	Painless
+148	Script Painless
+149	Painless mạnh nhưng dễ dùng. Nó cho phép truy cập nhiều {javaAPIs}. Đọc qua {syntax} là bạn sẽ nắm được ngay!
+150	Bộ lọc panel
+151	Không tìm thấy panel
+152	Tùy chọn panel
+153	Tùy chọn panel cho {title}
+154	Thiết lập panel
+155	Tiêu đề panel
+156	Cha
+157	Phép gộp pipeline cha
+158	Điều khiển cha
+159	Mật khẩu
+160	Mật khẩu để kết nối nguồn dữ liệu
+161	Đã cập nhật mật khẩu.
+162	Mật khẩu không khớp
+163	Đường dẫn tới số liệu cần quan tâm
+164	Mẫu (biểu thức chính quy)
+165	Phần trăm
+166	Cột phần trăm
+167	Chế độ phần trăm
+168	Phần trăm của {label}
+169	Phân vị
+170	Hạng phân vị
+171	Hạng phân vị
+172	Hạng phân vị {format} của "{label}"
+173	Hạng phân vị của {field}
+174	Phân vị
+175	Phân vị của {field}
+176	Phần trăm
+177	Thực hiện thêm hành động sau khi xóa đối tượng đã lưu
+178	Gộp nhóm đầy đủ trên mọi dữ liệu
+179	Chu kỳ
+180	Liên kết cố định
+181	Liên kết cố định
+182	Chọn nguồn dữ liệu để cấu hình index pattern.
+183	Chọn giải pháp
+184	Pico giây
+185	Biểu đồ tròn
+186	Thiết lập biểu đồ tròn
+187	Biểu đồ tròn
+188	Ghim bộ lọc cho mọi ứng dụng

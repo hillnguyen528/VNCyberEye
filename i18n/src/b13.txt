@@ -1,0 +1,208 @@
+1	Save your map
+2	Save
+3	Error on saving {newTitle}
+4	Hello from {name}!
+5	Explanation of cell dimensions
+6	Maximum tile map precision
+7	properties
+8	Default {propertiesLink} for the WMS map server support in the coordinate map
+9	Default WMS properties
+10	Child should implement this method to respond to data-update
+11	Fit Data Bounds
+12	You've reached the maximum number of zoom levels. To zoom all the way in, you can configure your own map server. Please go to { wms } for more information.
+13	Attribution string for the lower right corner.
+14	Base layer settings
+15	Usually image/png or image/jpeg. Use png if the server will return transparent layers.
+16	Layers
+17	A comma separated list of layers to use.
+18	If this parameter is incorrect, maps will fail to load.
+19	The URL of the WMS web service.
+20	Use WMS compliant map tile server. For advanced users only.
+21	The version of WMS the server supports.
+22	WMS attribution
+23	WMS is an {wmsLink} for map image services.
+24	WMS format
+25	WMS layers
+26	OGC standard
+27	WMS map server
+28	A comma separated list of WMS server supported styles to use. Blank in most cases.
+29	WMS styles
+30	WMS url
+31	WMS version
+32	Checking if cluster is enabled and running...
+33	If your OpenSearch Dashboards instance doesn’t have internet access, ask your administrator to disable this feature. Otherwise, we’ll keep trying to fetch the news.
+34	No news?
+35	Close
+36	{version}
+37	What's new at OpenSearch
+38	Newsfeed
+39	Newsfeed menu - all items read
+40	Newsfeed menu - unread items available
+41	Getting the latest news...
+42	Connect with your communication services to receive notifications from supported OpenSearch plugins.
+43	Notifications
+44	Range maximum
+45	Range minimum
+46	Both lower and upper values must be set
+47	Values must be on or between {min} and {max}
+48	Upper value must be greater or equal to lower value
+49	Edit
+50	Import to VisBuilder
+51	Exit full screen mode
+52	Exit full screen
+53	In full screen mode, press ESC to exit.
+54	Error rendering portal content
+55	Add data
+56	Dev tools
+57	Manage
+58	View app directory
+59	Landing page updated
+60	Display a different page on log in
+61	Make this my landing page
+62	Press left/right to adjust panels size
+63	Create {entityName}
+64	Delete {itemCount} {entityName}
+65	You can't recover deleted {entityNamePlural}.
+66	Delete {itemCount} {entityName}?
+67	Cancel
+68	Delete
+69	Deleting
+70	The {entityName} listing could not be fetched: {message}.
+71	Fetching listing failed
+72	Advanced Settings
+73	You have {totalItems} {entityNamePlural}, but your {listingLimitText} setting prevents the table below from displaying more than {listingLimitValue}. You can change this setting under {advancedSettingsLink}.
+74	Listing limit exceeded
+75	No {entityNamePlural} available.
+76	No {entityNamePlural} matched your search.
+77	Actions
+78	Edit
+79	Edit
+80	Unable to delete {entityName}(s)
+81	Reporting
+82	Create Report
+83	Edit Report Definition
+84	Report Definition Details
+85	Report Details
+86	Reporting Homepage
+87	Create report definition
+88	Reporting
+89	Cancel
+90	Create
+91	Error creating report definition.
+92	One or more fields have an error. Please check and try again.
+93	Invalid time range selected.
+94	Create report definition
+95	Report details: {name}
+96	Reporting
+97	Error loading report details.
+98	Report Settings
+99	Created
+100	Description
+101	File format
+102	Last updated
+103	Name
+104	Report footer
+105	Report header
+106	Source
+107	State
+108	Time period
+109	Report successfully downloaded!
+110	Report trigger
+111	Schedule details
+112	Schedule type
+113	Report details
+114	Cancel
+115	Error deleting old scheduled report definition.
+116	Error loading report definition values.
+117	Error updating report definition.
+118	One or more fields have an error. Please check and try again.
+119	Save Changes
+120	Edit report definition
+121	Report source must not be empty.
+122	Generating report
+123	Please keep this dialog open while report is being generated.
+124	Please keep this dialog open while report is being generated.
+125	Error downloading report.
+126	Create
+127	Refresh
+128	Refresh
+129	Successfully created report definition.
+130	Successfully deleted report definition.
+131	Successfully downloaded report.
+132	Successfully updated report definition.
+133	Report definitions
+134	Reporting
+135	Reports
+136	Reports
+137	Create report definition
+138	Generate CSV
+139	Generate and download
+140	Generate XLSX
+141	Save this search to enable CSV/XLSX reports.
+142	View
+143	View reports
+144	Files can take a minute or two to generate depending on the size of your source data.
+145	Download error
+146	Error generating report.
+147	There was an error generating this report.
+148	Insufficient permissions. Reach out to your OpenSearch Dashboards administrator.
+149	Reporting
+150	A new notification appears
+151	Generating report
+152	Preparing your file for download.
+153	Please keep this dialog open while report is being generated.
+154	Schedule and share
+155	Successfully generated report.
+156	Create report definition
+157	Download PDF
+158	Download PNG
+159	Generate report
+160	Save this Visualization/Dashboard to enable PDF/PNG reports.
+161	Schedule and share
+162	View
+163	View reports
+164	Files can take a minute or two to generate depending on the size of your source data.
+165	Delete
+166	Are you sure you want to delete "{name}"?
+167	Are you sure you want to delete "{name}"?
+168	Delete report definition
+169	Delete
+170	Edit
+171	Created
+172	Description
+173	File format
+174	Last updated
+175	Name
+176	Record limit
+177	Report footer
+178	Report header
+179	Source
+180	Time period
+181	Report settings
+182	error when getting report definition details: {error}
+183	Report definition details: {name}
+184	Reporting
+185	By interval, every  {period} {unit}, starting @ {time}
+186	Cron based: {expression} ({timezone})
+187	Daily @ {time}
+188	Schedule details
+189	Status
+190	Report trigger
+191	Report definition details
+192	Last Updated
+193	Name
+194	Last Updated
+195	Source
+196	Status
+197	Type
+198	Create a new report definition to get started
+199	Create report definition
+200	Get started with OpenSearch Dashboards reporting
+201	0 report definitions match the search criteria. Search again.
+202	No report definitions to display
+203	To learn more, see
+204	File format
+205	Footer
+206	Description (optional)
+207	Valid characters are a-z, A-Z, 0-9, (), [], _ (underscore), - (hyphen) and (space).
+208	Name

@@ -1,0 +1,197 @@
+1	Connect OpenSearch Cluster
+2	Connect Prometheus
+3	Connect to Amazon S3 via AWS Glue Data Catalog. 
+4	Connect to OpenSearch Cluster
+5	Connect to Prometheus with OpenSearch and OpenSearch Dashboards. 
+6	Connect with your communication services to receive notifications from supported OpenSearch plugins.
+7	Connect your data sources to get started.
+8	Connecting to the endpoint using the provided authentication method was successful.
+9	Connection Details
+10	Construct line vega spec
+11	Contact your administrator to create a workspace or to be added to an existing one
+12	Contact your administrator to create a workspace or to be added to an existing one.
+13	Context size
+14	Context size step
+15	Control Label
+16	Control access to features and data
+17	Control has not been initialized
+18	Controls
+19	Controls the default sort direction for time based index patterns in the Discover app.
+20	Coordinate Map
+21	Copy ID
+22	Copy all assets to...
+23	Copy all objects to...
+24	Copy iFrame code
+25	Copy link
+26	Copy related {useUpdatedUX, select, true {assets} other {objects}}
+27	Copy remaining {itemsCount, plural, one {# {useUpdatedUX, select, true {asset} other {saved object}}}  other {# {useUpdatedUX, select, true {assets} other {saved objects}}}}
+28	Copy response to clipboard
+29	Copy snippet
+30	Copy the selected {useUpdatedUX, select, true {asset} other {object}} and any related {useUpdatedUX, select, true {assets} other {objects}} (recommended).
+31	Copy this saved object
+32	Copy to clipboard
+33	Copy to...
+34	Copy workspace id
+35	Copy {objectCount, plural, =1 {{objectName}} other {# {useUpdatedUX, select, true {assets} other {objects}}}} to another workspace?
+36	Copy {useUpdatedUX, select, true {assets} other {saved objects}} to {workspaceName}
+37	Core concepts to get you started with OpenSearch.
+38	Corner to place the legend in: nw, ne, se, or sw. You can also pass false to disable the legend
+39	Could not fetch OpenSearch and Direct Query Connections
+40	Could not fetch data sources
+41	Could not locate index-pattern id: {indexPatternId}.
+42	Count
+43	Create  summarized views of your data organized by specific fields.
+44	Create Acceleration
+45	Create Data Source
+46	Create Report
+47	Create Workspace
+48	Create a document collection (an index) to query your data.
+49	Create a document using markdown syntax
+50	Create a font style.
+51	Create a new data source connection to help you retrieve data from an external OpenSearch compatible source.
+52	Create a new report definition to get started
+53	Create a report definition, or share/download a report from a dashboard, saved search or visualization.
+54	Create a workspace
+55	Create a workspace or request a workspace owner to add you as a collaborator.
+56	Create a workspace to get start
+57	Create a workspace to get started.
+58	Create and manage data source connections.
+59	Create and manage the index patterns that help you retrieve your data from OpenSearch for {name} workspace.
+60	Create and manage the index patterns that help you retrieve your data from OpenSearch.
+61	Create custom visualizations using Vega and Vega-Lite
+62	Create data source
+63	Create data source connection
+64	Create direct query connection
+65	Create field
+66	Create interactive controls for easy dashboard manipulation.
+67	Create new visualization
+68	Create new {useUpdatedUX, select, true {assets} other {objects}} with unique IDs
+69	Create report definition
+70	Create scripted field
+71	Create visualizations and aggregate data stores in your OpenSearch indices.
+72	Create visualizations using the new VisBuilder
+73	Create workspace
+74	Create workspace successfully
+75	Create your first visualization
+76	Create {entityName}
+77	Create {indexPatternName}
+78	Created
+79	Creating dashboards
+80	Creating index pattern…
+81	Creation of the Data Source failed with some errors.
+82	Creation time
+83	Credential
+84	Cron based
+85	Cron based: {expression} ({timezone})
+86	Cumulative Sum
+87	Currency must be a three letter code
+88	Current time marker
+89	Currently scaled to {bucketDescription}
+90	Currently you’re the only user who has access to the workspace as an owner. Share this workspace by adding collaborators.
+91	Custom CSS (supports Less)
+92	Custom extents
+93	Custom index pattern ID
+94	Custom index pattern ID already exists.
+95	Custom metric
+96	Custom text to show under the metric
+97	Custom vector map size
+98	Customize OpenSearch Dashboards and manage saved objects
+99	Customize your code snippets
+100	Daily
+101	Daily @ {time}
+102	Dashboard panel
+103	Dashboard panel: {title}
+104	Dashboards Management
+105	Dashboards, visualizations, saved queries, and other assets within your Workspaces.
+106	Data Formatter
+107	Data Source
+108	Data Source Connection
+109	Data Source not found!
+110	Data Sources
+111	Data Table
+112	Data administration overview
+113	Data might be incomplete because your request timed out
+114	Data must not have more than one of {urlParam}, {valuesParam}, and {sourceParam}
+115	Data set
+116	Data sets
+117	Data source
+118	Data source name
+119	Data source selector
+120	Data source with ID "{id}" is not available
+121	Data sources
+122	Data timerange mode
+123	Day of month
+124	December
+125	Decimal Places
+126	Decimal places
+127	Decimal places must be between 0 and 20
+128	Dedicated environments for organizing, sharing and collaborating.
+129	Default
+130	Default WMS properties
+131	Default columns
+132	Default palette
+133	Default sort direction
+134	Default workspace
+135	Default workspace been set to {name}
+136	Default {propertiesLink} for the WMS map server support in the coordinate map
+137	Define components for your index templates.
+138	Delete "{savedQueryName}"?
+139	Delete '{title}'?
+140	Delete Metric
+141	Delete Series
+142	Delete assets
+143	Delete augment-vis saved objs associated to the deleted plugin resource
+144	Delete collaborator
+145	Delete collaborator? The collaborators will not have access to the workspace.
+146	Delete collaborator{pluralSuffix, select, true {} other {s}} successfully.
+147	Delete color format
+148	Delete data source connection
+149	Delete data source connection(s)
+150	Delete entry
+151	Delete field '{fieldName}'
+152	Delete from dashboard
+153	Delete index pattern?
+154	Delete report definition
+155	Delete saved query {savedQueryName}
+156	Delete scripted field '{fieldName}'?
+157	Delete series
+158	Delete source filter '{value}'?
+159	Delete this Data Source
+160	Delete this field
+161	Delete workspace
+162	Delete workspace successfully
+163	Delete {itemCount} {entityName}
+164	Delete {itemCount} {entityName}?
+165	Delete {num} collaborator{pluralSuffix, select, true {} other {s}}
+166	Delete {title}
+167	Deleted '{fieldName}'
+168	Deleting
+169	Deleting…
+170	Denominator
+171	Deprecation Warning:
+172	Deprecation languages in use
+173	Derivative
+174	Desaturate tiles
+175	Desc
+176	Describe the workspace
+177	Describe the workspace.
+178	Describe this report (e.g Morning daily reports for log traffic)
+179	Description (optional)
+180	Description of the data source
+181	Description {optionalLabel}
+182	Design pixel-perfect presentations.
+183	Details
+184	Dev tools
+185	Developer tools
+186	Dimming opacity
+187	Direct query data sources
+188	Direct relationship
+189	Direction
+190	Directory
+191	Disable aggregation
+192	Disable updates notifications
+193	Disable visualizations bucket aggregation types
+194	Disabled until '{label}' is set.
+195	Discard
+196	Discard changes
+197	Discard changes?

@@ -1,0 +1,136 @@
+1	Remove index pattern.
+2	Add scripted field
+3	Cancel
+4	Delete
+5	Delete scripted field '{fieldName}'?
+6	Deprecation languages in use
+7	The following deprecated languages are in use: {deprecatedLangsInUse}. Support for these languages will be removed in the next major version of OpenSearch Dashboards and OpenSearch. Convert you scripted fields to {link} to avoid any problems.
+8	Painless
+9	New Scripted Field
+10	'{indexPatternTitle}' index pattern doesn't have a scripted field called '{fieldName}'
+11	Delete this field
+12	Delete this field
+13	Delete
+14	Edit
+15	Format used for the field
+16	Format used for the field
+17	Language used for the field
+18	Lang
+19	Name of the field
+20	Name
+21	Format
+22	Script
+23	Scripted fields
+24	You can use scripted fields in visualizations and display them in your documents. However, you cannot search scripted fields.
+25	Set as default index.
+26	Set as default index
+27	Reload field list.
+28	Add
+29	Cancel
+30	Delete
+31	Delete source filter '{value}'?
+32	Note that multi-fields will incorrectly appear as matches in the table below. These filters only actually apply to fields in the original source document, so matching multi-fields are not actually being filtered.
+33	Cancel
+34	Cancel
+35	Save
+36	Matches
+37	Filter
+38	Edit
+39	Language used for the field
+40	The source filter doesn't match any known fields.
+41	Delete
+42	Source filters
+43	Source filters can be used to exclude one or more fields when fetching the document source. This happens when viewing a document in the Discover app, or with a table displaying results from a saved search in the Dashboard app. Each row is built using the source of a single document, and if you have documents with large or unimportant fields you may benefit from filtering those out at this lower level.
+44	source filter, accepts wildcards (e.g., `user*` to filter fields starting with 'user')
+45	Fields
+46	Source filters
+47	Source filters
+48	Time field: '{timeFieldName}'
+49	Mapping API
+50	This page lists every field in the {indexPatternTitle} index and the field's associated core type as recorded by OpenSearch. To change a field type, use the OpenSearch
+51	Index patterns
+52	Read documentation
+53	OpenSearch Dashboards requires an index pattern to identify which indices you want to explore. An index pattern can point to a specific index, for example, your log data from yesterday, or all indices that contain your log data.
+54	Want to learn more?
+55	Now, create an index pattern.
+56	You have data in OpenSearch.
+57	Field type conflict
+58	Format
+59	Formatting allows you to control the way that specific values are displayed. It can also cause values to be completely changed and prevent highlighting in Discover from working.
+60	Workspace index patterns
+61	Frozen
+62	Manage index patterns to retrieve data from OpenSearch.
+63	Go to existing pattern
+64	Index patterns
+65	An index pattern with the title '{title}' already exists.
+66	Beta
+67	Create index pattern
+68	Create and manage the index patterns that help you retrieve your data from OpenSearch.
+69	Create and manage the index patterns that help you retrieve your data from OpenSearch for {name} workspace.
+70	Index patterns
+71	Read only
+72	Unable to save index patterns
+73	Create index pattern
+74	Create field
+75	Create index pattern
+76	User #{value}
+77	User
+78	View Asset
+79	View Asset
+80	Examples
+81	Input
+82	Output
+83	Output
+84	Label Template
+85	The formatted URL
+86	The fields value
+87	Label Template
+88	If the URL in this field is large, it might be useful to provide an alternate template for the text version of the URL. This will be displayed instead of the url, but will still link to the URL. The format is a string which uses double curly brace notation {doubleCurlyBraces} to inject values. The following values can be accessed:
+89	Language
+90	{mappingConflict} You already have a field with the name {fieldName}. Naming your scripted field with the same name means you won't be able to query both fields at the same time.
+91	Mapping Conflict:
+92	The type of this field changes across indices. It is unavailable for many analysis functions. The indices per type are as follows:
+93	Name is required
+94	Name
+95	New scripted field
+96	Documentation
+97	Numeral.js format pattern (Default: {defaultPattern})
+98	Popularity
+99	Input
+100	Output
+101	Samples
+102	Access fields with {code}.
+103	Get help with the syntax and preview the results of your script.
+104	Script is invalid. View script preview for details
+105	Script
+106	Script is required
+107	Error getting available scripting languages from OpenSearch
+108	actions
+109	Add entry
+110	Delete entry
+111	Delete entry
+112	Key
+113	Leave blank to keep value as-is
+114	Value for unknown key
+115	Value
+116	Transform
+117	doc['some_field'].value
+118	By default, OpenSearch Dashboards scripted fields use {painless}, a simple and secure scripting language designed specifically for use with OpenSearch, to access values in the document use the following format:
+119	Painless
+120	Coming from an older version of OpenSearch Dashboards? The {lucene} you know and love are still available. Lucene expressions are a lot like JavaScript, but limited to basic arithmetic, bitwise and comparison operations.
+121	Lucene Expressions
+122	Stored fields are not available
+123	If a field is sparse (only some documents contain a value), documents missing the field will have a value of 0
+124	Only numeric, boolean, date, and geo_point fields may be accessed
+125	There are a few limitations when using Lucene Expressions:
+126	Arithmetic operators: {operators}
+127	Bitwise operators: {operators}
+128	Boolean operators (including the ternary operator): {operators}
+129	Comparison operators: {operators}
+130	Distance functions: {operators}
+131	Common mathematic functions: {operators}
+132	Miscellaneous functions: {operators}
+133	Trigonometric library functions: {operators}
+134	Here are all the operations available to lucene expressions:
+135	OpenSearch Dashboards currently imposes one special limitation on the painless scripts you write. They cannot contain named functions.
+136	native Java APIs

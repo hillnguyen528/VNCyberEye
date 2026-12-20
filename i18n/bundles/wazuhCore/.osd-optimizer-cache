@@ -1,0 +1,60 @@
+{
+  "bundleRefExportIds": [],
+  "optimizerCacheKey": {
+    "lastCommit": "a56db6567953538ad81d3fbc3875beb2452b174c",
+    "bootstrap": "# this is only human readable for debugging, please don't try to parse this\n@opensearch/datemath:40ea8bb9a98b2f6a221383e3ef96fdaf03a45be3\n@osd/babel-preset:66f29fb52d505d3f739c99df4ced37cc27eda7b5\n@osd/config-schema:e2d0f34541c13c01e48ec0a387e4809246298844\n@osd/cross-platform:e2d0f34541c13c01e48ec0a387e4809246298844\n@osd/dev-utils:14adcd1bf8e5c54c30bb2a64a5b1f4bb8a42fe8a\n@osd/expect:40ea8bb9a98b2f6a221383e3ef96fdaf03a45be3\n@osd/i18n:e79daf664758688ecf30a5a2509ff3eb940df75e\n@osd/monaco:29d0f2ea9119cce5738ac68361baa2834dc1c372\n@osd/optimizer:0490f842ba67da0a1d807b6e8da9aed777f38863\n@osd/std:e7a1652f0ad2e96e966773828a0a5ebed1477adc\n@osd/ui-shared-deps:541c40341e7dd5117382affcddaff16e65f4e206\n@osd/utility-types:941522d8385f08cbd5037f8e051220e45890da37\n@osd/utils:01a8f87d093be40296024e7bb623ac87b957c77d",
+    "deletedPaths": [],
+    "fileHashes": {},
+    "workerConfig": {
+      "dist": true,
+      "repoRoot": "/home/node/kbn",
+      "optimizerCacheKey": "♻",
+      "themeTags": [
+        "v7dark",
+        "v7light",
+        "v8dark",
+        "v8light",
+        "v9dark",
+        "v9light"
+      ],
+      "browserslistEnv": "production"
+    }
+  },
+  "cacheKey": {
+    "spec": {
+      "type": "plugin",
+      "id": "wazuhCore",
+      "publicDirNames": [
+        "public"
+      ],
+      "contextDir": "/home/node/kbn/plugins/wazuh-core",
+      "sourceRoot": "/home/node/kbn",
+      "outputDir": "/home/node/kbn/plugins/wazuh-core/target/public",
+      "manifestPath": "/home/node/kbn/plugins/wazuh-core/opensearch_dashboards.json"
+    },
+    "hashes": {
+      "/home/node/kbn/node_modules/deep-freeze-strict/package.json": "qtneoc1Rkuq9B8VmYlp9x8cfC8A=",
+      "/home/node/kbn/node_modules/fast-deep-equal/package.json": "y+7gLlqSuB/7Q6qt2RzyZjB1dEE=",
+      "/home/node/kbn/node_modules/path-browserify/package.json": "B/lT6Z3C/pq7KdLqEtDhjkLJD3A=",
+      "/home/node/kbn/node_modules/process/package.json": "JmoM8NqQGjvdSrdtC6kDJkBFXKM=",
+      "/home/node/kbn/node_modules/react-use/package.json": "ybQnj0U8TF8mS/51PGS3unrefk4=",
+      "/home/node/kbn/packages/osd-optimizer/target/worker/entry_point_creator.js": "v4pUsX5OhpV1dk0v/DZCO9S62cg=",
+      "/home/node/kbn/packages/osd-ui-shared-deps/public_path_module_creator.js": "b41/d6aG8zpS7djMBr4SlOXnVgg=",
+      "/home/node/kbn/plugins/wazuh-core/opensearch_dashboards.json": "xq0iUx9jtVk6+QMwLL4nw3YOPPc=",
+      "/home/node/kbn/plugins/wazuh-core/package.json": "eDjL62WqPrqGJXPlTjXck/xoPSg="
+    }
+  },
+  "moduleCount": 45,
+  "workUnits": 46,
+  "files": [
+    "/home/node/kbn/node_modules/deep-freeze-strict/package.json",
+    "/home/node/kbn/node_modules/fast-deep-equal/package.json",
+    "/home/node/kbn/node_modules/path-browserify/package.json",
+    "/home/node/kbn/node_modules/process/package.json",
+    "/home/node/kbn/node_modules/react-use/package.json",
+    "/home/node/kbn/packages/osd-optimizer/target/worker/entry_point_creator.js",
+    "/home/node/kbn/packages/osd-ui-shared-deps/public_path_module_creator.js",
+    "/home/node/kbn/plugins/wazuh-core/opensearch_dashboards.json",
+    "/home/node/kbn/plugins/wazuh-core/package.json"
+  ]
+}

@@ -1,0 +1,198 @@
+1	Discard your changes before finishing
+2	Discover and query your data with ease
+3	Discover documentation
+4	Discover makes it simple to query, filter, and visualize your data for intuitive and in-depth data analysis.
+5	Dismiss get started section on analytics overview page
+6	Dismiss get started section on essential overview page
+7	Dismiss get started section on search overview page
+8	Display a different page on log in
+9	Display grid
+10	Display tooltips on hover
+11	Display warnings
+12	Distance functions: {operators}
+13	Dive into traces and spans
+14	Do more with OpenSearch
+15	Do you want to change access level of {numCollaborators} collaborator{pluralSuffix} to "{accessLevel}"?
+16	Doc Count (default)
+17	Don't show
+18	Don't use the 'carry' fit method to down sample, use 'scale' or 'average'
+19	Done
+20	Donut
+21	Don’t show
+22	Dot size
+23	Dot size ratio
+24	Dot-dashed
+25	Download CSV
+26	Download PDF
+27	Download PNG
+28	Download error
+29	Download the data as provided, for example, dates as timestamps
+30	Download the data in table format
+31	Drag a field to the configuration panel to generate a visualization.
+32	Drag to sort
+33	Draws a trend line using a specified regression algorithm
+34	Drop last bucket?
+35	Drop partial buckets
+36	Duplicate data sources
+37	Duplicate value.
+38	Dynamic Options
+39	Each range should have at least one valid date.
+40	Edit Report Definition
+41	Edit panel title
+42	Edit report definition
+43	Edit workspace
+44	Edit {fieldName}
+45	Edit {savedObjectType}
+46	Edit {title}
+47	Edit {value}
+48	Elastic Cloud
+49	Embed Code
+50	Embed code
+51	Emphasize the quantity beneath a line chart
+52	Emphasize trends
+53	Enable aggregation
+54	Enable experimental visualizations
+55	Enable plugin augmentation
+56	Enable tooltips
+57	Enable vega transformation in visbuilder
+58	Enabled color ranges.
+59	End of range
+60	Endpoint
+61	Endpoint URL
+62	Enhance your security posture with advanced analytics
+63	Ensure saved searches are linked properly…
+64	Ensure that each of these term matches a shape on that shape's join field: {mismatches}
+65	Enter Group ID
+66	Enter User ID
+67	Enter a custom title for your panel
+68	Enter a name
+69	Enter a name.
+70	Enter a natural language question to automatically generate a query to view results.
+71	Enter an interval
+72	Enter details
+73	Enter group name or group ID
+74	Enter label text
+75	Enter the authentication details to access the endpoint.
+76	Enter the authentication details to access the endpoint. If no authentication is required, select {buttonLabel}.
+77	Enter the name for the workspace
+78	Enter user name or user ID
+79	Entire time range
+80	Error creating report definition.
+81	Error deleting map
+82	Error deleting old scheduled report definition.
+83	Error deleting report definition.
+84	Error deleting visualization
+85	Error disabling schedule.
+86	Error downloading report.
+87	Error downloading vector data
+88	Error enabling schedule.
+89	Error encountered parsing {fieldName} for index pattern {indexName}: {errorMessage}
+90	Error fetching index pattern: {error}
+91	Error formatting spec
+92	Error generating report definitions table.
+93	Error generating report.
+94	Error generating reports table.
+95	Error getting available scripting languages from OpenSearch
+96	Error in visualisation
+97	Error loading data on the {visTitle} chart
+98	Error loading report definition details.
+99	Error loading report definition values.
+100	Error loading report details.
+101	Error occurred while deleting selected records for Data sources. Please try it again
+102	Error occurred while fetching the records for Data sources.
+103	Error on saving '{visTitle}'
+104	Error on saving {newTitle}
+105	Error processing your markdown
+106	Error rendering portal content
+107	Error restoring state from URL
+108	Error saving state in URL
+109	Error setting time filter: both time values must be either relative or absolute dates. {start}, {end}
+110	Error updating report definition.
+111	Error updating workspace privacy type
+112	Error {errStatus} {errStatusText}: {errMessage}
+113	Error: {errorMessage}\n      {errorStack}
+114	Errors in the highlighted fields need to be resolved.
+115	Every
+116	Everything
+117	Ex: 0 12 * * * (Fire at 12:00 PM (noon) every day)
+118	Example
+119	Examples
+120	Examples: auto, 1m, 1d, 7d, 1y, >=1m
+121	Exclamation Circle
+122	Exclamation Triangle
+123	Exist invalid workspaces
+124	Exists in {exists}
+125	Exit full screen
+126	Exit full screen mode
+127	Expand {rowDescription}
+128	Expected: {expectedDescription} at character {column}
+129	Experimental
+130	Explanation of cell dimensions
+131	Explore data
+132	Explore data to uncover and discover insights.
+133	Explore image
+134	Explore live demo environment at playground.opensearch.org
+135	Explore on my own
+136	Explore prometheus metrics
+137	Explore sample data, visualizations, and dashboards.
+138	Explore search capabilities and functionality of OpenSearch.
+139	Explore these apps
+140	Exponentially Weighted
+141	Export all
+142	Export all assets
+143	Export all objects
+144	Export {useUpdatedUX, select, true {{filteredItemCount, plural, one{# asset} other {# assets}}} other {{filteredItemCount, plural, one{# object} other {# objects}}}}
+145	Expression
+146	Extend bounds
+147	Extends range to the maximum value in your data.
+148	External URLs are not enabled. Add   {enableExternalUrls}   to {opensearchDashboardsConfigFileName}
+149	Failed Connecting to the endpoint using the provided authentication method.
+150	Failed to associate {failedCount, plural, one {# data source} other {# data sources}} to the workspace
+151	Failed to create workspace
+152	Failed to delete workspace
+153	Failed to fetch data sources
+154	Failed to get data set: 
+155	Failed to import {failedImportCount} of {totalImportCount} {useUpdatedUX, select, true {assets} other {objects}}. Import failed
+156	Failed to load indices
+157	Failed to load remote clusters
+158	Failed to load the visualization
+159	Failed to set workspace {name} as default workspace.
+160	Failed to update workspace
+161	Failed to update workspace collaborators
+162	False
+163	Features included:
+164	February
+165	Fetching listing failed
+166	Field length
+167	Field of type "date" to use for x-axis
+168	Field type conflict
+169	Fields (required - comma separated paths)
+170	Fields that are excluded from _source when it is fetched
+171	File format
+172	Files can take a minute or two to generate depending on the size of your source data.
+173	Fill (0 to 1)
+174	Fill color
+175	Fill to:
+176	Fills null values using a defined fit function
+177	Filter Ratio
+178	Filter for a visualization type
+179	Filter for value {legendDataLabel}
+180	Filter for value: {filterContent}
+181	Filter for {fieldName}: "{value}"
+182	Filter labels
+183	Filter out value {legendDataLabel}
+184	Filter out value: {filterContent}
+185	Filter out {fieldName}: "{value}"
+186	Filter {index}
+187	Filter {index} label
+188	Filter, enrich, transform, normalize, and aggregate data for analytics and visualization.
+189	Filter: {valueLabel}. Select for more filter actions.
+190	Filtering occurs on the "{fieldName}" field, which doesn't exist on any documents in the "{indexPatternName}" index pattern. Choose a different field or index documents that contain values for this field.
+191	Finish editing visBuilder and return to the last app
+192	Finish editing visualization and return to the last app
+193	Fire
+194	First
+195	First 10 results
+196	Fit Data Bounds
+197	Fixed
+198	Flag

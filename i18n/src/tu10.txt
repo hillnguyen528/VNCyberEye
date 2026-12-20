@@ -1,0 +1,123 @@
+1	Nghĩ là bạn đã có dữ liệu?
+2	ID này đã có trong danh sách.
+3	Không thể hoàn tác thao tác này.
+4	Thao tác này xóa vĩnh viễn đối tượng khỏi OpenSearch Dashboards.
+5	Thao tác này đặt lại bộ đếm độ phổ biến của mọi trường.
+6	Thao tác này sẽ xóa các tài nguyên sau:
+7	Thao tác này sẽ xóa các kết nối nguồn dữ liệu đã chọn
+8	Phép gộp này chỉ nên áp dụng cho {link}, nó là lối tắt để áp dụng max, derivative và positive only cho một trường.
+9	Không sắp xếp được theo cột này
+10	Thông tin kết nối này dùng để tham chiếu trong bảng và khi thêm vào kết nối nguồn dữ liệu
+11	Trường này có trong mapping OpenSearch nhưng không có trong {hitsLength} tài liệu được lấy mẫu. Bạn vẫn có thể trực quan hóa nó.
+12	Trường này biểu thị thời điểm sự kiện xảy ra.
+13	Trường này dùng biểu thức toán cơ bản (xem {link}) - biến là các khóa trong đối tượng {params}, tức {paramsName}. Để truy cập toàn bộ dữ liệu dùng {paramsValues} cho mảng giá trị và {paramsTimestamps} cho mảng mốc thời gian. {paramsTimestamp} là mốc thời gian của nhóm hiện tại, {paramsIndex} là chỉ số của nhóm hiện tại, {paramsInterval} là khoảng tính bằng mili giây.
+14	Bộ sinh này bị đánh dấu ngừng hỗ trợ. Đừng cung cấp hàm createUrl.
+15	Bộ sinh này không bị đánh dấu ngừng hỗ trợ. Hãy cung cấp hàm createUrl.
+16	Khoảng này tạo nhóm quá lớn so với khoảng thời gian đã chọn nên đã được thu nhỏ.
+17	Khoảng này tạo quá nhiều nhóm so với khoảng thời gian đã chọn nên đã được phóng lớn.
+18	Khoảng này tạo {bucketsDescription} so với khoảng thời gian đã chọn nên đã được co giãn thành {bucketIntervalDescription}.
+19	Nhóm nút mức truy cập
+20	Đây là hàm nội bộ chỉ trả về seriesList đầu vào. Đừng dùng
+21	Trang này liệt kê mọi trường trong index {indexPatternTitle} cùng kiểu lõi tương ứng do OpenSearch ghi nhận. Để đổi kiểu trường, dùng OpenSearch Mapping API
+22	Thiết lập này điều khiển khoảng thời gian dùng để khớp tài liệu.\n                "Toàn bộ khoảng thời gian" sẽ khớp mọi tài liệu trong bộ chọn thời gian.\n                "Giá trị cuối" chỉ khớp tài liệu trong khoảng được chỉ định tính từ cuối khoảng thời gian.
+23	Thiết lập này quyết định có hiện thông báo mỗi khi có bản cập nhật hay không
+24	Hỗ trợ mẫu mustache. {key} được đặt bằng term.
+25	Tiêu đề này đã được dùng
+26	Thường nghĩa là không cần lấy dữ liệu hoặc phần tử chưa bắt đầu lấy dữ liệu.
+27	Biểu đồ này không hỗ trợ inspector nào.
+28	Biểu đồ này đang thử nghiệm và không thuộc SLA hỗ trợ của tính năng GA chính thức. Để góp ý, hãy tạo issue tại {githubLink}.
+29	Biểu đồ này đang thử nghiệm. Thiết kế và triển khai chưa hoàn thiện bằng biểu đồ ổn định và có thể thay đổi.
+30	Biểu đồ này đang ở bản beta và có thể thay đổi. Thiết kế và mã nguồn chưa hoàn thiện bằng tính năng GA chính thức, được cung cấp nguyên trạng không bảo hành. Tính năng beta không thuộc SLA hỗ trợ của tính năng GA chính thức.
+31	Biểu đồ này đang ở bản beta và có thể thay đổi. Thiết kế và mã nguồn chưa hoàn thiện bằng tính năng GA chính thức, được cung cấp nguyên trạng không bảo hành. Tính năng beta không thuộc SLA hỗ trợ của tính năng GA chính thức
+32	Biểu đồ này có thể bị thay đổi hoặc gỡ bỏ trong bản phát hành sau và không thuộc SLA hỗ trợ.
+33	Thao tác này sẽ bỏ mọi thay đổi. Bạn chắc chứ?
+34	{objectType} này đã tồn tại
+35	Đường ngưỡng
+36	Giá trị ngưỡng
+37	T5
+38	Thứ Năm
+39	Trường phá thế hòa
+40	Biểu đồ bản đồ ô
+41	Thời gian
+42	Chuỗi thời gian
+43	Trường thời gian (bắt buộc)
+44	Trường thời gian: '{timeFieldName}'
+45	Khoảng thời gian
+46	Khoảng thời gian
+47	Thời điểm ghi nhận bắt đầu request
+48	Hết thời gian khi tạo báo cáo ID {reportId}. Hãy thử lại sau.
+49	Lỗi Timeline: chưa nhập biểu thức
+50	Biểu thức Timeline
+51	Lỗi request Timeline
+52	Biểu đồ Timeline
+53	Múi giờ
+54	TinyMath
+55	Tiêu đề biểu đồ.
+56	Tiêu đề không được dài quá 32 ký tự
+57	Tiêu đề của đối tượng đã lưu
+58	Đến
+59	Để đổi thời gian, dùng bộ lọc thời gian chung phía trên
+60	Để tìm hiểu cách dữ liệu sử dụng giúp quản lý và cải thiện sản phẩm, dịch vụ, xem
+61	Để tìm hiểu thêm, xem
+62	Từ đầu ngày đến giờ
+63	Bật/tắt giới hạn tùy chỉnh
+64	Bật/tắt nhãn bộ lọc
+65	Bật/tắt chú giải
+66	Bật/tắt trình sửa chuỗi
+67	Bật/tắt thanh bên
+68	Bật/tắt tùy chọn {agg}
+69	Bật/tắt tùy chọn {axisName}
+70	Bật/tắt trình sửa {schema}
+71	Truyền quá nhiều đối số cho: {functionName}
+72	Tooltip
+73	Trên
+74	Kết quả hàng đầu
+75	Top N
+76	Trên trái
+77	Trên phải
+78	{n} giá trị hàng đầu
+79	Hàm tổng
+80	Biến đổi
+81	Hàm thư viện lượng giác: {operators}
+82	Đúng
+83	Cắt bớt
+84	Thử các kỹ thuật tìm kiếm khác nhau
+85	Khởi tạo phép gộp mà không có index pattern
+86	T3
+87	Tắt tùy chọn này sẽ chỉ hiện các hình khớp với term tương ứng.
+88	Bật/tắt cảnh báo. Khi bật, cảnh báo sẽ hiện nếu không thể hiển thị hết nhãn.
+89	Bật/tắt cảnh báo. Khi bật, cảnh báo sẽ hiện cho mỗi term không khớp được với hình nào trong lớp vector theo trường nối. Khi tắt, các cảnh báo này sẽ bị tắt.
+90	Gõ rồi nhấn "ENTER"
+91	Loại đối tượng đã lưu
+92	Loại
+93	Mẫu URL
+94	Trợ giúp mẫu URL
+95	Không tìm thấy {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}
+96	Không thêm được {errorsLength} / {savedObjectsLength} đối tượng OpenSearch Dashboards, lỗi: {errorMessage}
+97	Không khôi phục được đầy đủ URL, hãy dùng chức năng chia sẻ.
+98	Không sao chép được {useUpdatedUX, select, true {{errorCount, plural, one {# tài nguyên} other {# tài nguyên}}} other {{errorCount, plural, one {# đối tượng đã lưu} other {# đối tượng đã lưu}}}}.
+99	Không tạo được URL rút gọn. Lỗi: {errorMessage}
+100	Không xóa được đối tượng đã lưu
+101	Không xóa được nguồn dữ liệu do một số lỗi. Hãy thử lại.
+102	Không xóa được {entityName}
+103	Không xóa được {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}
+104	Không lấy được các nguồn dữ liệu hiện có
+105	Không lấy được min và max của khoảng, lỗi: {errorMessage}
+106	Không lấy được một số tài nguyên.
+107	Không lấy được term, lỗi: {errorMessage}
+108	Không tìm thấy nguồn dữ liệu mặc định. Hãy đặt nguồn dữ liệu mặc định mới.
+109	Không tìm thấy index mặc định
+110	Không tìm thấy nguồn dữ liệu hiện có
+111	Không tìm thấy nguồn dữ liệu.
+112	Không tìm thấy hướng dẫn {tutorialId}
+113	Không tìm thấy {useUpdatedUX, select, true {tài nguyên} other {đối tượng đã lưu}}
+114	Không tạo được bản xuất
+115	Không cài được bộ dữ liệu mẫu: {name}
+116	Không tải được các trường của index_pattern
+117	Không tải được danh sách bộ dữ liệu mẫu
+118	Không tải được truy vấn đã lưu {savedQueryId}
+119	Không tải được hướng dẫn
+120	Không hiển thị được khi không có dữ liệu
+121	Không lấy được giá trị lớn nhất và nhỏ nhất để tự co giãn nhóm histogram. Điều này có thể làm biểu đồ chạy chậm.
+122	Không lưu được index pattern
+123	Không lưu được biểu đồ

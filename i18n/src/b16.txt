@@ -1,0 +1,160 @@
+1	Use this option to create one or more copies of the {useUpdatedUX, select, true {asset} other {object}}.
+2	Create new {useUpdatedUX, select, true {assets} other {objects}} with unique IDs
+3	Import options
+4	Request action on conflict
+5	Automatically overwrite conflicts
+6	Unsupported object type
+7	"{title}" conflicts with multiple existing objects. Overwrite one?
+8	"{title}" conflicts with an existing object. Overwrite it?
+9	Overwrite
+10	Overwrite
+11	Object ID
+12	Overwrite {type}?
+13	Inspect this saved object
+14	Inspect this saved object
+15	Actions
+16	Child
+17	Parent
+18	Direct relationship
+19	Title of the saved object
+20	Title
+21	Type of the saved object
+22	Type
+23	Here are the saved objects related to {title}. 
+24	Error
+25	Child
+26	Direct relationship
+27	Parent
+28	Type
+29	Unable to parse query
+30	Copy this saved object
+31	Copy to...
+32	Inspect this saved object
+33	Inspect this saved object
+34	View the relationships this saved object has to other saved objects
+35	Relationships
+36	Actions
+37	Title of the saved object
+38	Title
+39	Type of the saved object
+40	Type
+41	Last update of the saved object
+42	Last updated
+43	Delete
+44	Unable to delete saved objects
+45	Manage and share your assets.
+46	Copy to...
+47	Export
+48	Export
+49	Namespaces
+50	Refresh
+51	Type
+52	Workspace
+53	Unable to delete {useUpdatedUX, select, true {assets} other {saved objects}}
+54	Unable to find {useUpdatedUX, select, true {asset} other {saved object}}
+55	Unable find {useUpdatedUX, select, true {assets} other {saved objects}}
+56	Error encountered parsing {fieldName} for index pattern {indexName}: {errorMessage}
+57	All items
+58	Dashboards, visualizations, saved queries, and other assets within your Workspaces.
+59	The recent assets will appear here.
+60	Manage assets
+61	No assets to display
+62	Recently updated
+63	Recently updated
+64	Assets
+65	Updated
+66	View all
+67	Viewed
+68	Workspace
+69	Perform additional actions after deleting a saved object
+70	Saved object delete
+71	Saved objects
+72	Workspace assets
+73	Cancel
+74	Cancel
+75	Delete {title}
+76	Edit {title}
+77	A field associated with this object no longer exists in the index pattern.
+78	{type} details
+79	If you know what this error means, go ahead and fix it — otherwise click the delete button above.
+80	Modifying objects is for advanced users only. Object properties are not validated and invalid objects could cause errors, data loss, or worse. Unless someone with intimate knowledge of the code told you to be in here, you probably shouldn’t be.
+81	Proceed with caution!
+82	The index pattern associated with this object no longer exists.
+83	Save { title } object
+84	Save { title } object
+85	There is a problem with this saved object
+86	The saved search associated with this object no longer exists.
+87	View {title}
+88	View {title}
+89	Manage and share assets for {workspace}.
+90	Configure how users access data in OpenSearch with authentication, access control and audit logging.
+91	Quote CSV values
+92	CSV separator
+93	Embed code
+94	Embed Code
+95	Permalink
+96	Permalinks
+97	Share this {objectType}
+98	This generator is marked as deprecated. Do not supply a createUrl fn.
+99	You cannot call migrate on a non-deprecated generator.
+100	If you provide a migration function, you must mark this generator as deprecated
+101	This generator is not marked as deprecated. Please provide a createUrl fn.
+102	If the access link generator is marked as deprecated, you must provide a migration function.
+103	No generator found with id {id}
+104	Can't share as saved object until the {objectType} has been saved.
+105	Copy iFrame code
+106	Copy link
+107	Generate the link as
+108	You can share this URL with people to let them load the most recent saved version of this {objectType}.
+109	Saved object
+110	We recommend sharing shortened snapshot URLs for maximum compatibility. Internet Explorer has URL length restrictions, and some wiki and markup parsers don't do well with the full-length version of the snapshot URL, but the short URL should work great.
+111	Short URL
+112	Snapshot URLs encode the current state of the {objectType} in the URL itself. Edits to the saved {objectType} won't be visible via this URL.
+113	Snapshot
+114	Unable to create short URL. Error: {errorMessage}
+115	Back up and restore your cluster's indexes and state. Setup a policy to automate snapshot creation and deletion.
+116	Successfully disabled schedule.
+117	Successfully enabled schedule.
+118	Help us improve the OpenSearch Stack by providing usage statistics for basic features. We will not share this data outside of OpenSearch.
+119	Tilemap visualization
+120	{mapType} mapType not recognized
+121	Latitude
+122	Longitude
+123	Bottom left
+124	Top left
+125	Top right
+126	Scaled circle markers
+127	Heatmap
+128	Shaded circle markers
+129	Shaded geohash grid
+130	Heatmap
+131	Geo coordinates
+132	Value
+133	Plot latitude and longitude coordinates on a map
+134	Coordinate Map
+135	Cluster size
+136	Color schema
+137	Desaturate tiles
+138	Map type
+139	Reduce the vibrancy of tile colors. This does not work in any version of Internet Explorer.
+140	Timeline error: No expression provided
+141	Accepts
+142	Chainable
+143	Data source
+144	Don't use the 'carry' fit method to down sample, use 'scale' or 'average'
+145	Timeline visualization
+146	Return the absolute value of each value in the series list
+147	One of {functions}
+148	Show the seriesList as bars
+149	Width of bars in pixels
+150	Color of series, as hex, e.g., #c6c6c6 is a lovely light grey. If you specify multiple \ncolors, and have multiple series, you will get a gradient, e.g., "#00B1CC:#00FF94:#FF3A39:#CC1A6F"
+151	Change the color of the series
+152	Algorithm to use for fitting series to the target time span and interval. Available: {fitFunctions}
+153	Offset the series retrieval by a date expression, e.g., -1M to make events from 
+154	The value the point will be set to if the comparison is false. If you pass a seriesList here the first series will be used
+155	The value to which the point will be compared. If you pass a seriesList here the first series will be used
+156	equal
+157	greater than equal
+158	less than equal
+159	greater than
+160	less than

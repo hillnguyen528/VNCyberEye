@@ -1,0 +1,232 @@
+1	Hits (total)
+2	Create custom visualizations using Vega and Vega-Lite
+3	{dataUrlParam} requires a {urlParam} parameter in a form "{formLink}"
+4	Using a {urlObject} should have a {subObjectName} sub-object
+5	Internal error: Vega-Lite compiler should have generated a single projection object
+6	{autoSizeParam} is enabled, it can only be disabled by setting {autoSizeParam} to {noneParam}
+7	External URLs are not enabled. Add   {enableExternalUrls}   to {opensearchDashboardsConfigFileName}
+8	{funcName} is not defined for this graph
+9	Index {index} not found
+10	Error setting time filter: both time values must be either relative or absolute dates. {start}, {end}
+11	Unable to find default index
+12	{configName} is expected to be {trueValue}, {falseValue}, or a number
+13	Data must not have more than one of {urlParam}, {valuesParam}, and {sourceParam}
+14	{deprecatedConfigName} has been deprecated. Use {newConfigName} instead.
+15	If present, {configName} must be an object
+16	Your specification requires a {schemaParam} field with a valid URL for\nVega (see {vegaSchemaUrl}) or\nVega-Lite (see {vegaLiteSchemaUrl}).\nThe URL is an identifier only. OpenSearch Dashboards and your browser will never access this URL.
+17	Invalid Vega specification
+18	{mapStyleConfigName} may either be {mapStyleConfigFirstAllowedValue} or {mapStyleConfigSecondAllowedValue}
+19	{maxBoundsConfigName} must be an array with four numbers
+20	{urlObject} is not supported
+21	The input spec uses {schemaLibrary} {schemaVersion}, but current version of {schemaLibrary} is {libraryVersion}.
+22	If present, {configName} must be an object
+23	{configName} is expected to be a number
+24	{configName} must be a boolean value
+25	{configName} is not valid
+26	Unexpected value for the {configurationName} configuration
+27	Unexpected Vega expression: {reason}
+28	Unrecognized {controlsLocationParam} value. Expecting one of [{locToDirMap}]
+29	Unrecognized {dirParam} value. Expecting one of [{expectedValues}]
+30	{widthParam} and {heightParam} params are ignored because {autoSizeParam} is enabled. Set {autoSizeParam}: {noneParam} to disable
+31	Vega error
+32	Unable to render without data
+33	Dimming opacity
+34	Heatmap maximum buckets
+35	All docs
+36	Emphasize the quantity beneath a line chart
+37	Area
+38	Count
+39	Split chart
+40	Y-axis
+41	Dot size
+42	Split series
+43	Heat Map
+44	Metrics & axes
+45	Panel settings
+46	Normal
+47	Wiggle
+48	Silhouette
+49	Silhouette
+50	Angled
+51	Vertical
+52	Angled
+53	Stacked
+54	Stacked
+55	Bar
+56	Normal
+57	Line
+58	Alignment
+59	Auto extend range
+60	Display warnings
+61	Extends range to the maximum value in your data.
+62	Gauge type
+63	Labels
+64	Percentage mode
+65	Ranges
+66	Show labels
+67	Show legend
+68	Show outline
+69	Show scale
+70	Style
+71	Sub label
+72	Turns on/off warnings. When turned on, a warning will be shown if not all labels could be displayed.
+73	Color
+74	Color scale
+75	Number of colors
+76	Labels
+77	Overwrite automatic color
+78	Percentage mode
+79	Rotate
+80	Scale to data bounds
+81	Show labels
+82	Use custom ranges
+83	Align
+84	Filter labels
+85	Labels
+86	Position
+87	Show axis lines and labels
+88	Show labels
+89	X-axis
+90	Don't show
+91	Grid
+92	Show X-axis lines
+93	X-axis lines can't show for histograms.
+94	Y-axis lines
+95	Chart type
+96	Line mode
+97	Line width
+98	Metrics
+99	Mode
+100	New axis…
+101	Show dots
+102	Show line
+103	Value axis
+104	Toggle {agg} options
+105	Add Y-axis
+106	Custom extents
+107	Max
+108	Min should be less than Max.
+109	Min
+110	Min must exceed 0 when a log scale is selected.
+111	Mode
+112	Position
+113	Remove Y-axis
+114	Bounds margin
+115	Bounds margin must be greater than or equal to 0.
+116	Scale to data bounds
+117	Scale type
+118	Set axis extents
+119	Show axis lines and labels
+120	Title
+121	Toggle custom extents
+122	Toggle {axisName} options
+123	Y-axes
+124	Truncate
+125	Basic settings
+126	Heatmap settings
+127	Highlight range
+128	Highlight hovered range in the chart and corresponding label in the legend.
+129	Donut
+130	Labels settings
+131	Pie settings
+132	Show labels
+133	Show top level only
+134	Show values
+135	Current time marker
+136	Order buckets by sum
+137	Settings
+138	Show values on chart
+139	Line color
+140	Show threshold line
+141	Line style
+142	Threshold value
+143	Line width
+144	Threshold line
+145	Pie visualization
+146	Vislib visualization
+147	Automatic
+148	Vertical
+149	Vertical
+150	Gauges indicate the status of a metric. Use it to show how a metric's value relates to reference threshold values.
+151	Gauge
+152	Arc
+153	Circle
+154	Split group
+155	Metric
+156	A goal chart indicates how close you are to your final goal.
+157	Goal
+158	Split group
+159	Metric
+160	Split chart
+161	Shade cells within a matrix
+162	Shade cells within a matrix
+163	Value
+164	X-axis
+165	Split chart
+166	Split chart
+167	Assign a continuous variable to each axis
+168	Vertical Bar
+169	Y-axis
+170	Dot size
+171	Split series
+172	Split chart
+173	Split series
+174	Assign a continuous variable to each axis
+175	Horizontal Bar
+176	Y-axis
+177	Dot size
+178	X-axis
+179	Split chart
+180	Stepped
+181	Stepped
+182	Straight
+183	Bottom
+184	Right
+185	Bottom
+186	Top
+187	Split chart
+188	Emphasize trends
+189	Line
+190	Y-axis
+191	Dot size
+192	Split series
+193	Pie
+194	Slice size
+195	Compare parts of a whole
+196	Compare parts of a whole
+197	Split slices
+198	Split chart
+199	Linear
+200	Square root
+201	Square root
+202	Dot-dashed
+203	Horizontal
+204	Full
+205	No results found
+206	There are too many series defined ({nr}). The configured maximum is {max}.
+207	Filter for value {legendDataLabel}
+208	{legendDataLabel}, filter options
+209	Filter out value {legendDataLabel}
+210	loading…
+211	Set color for value {legendDataLabel}
+212	Toggle legend
+213	Toggle legend
+214	{legendDataLabel}, toggle options
+215	field
+216	value
+217	Disable visualizations bucket aggregation types
+218	A comma-separated list of bucket aggregations' names. e.g. significant_terms, terms.\n            Deactivates the specified bucket aggregations from visualizations.
+219	Enable experimental visualizations
+220	{title} is an experimental visualization.
+221	visualization
+222	Placeholder Title
+223	End of range
+224	Generates range object
+225	End of range
+226	Column in your dataset to use (either column index or column name)
+227	Column name provided is invalid
+228	Format params
+229	Format params
+230	Generates visConfig dimension object
+231	A simple visualization
+232	Trying to initialize aggs without index pattern

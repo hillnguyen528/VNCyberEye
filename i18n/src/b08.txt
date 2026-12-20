@@ -1,0 +1,191 @@
+1	Connecting to the endpoint using the provided authentication method was successful.
+2	Title
+3	Title
+4	Updating the stored password failed with some errors.
+5	Password updated successfully.
+6	Update stored AWS credential
+7	Update access key and secret key to reflect accurate aws credential to gain access to the endpoint.
+8	Update stored password
+9	Update credential password to reflect accurate password to gain access to the endpoint.
+10	Username
+11	Username to connect to data source
+12	Data source with ID "{id}" is not available
+13	Failed to fetch data sources
+14	Unable to fetch existing data sources
+15	Cannot fetch data sources
+16	Amazon S3
+17	Open Search
+18	Prometheus
+19	Local cluster
+20	Manage data sources
+21	No compatible data sources are available. Add a compatible data source.
+22	Data source selector
+23	Refresh the page
+24	This title is already in use
+25	Title must be no longer than 32 characters
+26	API Reference
+27	API Reference
+28	Export
+29	Export
+30	Read only
+31	Dev Tools
+32	Use the console to set up and troubleshoot your OpenSearch environment with the REST API.
+33	Dev Tools
+34	Dev Tools
+35	Developer tools
+36	Close
+37	Dev Tools
+38	Number of terms
+39	Context size
+40	Context size step
+41	Tie breaker fields
+42	Default columns
+43	Modify columns when changing index patterns
+44	Hide 'Time' column
+45	Popular fields limit
+46	Number of rows
+47	Search on page load
+48	Default sort direction
+49	Controls the default sort direction for time based index patterns in the Discover app.
+50	Ascending
+51	Back to top.
+52	This interval creates {bucketsDescription} to show in the selected time range, so it has been scaled to {bucketIntervalDescription}.
+53	Discover
+54	Histogram of found documents
+55	To change the time, use the global time filter above
+56	These are the first {sampleSize} documents matching your search, refine your search to see others.
+57	Error fetching index pattern: {error}
+58	data
+59	Discover
+60	Searching
+61	Source
+62	Time
+63	Refresh data
+64	Write a query, add some filters, or simply hit Refresh to retrieve results for the current query.
+65	Start searching
+66	Add tooltip fields
+67	Apply global filters
+68	Display tooltips on hover
+69	Enable tooltips
+70	Select data field
+71	Select index pattern
+72	Add panels
+73	Create new
+74	Add panel
+75	No matching objects found.
+76	{savedObjectName} was added
+77	Edit panel title
+78	Cancel
+79	Panel title
+80	Enter a custom title for your panel
+81	Reset
+82	Save
+83	Show panel title
+84	OpenSearch Dashboards can't load "{type}" visualizations. Check for a missing plugin or an incompatible visualization type.
+85	Panel not found
+86	Dashboard panel
+87	Edit {value}
+88	Dashboard panel: {title}
+89	Inspect
+90	Aborted
+91	Error
+92	Panel options
+93	Panel options for {title}
+94	[No Title]
+95	Delete from dashboard
+96	Error deleting report definition.
+97	Error disabling schedule.
+98	Error enabling schedule.
+99	Error in visualisation
+100	The text color.
+101	The text color.
+102	An acceptable {css} web font string
+103	Italicize the text?
+104	The line height in pixels
+105	The font size in pixels
+106	Underline the text?
+107	The font weight. For example, {list}, or {end}.
+108	Invalid font weight: '{weight}'
+109	Invalid text alignment: '{align}'
+110	Create a font style.
+111	Gets OpenSearch Dashboards global context
+112	Specify OpenSearch Dashboards generic filters
+113	Updates opensearch dashboards global context
+114	Specify OpenSearch Dashboards free form text query
+115	Specify saved search ID to be used for queries and filters
+116	Specify OpenSearch Dashboards time range filter
+117	default value in case theming info is not available.
+118	default value in case theming info is not available.
+119	Reads a theme setting.
+120	Updates the OpenSearch Dashboards global context.
+121	Specify the name of the variable.
+122	Updates the OpenSearch Dashboards global context.
+123	Specify the name of the variable.
+124	Specify the value for the variable. When unspecified, the input context is used.
+125	Can't typecast "{string}" string to number
+126	Error generating report.
+127	Successfully generated report.
+128	Ingest your data
+129	Add data
+130	Home
+131	Sample data
+132	OpenSearch Documentation
+133	What's New
+134	 To stop collection, 
+135	disable usage data here.
+136	To learn about how usage data helps us manage and improve our products and services, see our 
+137	Privacy Statement.
+138	 To start collection, 
+139	enable usage data here.
+140	Directory
+141	Other
+142	All
+143	Administrative
+144	Other
+145	Explore on my own
+146	When all steps are complete, you're ready to explore your data.
+147	Home
+148	Home
+149	Add data to your cluster from any source, then analyze and visualize it in real time. Use our solutions to add search anywhere, observe your ecosystem, and protect against security threats.
+150	Start by adding your data
+151	Learn more in Documentation
+152	View all on OpenSearch.org
+153	Request failed with status code: {status}
+154	Unable to load tutorials
+155	Manage your data
+156	screenshot of new theme in dark mode
+157	Dismiss
+158	screenshot of new theme in light mode
+159	Advanced Settings
+160	You are now previewing the newest OpenSearch Dashboards theme with improved light and dark modes. You or your administrator can change to the previous theme by visiting {advancedSettingsLink}.
+161	Introducing new OpenSearch Dashboards look & feel
+162	Home
+163	Install sample data to experiment with OpenSearch.
+164	[eCommerce] Average Sales Price
+165	[eCommerce] Average Sold Quantity
+166	[eCommerce] Controls
+167	[eCommerce] Markdown
+168	[eCommerce] Orders
+169	[eCommerce] Promotion Tracking
+170	[eCommerce] Revenue Dashboard
+171	[eCommerce] Sales by Category
+172	[eCommerce] Sales by Gender
+173	[eCommerce] Sales Count Map
+174	[eCommerce] Sold Products per Day
+175	[eCommerce] Top Selling Products
+176	[eCommerce] Total Revenue
+177	Sample eCommerce orders
+178	[Flights] Airline Carrier
+179	[Flights] Airport Connections (Hover Over Airport)
+180	[Flights] Average Ticket Price
+181	[Flights] Controls
+182	[Flights] Delay Buckets
+183	[Flights] Delay Type
+184	[Flights] Delays & Cancellations
+185	[Flights] Departures Count Map
+186	[Flights] Destination Weather
+187	[Flights] Flight Cancellations
+188	[Flights] Flight Count and Average Ticket Price
+189	[Flights] Flight Delays
+190	[Flights] Flight Log
+191	[Flights] Flights Status on Maps Destination Location

@@ -1,0 +1,179 @@
+1	Bộ phân tích chuẩn bị văn bản để đánh chỉ mục. Ví dụ, văn bản HTML thường được bỏ thẻ. Văn bản tiếng Anh thường coi paint, painted, painting là tương đương bằng cách quy chúng về token paint. Bạn có thể dùng thư viện bộ phân tích chuẩn của OpenSearch hoặc tự tạo.
+2	Nghiêng
+3	Chú thích
+4	Mọi thuộc tính dạng JSON bạn thêm ở đây sẽ được gộp vào định nghĩa phép gộp opensearch của mục này. Ví dụ 'shard_size' cho phép gộp terms.
+5	Mọi đối tượng được tạo từ dữ liệu của các nguồn này, gồm Index Pattern, biểu đồ và Observability Panel, đều sẽ bị ảnh hưởng.
+6	Mọi thay đổi chưa lưu sẽ bị mất.
+7	Ai cũng sửa được
+8	Ai cũng xem được
+9	Áp dụng thay đổi
+10	Áp dụng bộ lọc
+11	Áp dụng bộ lọc geo_bounding_box để thu hẹp vùng dữ liệu về khung nhìn bản đồ (có vùng viền)
+12	Áp dụng bộ lọc chung
+13	Hãy áp dụng hoặc bỏ thay đổi trước khi hoàn tất
+14	Hãy áp dụng hoặc bỏ thay đổi trước khi lưu
+15	Tháng 4
+16	Cung tròn
+17	Bạn có chắc muốn xóa "{name}"?
+18	Bạn có chắc muốn ghi đè '{title}'?
+19	Bạn có chắc muốn ghi đè {title}?
+20	Vùng
+21	Không hỗ trợ kiểu đối số: {argument}
+22	Toán tử số học: {operators}
+23	Tăng
+24	Đặt câu hỏi bằng ngôn ngữ tự nhiên về {selectedIndex} để sinh truy vấn
+25	Đặt câu hỏi để sinh tóm tắt.
+26	Gán một biến liên tục cho mỗi trục
+27	Liên kết nguồn dữ liệu OpenSearch
+28	Liên kết nguồn dữ liệu
+29	Liên kết các nguồn dữ liệu
+30	Liên kết nguồn dữ liệu truy vấn trực tiếp
+31	Các nguồn dữ liệu đã liên kết sẽ hiện ở đây
+32	Đối tượng liên quan
+33	Liên kết
+34	Dấu sao
+35	Lúc
+36	Cần ít nhất một nguồn dữ liệu để tạo workspace.
+37	Chuỗi ghi nguồn ở góc dưới bên phải.
+38	Tháng 8
+39	Xác thực
+40	Phương thức xác thực
+41	Tự áp dụng
+42	Tự áp dụng thay đổi trong trình soạn
+43	Đang bật tự áp dụng
+44	Tự mở rộng khoảng
+45	Tự cập nhật biểu đồ mỗi khi thay đổi.
+46	Tự động hóa các tác vụ quản trị định kỳ.
+47	Tự động
+48	Tự động ghi đè khi trùng
+49	Trung bình
+50	Nhóm trung bình
+51	{field} trung bình
+52	TB
+53	Trục tối đa
+54	Trục tối thiểu
+55	Vị trí trục
+56	Thang trục
+57	Lên đầu trang.
+58	Sao lưu và khôi phục index cùng trạng thái của cụm. Thiết lập chính sách để tự động tạo và xóa snapshot.
+59	Sao lưu index.
+60	Nền
+61	Màu nền
+62	Màu nền:
+63	Phản hồi lỗi
+64	Dải
+65	Cột
+66	Cỡ chữ cơ sở (point)
+67	Thiết lập lớp nền
+68	Thiết lập cơ bản
+69	Khớp nhất
+70	Beta
+71	Toán tử bit: {operators}
+72	Tia sét
+73	Quả bom
+74	Toán tử logic (gồm cả toán tử ba ngôi): {operators}
+75	Màu viền
+76	Độ dày viền
+77	Phải đặt cả giá trị dưới và trên
+78	Dưới
+79	Dưới trái
+80	Dải giới hạn
+81	Lề giới hạn
+82	Lề giới hạn phải lớn hơn hoặc bằng 0.
+83	Nhóm
+84	Bucket Script
+85	Số nhóm cần cắt ở đầu chuỗi. Mặc định: 1
+86	Lỗi (bug)
+87	Xây chuỗi thời gian bằng giao diện pipeline trực quan
+88	Xây chuỗi thời gian bằng biểu thức hàm
+89	Xây dựng biểu đồ dữ liệu
+90	Theo
+91	Nếu hạ quyền quản trị viên cuối cùng, chỉ quản trị viên ứng dụng mới quản lý được workspace này
+92	Mặc định trường scripted của OpenSearch Dashboards dùng {painless}, ngôn ngữ script đơn giản và an toàn thiết kế riêng cho OpenSearch. Để truy cập giá trị trong tài liệu, dùng định dạng sau:
+93	Theo chu kỳ, mỗi {period} {unit}, bắt đầu lúc {time}
+94	Nếu xóa quản trị viên cuối cùng, chỉ quản trị viên ứng dụng mới quản lý được workspace này
+95	Mặt nạ CIDR: {mask}
+96	Mặt nạ CIDR
+97	Dấu phân cách CSV
+98	Tính trung bình trượt trên một cửa sổ. Hữu ích để làm mượt chuỗi nhiễu
+99	Tính độ lệch chuẩn trượt trên một cửa sổ. Dùng thuật toán hai lượt đơn giản. Có thể mất độ chính xác số với chuỗi rất dài hoặc giá trị rất lớn.
+100	Không tìm thấy đối tượng đã lưu đích.
+101	Chưa chia sẻ được dạng đối tượng đã lưu cho đến khi {objectType} được lưu.
+102	Không chuyển được chuỗi "{string}" thành số
+103	Không lấy được nguồn dữ liệu
+104	Không lấy được kết nối truy vấn trực tiếp
+105	Không cập nhật được workspace
+106	Số giá trị khác nhau
+107	Đổi kiểu biểu đồ có thể làm mất một số cấu hình trường và bạn có thể phải cấu hình lại. Tiếp tục?
+108	Nối chuỗi được
+109	Đổi mức truy cập
+110	Đổi độ chính xác khi phóng bản đồ
+111	Đổi màu của chuỗi
+112	Đổi tỉ lệ bán kính giữa điểm nhỏ nhất và điểm lớn nhất.
+113	Đổi kiểu biểu đồ
+114	Đã đổi quyền riêng tư của workspace.
+115	Thay đổi giá trị lớn nhất và nhỏ nhất của chuỗi mà giữ nguyên hình dạng
+116	Kiểu biểu đồ
+117	Kiểm tra {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} đã có
+118	Kiểm tra dữ liệu mới
+119	Kiểm tra {useUpdatedUX, select, true {tài nguyên} other {đối tượng}} đã từng được sao chép hoặc nhập chưa.
+120	Kiểm tra trạng thái
+121	Đang kiểm tra dữ liệu OpenSearch
+122	Đang kiểm tra cụm đã bật và đang chạy...
+123	Con
+124	Lớp con phải cài đặt phương thức này để xử lý cập nhật dữ liệu
+125	Chọn nguồn
+126	Chọn cách gộp nhiều kết quả hoặc trường nhiều giá trị thành một số liệu.
+127	Hãy chọn màu hợp lệ.
+128	Hình tròn
+129	Dọn mọi đối tượng augment-vis gắn với biểu đồ đã xóa
+130	Bỏ truy vấn đã lưu hiện tại
+131	Xóa biểu mẫu
+132	Bấm vào đây để xem tài liệu
+133	Bấm hoặc thả vào để thêm
+134	Bấm nút bên dưới để tạo nguồn dữ liệu chú thích.
+135	Bấm để xem chi tiết
+136	Bấm để bắt đầu vẽ hình. Bấm để thêm đỉnh. Bấm đúp để kết thúc.
+137	Bấm để bắt đầu vẽ hình. Bấm đúp để kết thúc.
+138	Nhân bản chuỗi
+139	Nhân bản chuỗi
+140	Đóng Inspector
+141	Đóng tooltip
+142	Kích thước cụm
+143	Cộng tác trên các dự án theo mục đích sử dụng bằng workspace. {hasWorkspace, select, true { Chọn một workspace để bắt đầu.} false {}}
+144	Cộng tác viên
+145	Cộng tác viên
+146	Đã thêm cộng tác viên
+147	Thu gọn {rowDescription}
+148	Màu dạng mã hex html (#123456), tên màu html (red, blue) hoặc giá trị rgba (rgba(255,255,255,1)).
+149	Màu không hợp lệ. Hãy chọn màu hợp lệ.
+150	Màu nhãn trục
+151	Màu của chuỗi dạng hex, ví dụ #c6c6c6 là màu xám nhạt. Nếu chỉ định nhiều \nmàu và có nhiều chuỗi, bạn sẽ được dải màu chuyển, ví dụ "#00B1CC:#00FF94:#FF3A39:#CC1A6F"
+152	Bộ chọn màu ({value}), không hỗ trợ trợ năng
+153	Bộ chọn màu, không hỗ trợ trợ năng
+154	Quy tắc màu
+155	Thang màu
+156	Bảng màu dùng
+157	Màu tô điểm
+158	Màu:
+159	Cột trong tập dữ liệu cần dùng (chỉ số cột hoặc tên cột)
+160	Nhãn cột
+161	Tên cột không hợp lệ
+162	Cột
+163	Bạn chuyển từ phiên bản OpenSearch Dashboards cũ? {lucene} quen thuộc vẫn còn. Biểu thức Lucene khá giống JavaScript nhưng chỉ giới hạn ở phép toán số học, bit và so sánh cơ bản.
+164	Ghi chú
+165	Hàm toán học thông dụng: {operators}
+166	So sánh các phần của một tổng thể
+167	So sánh từng điểm với một số, hoặc với cùng điểm trong chuỗi khác bằng một toán tử, rồi đặt giá trị kết quả nếu điều kiện đúng (có thể kèm else).
+168	Toán tử so sánh: {operators}
+169	Nối chuỗi
+170	Cấu hình và đánh giá tìm kiếm
+171	Cấu hình và quản lý index.
+172	Cấu hình chính sách tự động hóa và kiểm soát truy cập để quản lý dữ liệu.
+173	Cấu hình cách người dùng truy cập dữ liệu trong OpenSearch bằng xác thực, kiểm soát truy cập và nhật ký kiểm toán.
+174	Cấu hình kho lưu trữ từ xa cho snapshot.
+175	Xác nhận mật khẩu mới
+176	Xác nhận mọi thay đổi
+177	Xác nhận ghi đè
+178	Xử lý xung đột
+179	Kết nối Amazon S3

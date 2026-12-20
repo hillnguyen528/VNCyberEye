@@ -1,0 +1,144 @@
+1	\n        Seasonal weight from 0 to 1. Does your data look like a wave?\n        Increasing this will give recent seasons more importance, thus changing the wave form faster.\n        Lowering it will reduce the importance of new seasons, making history more important.\n        
+2	\n        Smoothing weight from 0 to 1.\n        Increasing alpha will make the new series more closely follow the original.\n        Lowering it will make the series smoother
+3	\n        Trending weight from 0 to 1.\n        Increasing beta will make rising/falling lines continue to rise/fall longer.\n        Lowering it will make the function learn the new trend faster
+4	\n      The number of seasons to sample before starting to "predict" in a seasonal series.\n      (Only useful with gamma, Default: all)
+5	\n    Sample the beginning of a series and use it to forecast what should happen\n    via several optional parameters. In general, this doesn't really predict the\n    future, but predicts what should be happening right now according to past data,\n    which can be useful for anomaly detection. Note that nulls will be filled with forecasted values.
+6	\n    [experimental]\n    Pull data from {worldbankUrl} using path to series.\n    The worldbank provides mostly yearly data, and often has no data for the current year.\n    Try {offsetQuery} if you get no data for recent time ranges.
+7	\n    [experimental]\n    Pull data from {worldbankUrl} using the country name and indicator. The worldbank provides\n    mostly yearly data, and often has no data for the current year. Try {offsetQuery} if you get no data for recent\n    time ranges.
+8	 (failed)
+9	 To start collection, 
+10	 To stop collection, 
+11	"{schema}" aggs must run before all other buckets!
+12	"{title}" conflicts with an existing object. Overwrite it?
+13	"{title}" conflicts with multiple existing objects. Overwrite one?
+14	'{indexPatternTitle}' index pattern doesn't have a scripted field called '{fieldName}'
+15	(all features)
+16	**DO NOT USE THIS**. It's fun for debugging fit functions, but you really should use the interval picker
+17	+ {relatedConnections} related
+18	+{itemsOfNumber} more
+19	, 
+20	, {failedCount} had a failure
+21	- Default -
+22	- agg not valid -
+23	/ {total} records
+24	0 report definitions match the search criteria. Search again.
+25	0 reports match the search criteria. Search again
+26	1 day
+27	1 hour
+28	1 month
+29	1 week
+30	1 year
+31	1 {useUpdatedUX, select, true {asset} other {object}} imported
+32	<
+33	< less than
+34	<= less than or equal
+35	> greater than
+36	>= greater than or equal
+37	A collaborator with this ID already exists.
+38	A comma separated list of WMS server supported styles to use. Blank in most cases.
+39	A comma separated list of layers to use.
+40	A comma-separated list of bucket aggregations' names. e.g. significant_terms, terms.\n            Deactivates the specified bucket aggregations from visualizations.
+41	A complete list of apps is in the menu on the left.
+42	A data point click on the visualization
+43	A data point click on the visualization used to trigger external action like show flyout, etc.
+44	A field associated with this object no longer exists in the index pattern.
+45	A goal chart indicates how close you are to your final goal.
+46	A group of words, sized according to their importance
+47	A quick way to set the label for the series. You could also use the .label() function
+48	A range of values on the visualization
+49	A regex with capture group support
+50	A simple visualization
+51	A {indexPatternName} cannot contain spaces or the characters: {characterList}
+52	A {name} with the title '{title}' already exists. Would you like to save anyway?
+53	API Reference
+54	AWS Region, e.g. us-west-2
+55	AWS SigV4
+56	AWS access key
+57	AWS secret key
+58	Aborted
+59	Accelerate
+60	Accelerate query performing through OpenSearch Indexing
+61	Accelerate this object
+62	Acceptable date formats
+63	Accepts
+64	Access Key
+65	Access fields with {code}.
+66	Access level
+67	Action is incompatible
+68	Actions
+69	Add Groups
+70	Add Metric
+71	Add Series
+72	Add Users
+73	Add Y-axis
+74	Add a bucket with "Date Histogram" or "Histogram" aggregation.
+75	Add a compatible data source.
+76	Add a field to start
+77	Add another Group
+78	Add another User
+79	Add at least one data source that will be available in the workspace. If a selected data source has related Direct Query data sources, they will also be available in the workspace.
+80	Add collaborator
+81	Add collaborators
+82	Add collaborators after workspace creation.
+83	Add color
+84	Add control
+85	Add data
+86	Add data source
+87	Add data sources that will be available in the workspace. If a selected data source has related Direct Query data sources, they will also be available in the workspace.
+88	Add data to your cluster from any source, then analyze and visualize it in real time. Use our solutions to add search anywhere, observe your ecosystem, and protect against security threats.
+89	Add entry
+90	Add footer
+91	Add header
+92	Add panel
+93	Add panels
+94	Add range
+95	Add sample data
+96	Add scripted field
+97	Add series
+98	Add sub-{groupNameLabel}
+99	Add tooltip fields
+100	Add value
+101	Add {datasetName}
+102	Add {groupNameLabel}
+103	Add {unitName}
+104	Adding
+105	Adding {datasetName}
+106	Additional field information
+107	Additional fields
+108	Admin
+109	Administrative
+110	Agg config to use for building parent pipeline aggregations
+111	Agg config to use for building sibling pipeline aggregations
+112	Aggregate function
+113	Aggregate type
+114	Aggregate with
+115	Aggregation
+116	Aggregation has errors
+117	Alerts and Insights
+118	Algorithm to use for fitting series to the target time span and interval. Available: {fitFunctions}
+119	Alias
+120	Align
+121	Alignment
+122	All
+123	All docs
+124	All field types
+125	All inline scripting has been disabled in OpenSearch. You must enable inline scripting for at least one language in order to use scripted fields in OpenSearch Dashboards.
+126	All items
+127	All languages
+128	Allow multiple selection
+129	Alpha
+130	Alphabetical
+131	Amazon OpenSearch Serverless
+132	Amazon OpenSearch Service
+133	Amazon S3
+134	An HTTP request has failed to connect. 
+135	An acceptable {css} web font string
+136	An error occured while saving your query{errorMessage}
+137	An error occurred while attempting to delete the selected data sources. Please try it again
+138	An error occurred while trying to use this format configuration: {message}
+139	An index pattern can match a single source, for example, {single}, or {multiple} data sources, {star}.
+140	An index pattern with the title '{title}' already exists.
+141	An opensearch field to split the series on and a limit. E.g., "{hostnameSplitArg}" to get the top 10 hostnames
+142	An opensearch metric agg: avg, sum, min, max, percentiles or cardinality, followed by a field. 
+143	Analyze data in dashboards.
+144	Analyzers

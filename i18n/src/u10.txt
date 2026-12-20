@@ -1,0 +1,123 @@
+1	Think you already have data?
+2	This ID is already added to the list.
+3	This action cannot be undone.
+4	This action permanently removes the object from OpenSearch Dashboards.
+5	This action resets the popularity counter of each field.
+6	This action will delete the following assets:
+7	This action will delete the selected data source connections
+8	This aggregation should only be applied to {link}, it is a shortcut for applying max, derivative and positive only to a field.
+9	This column is not sortable
+10	This connection information is used for reference in tables and when adding to a data source connection
+11	This field is present in your OpenSearch mapping but not in the {hitsLength} documents sampled. You may still be able to visualize it.
+12	This field represents the time that events occurred.
+13	This field uses basic math expressions (see {link}) - Variables are keys on the {params} object, i.e. {paramsName} To access all the data use {paramsValues} for an array of the values and {paramsTimestamps} for an array of the timestamps. {paramsTimestamp} is available for the current bucket's timestamp, {paramsIndex} is available for the current bucket's index, and {paramsInterval}s available for the interval in milliseconds.
+14	This generator is marked as deprecated. Do not supply a createUrl fn.
+15	This generator is not marked as deprecated. Please provide a createUrl fn.
+16	This interval creates buckets that are too large to show in the selected time range, so it has been scaled down.
+17	This interval creates too many buckets to show in the selected time range, so it has been scaled up.
+18	This interval creates {bucketsDescription} to show in the selected time range, so it has been scaled to {bucketIntervalDescription}.
+19	This is a access level button group
+20	This is an internal function that simply returns the input seriesList. Don't use this
+21	This page lists every field in the {indexPatternTitle} index and the field's associated core type as recorded by OpenSearch. To change a field type, use the OpenSearch
+22	This setting controls the timespan used for matching documents.\n                "Entire timerange" will match all the documents selected in the timepicker.\n                "Last value" will match only the documents for the specified interval from the end of the timerange.
+23	This setting determines if a notification will appear every time an update is released
+24	This supports mustache templating. {key} is set to the term.
+25	This title is already in use
+26	This usually means that there was no need to fetch any data or that the element has not yet started fetching data.
+27	This visualization doesn't support any inspectors.
+28	This visualization is experimental and is not subject to the support SLA of official GA features. For feedback, please create an issue in {githubLink}.
+29	This visualization is experimental. The design and implementation are less mature than stable visualizations and might be subject to change.
+30	This visualization is in beta and is subject to change. The design and code is less mature than official GA 
+31	This visualization is in beta and is subject to change. The design and code is less mature than official GA features and is being provided as-is with no warranties. Beta features are not subject to the support SLA of official GA features
+32	This visualization might be changed or removed in a future release and is not subject to the support SLA.
+33	This will discard all changes. Are you sure?
+34	This {objectType} already exists
+35	Threshold line
+36	Threshold value
+37	Thu
+38	Thursday
+39	Tie breaker fields
+40	Tilemap visualization
+41	Time
+42	Time Series
+43	Time field (required)
+44	Time field: '{timeFieldName}'
+45	Time period
+46	Time range
+47	Time when the start of the request has been logged
+48	Timed out generating report ID {reportId}. Try again later.
+49	Timeline error: No expression provided
+50	Timeline expression
+51	Timeline request error
+52	Timeline visualization
+53	Timezone
+54	TinyMath
+55	Title for the plot.
+56	Title must be no longer than 32 characters
+57	Title of the saved object
+58	To
+59	To change the time, use the global time filter above
+60	To learn about how usage data helps us manage and improve our products and services, see our 
+61	To learn more, see
+62	Today so far
+63	Toggle custom extents
+64	Toggle filter label
+65	Toggle legend
+66	Toggle series editor
+67	Toggle sidebar
+68	Toggle {agg} options
+69	Toggle {axisName} options
+70	Toggle {schema} editor
+71	Too many arguments passed to: {functionName}
+72	Tooltip
+73	Top
+74	Top Hit
+75	Top N
+76	Top left
+77	Top right
+78	Top {n} values
+79	Total function
+80	Transform
+81	Trigonometric library functions: {operators}
+82	True
+83	Truncate
+84	Try out different search techniques
+85	Trying to initialize aggs without index pattern
+86	Tue
+87	Turning this off only shows the shapes that were matched with a corresponding term.
+88	Turns on/off warnings. When turned on, a warning will be shown if not all labels could be displayed.
+89	Turns on/off warnings. When turned on, warning will be shown for each term that cannot be matched to a shape in the vector layer based on the join field. When turned off, these warnings will be turned off.
+90	Type and then hit "ENTER"
+91	Type of the saved object
+92	Types
+93	URL template
+94	URL template help
+95	Unable find {useUpdatedUX, select, true {assets} other {saved objects}}
+96	Unable to add {errorsLength} of {savedObjectsLength} OpenSearch Dashboards objects, Error: {errorMessage}
+97	Unable to completely restore the URL, be sure to use the share functionality.
+98	Unable to copy {useUpdatedUX, select, true {{errorCount, plural, one {# asset} other {# assets}}} other {{errorCount, plural, one {# saved object} other {# saved objects}}}}.
+99	Unable to create short URL. Error: {errorMessage}
+100	Unable to delete saved objects
+101	Unable to delete the Data Source due to some errors. Please try it again.
+102	Unable to delete {entityName}(s)
+103	Unable to delete {useUpdatedUX, select, true {assets} other {saved objects}}
+104	Unable to fetch existing data sources
+105	Unable to fetch range min and max, error: {errorMessage}
+106	Unable to fetch some resources.
+107	Unable to fetch terms, error: {errorMessage}
+108	Unable to find a default datasource. Please set a new default datasource.
+109	Unable to find default index
+110	Unable to find existing data sources
+111	Unable to find the Data Source.
+112	Unable to find tutorial {tutorialId}
+113	Unable to find {useUpdatedUX, select, true {asset} other {saved object}}
+114	Unable to generate export
+115	Unable to install sample data set: {name}
+116	Unable to load index_pattern fields
+117	Unable to load sample data sets list
+118	Unable to load saved query {savedQueryId}
+119	Unable to load tutorials
+120	Unable to render without data
+121	Unable to retrieve max and min values to auto-scale histogram buckets. This may lead to poor visualization performance.
+122	Unable to save index patterns
+123	Unable to save visualizations

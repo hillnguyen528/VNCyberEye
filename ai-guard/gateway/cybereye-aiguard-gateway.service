@@ -1,0 +1,24 @@
+[Unit]
+Description=CyberEye-aiguard Gateway — quét DLP nội dung gửi tới dịch vụ AI
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=cybereye-aigw
+Group=cybereye-aigw
+ExecStart=/usr/local/bin/cybereye-aiguard gateway -config /etc/cybereye-aiguard-gateway/gateway.yml
+# Khoá thật của đơn vị: ANTHROPIC_API_KEY=… OPENAI_API_KEY=… GEMINI_API_KEY=… (chmod 600, chủ root)
+EnvironmentFile=/etc/cybereye-aiguard-gateway/keys.env
+Restart=always
+RestartSec=3
+LogsDirectory=cybereye-aiguard-gateway
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/log/cybereye-aiguard-gateway
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

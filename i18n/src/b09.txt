@@ -1,0 +1,129 @@
+1	[Flights] Global Flight Dashboard
+2	[Flights] Markdown Instructions
+3	[Flights] Origin Country vs. Destination Country
+4	[Flights] Total Flight Cancellations
+5	[Flights] Total Flight Delays
+6	[Flights] Total Flights
+7	Sample flight data
+8	[Logs] File Type Scatter Plot
+9	[Logs] Goals
+10	[Logs] Heatmap
+11	[Logs] Host, Visits and Bytes Table
+12	[Logs] Input Controls
+13	[Logs] Markdown Instructions
+14	[Logs] Response Codes Over Time + Annotations
+15	[Logs] Source and Destination Sankey Chart
+16	[Logs] Unique Visitors vs. Average Bytes
+17	[Logs] Visitors by OS
+18	[Logs] Visitors Map
+19	[Logs] Web Traffic
+20	Sample web logs
+21	Sample Observability Logs, Traces, and Metrics
+22	{name} installed
+23	Unable to install sample data set: {name}
+24	Unable to load sample data sets list
+25	Unable to uninstall sample data set: {name}
+26	{name} uninstalled
+27	Add {datasetName}
+28	Add data
+29	Adding {datasetName}
+30	Adding
+31	Dashboard
+32	Add {datasetName}
+33	Add data
+34	Unable to verify dataset status, error: {statusMsg}
+35	Remove {datasetName}
+36	Remove
+37	Removing {datasetName}
+38	Removing
+39	View {datasetName}
+40	View data
+41	Configure and evaluate search
+42	Try out different search techniques
+43	Hide Get started with Search
+44	Show Get started with Search
+45	Page settings
+46	Analyzers prepare text for indexing. For example, HTML text typically has its tags removed. English text typically treats paint, painted, and painting as equivalent by mapping them all to the token paint. You can use OpenSearch’s extensive library of standard analyzers or create your own.
+47	Analyzers
+48	For many uses, lexical and semantic search are complementary: lexical search performs better on highly specific queries, while semantic search performs better on broader queries. Hybrid search runs both search types and combines the results, generally producing better results than either one separately.
+49	Hybrid search
+50	Neural sparse search combines many of the advantages of lexical and semantic search.
+51	Neural sparse search
+52	Using semantic vector search, you can search for documents similar to your query in a vector space. With OpenSearch’s neural search capability, you specify an embedding model, and OpenSearch manages the operational complexity for you.
+53	Semantic vector search
+54	Lexical or keyword search matches documents based on exact words or phrases. Search the text using human-friendly query string query syntax or create complex, customizable queries using Query DSL—the OpenSearch query language.
+55	Text search
+56	Explore search capabilities and functionality of OpenSearch.
+57	Create a document collection (an index) to query your data.
+58	Explore data to uncover and discover insights.
+59	Set up search
+60	Overview
+61	Search Overview
+62	Get familiar with Discover
+63	Working with indexes
+64	Run queries in the Dev Tools Console
+65	Explore data
+66	Documentation
+67	Documentation
+68	Creating dashboards
+69	Building data visualizations
+70	OpenSearch Dashboards quickstart
+71	Getting started
+72	Get familiar with Log Explorer
+73	Explore prometheus metrics
+74	Observability
+75	Dive into traces and spans
+76	Core concepts to get you started with OpenSearch.
+77	Get started by ingesting data to access robust and visual data exploration capabilities. Not ready to ingest data yet? Use our sample data to explore and get familiar with OpenSearch capabilities.
+78	Explore image
+79	Discover documentation
+80	Discover makes it simple to query, filter, and visualize your data for intuitive and in-depth data analysis.
+81	Discover makes it simple to query, filter, and visualize your data for intuitive and in-depth data analysis.
+82	Ingest data
+83	Ingestion Documentation
+84	Filter, enrich, transform, normalize, and aggregate data for analytics and visualization.
+85	Filter, enrich, transform, normalize, and aggregate data for analytics and visualization.
+86	Sample data image
+87	Manage sample data
+88	These sample data sets allow you to explore dashboards, visualizations and features without needing to ingest your own data.
+89	These sample data sets allow you to explore dashboards, visualizations and features without needing to ingest your own data.
+90	Get started by ingesting data to access robust and visual data exploration capabilities. Not ready to ingest data yet? Use our sample data to explore and get familiar with OpenSearch capabilities.
+91	Pick your solution
+92	Add data
+93	Elastic Cloud
+94	Add sample data
+95	Explore sample data, visualizations, and dashboards.
+96	Sample Data
+97	Copy snippet
+98	Check status
+99	Customize your code snippets
+100	No data found
+101	Status Check
+102	Success
+103	toggle command parameters visibility
+104	Instructions Type
+105	Beta
+106	screenshot of primary dashboard.
+107	View exported fields
+108	Unable to find tutorial {tutorialId}
+109	{savedObjectsLength} saved objects successfully added
+110	Confirm overwrite
+111	Load OpenSearch Dashboards objects
+112	Imports index pattern, visualizations and pre-defined dashboards.
+113	{overwriteErrorsLength} of {savedObjectsLength} objects already exist. Click 'Confirm overwrite' to import and overwrite existing objects. Any changes to the objects will be lost.
+114	Load OpenSearch Dashboards objects
+115	Request failed, Error: {message}
+116	Unable to add {errorsLength} of {savedObjectsLength} OpenSearch Dashboards objects, Error: {errorMessage}
+117	Self managed
+118	Unexpected status check state {statusCheckState}
+119	Unhandled instruction type {visibleInstructions}
+120	Get started with sample data, visualizations, and dashboards.
+121	Add sample data
+122	Dismiss get started section on search overview page
+123	Use New Home Page
+124	Organize multiple indexes under virtual index names.
+125	Define components for your index templates.
+126	Organize multiple indexes under virtual index names.
+127	Manage your indexes with state polices, templates and aliases. You can also roll up or transform your indexes.
+128	Set up automatic data snapshots.
+129	Automate periodic administrative tasks.

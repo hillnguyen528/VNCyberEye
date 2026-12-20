@@ -1,0 +1,90 @@
+1	1 phút
+2	1 giây
+3	Đối tượng khoảng xác định các nhóm giá trị được tô màu khác nhau.
+4	Hãy thay đổi gì đó trước khi lưu.
+5	Ai cũng xem và sửa được tài nguyên workspace.
+6	Ai cũng xem được tài nguyên workspace.
+7	Điều hướng ứng dụng
+8	Giao diện
+9	Đang tắt tự áp dụng
+10	Đang dùng khoảng tự động
+11	Chuông
+12	Dưới phải
+13	Theo chu kỳ
+14	Phép tính
+15	Đổi kiểu
+16	Chọn một hoặc nhiều lĩnh vực trọng tâm
+17	Bấm để bắt đầu vẽ hình chữ nhật. Di chuột để chỉnh kích thước. Bấm để kết thúc.
+18	Tạo bản sao dashboard
+19	Tạo panel mới trên dashboard này
+20	Tạo mapping và thiết lập định sẵn cho index mới.
+21	Tùy chỉnh giao diện ứng dụng, thay đổi cách hoạt động của tính năng và hơn thế.
+22	Nét đứt
+23	Khám phá và trực quan hóa dữ liệu
+24	Đang dùng index pattern mặc định. Để truy vấn mọi index, dùng *
+25	Sửa trường này
+26	Đang sửa dashboard mới (chưa lưu)
+27	Đang sửa {title} (chưa lưu)
+28	Hãy nhập tên hợp lệ.
+29	Bị loại trừ
+30	Giá trị trường
+31	Lọc kiểu trường
+32	Tên bộ lọc
+33	Định dạng dùng cho phép gộp nhóm này
+34	Lớn hơn hoặc bằng
+35	Chọn độ bão hòa và giá trị của chế độ màu HSV
+36	Heap đã dùng
+37	ID của index pattern
+38	Ảnh
+39	Index và alias
+40	Ảnh nạp dữ liệu
+41	Cỡ nhãn
+42	Cuối
+43	Học kiến thức cơ bản về OpenSearch
+44	Chữ thường
+45	Quản lý cách biến đổi dữ liệu và nạp vào cụm
+46	Xung đột mapping
+47	Tháng 3
+48	Markdown cần hiển thị
+49	Gộp với truy vấn đang có
+50	Thứ Hai
+51	Tên biến giao diện cần đọc.
+52	Ghi đè {name}?
+53	Tốc độ dương của {field}
+54	Nhấn Enter để bắt đầu chỉnh sửa.
+55	Trường thời gian chính
+56	Truy vấn
+57	Query DSL
+58	Đọc và ghi
+59	Làm mới danh sách trường?
+60	Thang xác định cỡ chữ của từ
+61	Lịch
+62	Script cho trường
+63	Giây
+64	Chia sẻ dashboard
+65	Giá trị tín hiệu
+66	Bỏ qua
+67	Làm mượt
+68	Index pattern chuẩn
+69	Đầu khoảng
+70	Bắt đầu với dữ liệu mẫu
+71	Chuyển sang chế độ sửa
+72	Căn lề chữ theo chiều ngang.
+73	Số tài liệu khớp truy vấn.
+74	Chưa có truy vấn đã lưu nào.
+75	Khoảng thời gian dùng cho phép gộp nhóm này
+76	Khoảng thời gian tính tương đối từ ngày tạo báo cáo theo kích hoạt báo cáo.
+77	Giá trị hàng đầu
+78	Thứ Ba
+79	Mẫu URL
+80	Xem các index được quản lý bởi chính sách Index State Management (ISM).
+81	Trực quan hóa và phân tích
+82	Từ đầu tuần đến nay
+83	Làm việc với dữ liệu
+84	dashboard
+85	ngày
+86	có lỗi
+87	phút
+88	mỗi mili giây
+89	biểu đồ
+90	{queryTime}ms

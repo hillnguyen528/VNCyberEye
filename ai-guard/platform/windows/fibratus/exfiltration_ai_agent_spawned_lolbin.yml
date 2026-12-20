@@ -1,0 +1,39 @@
+# CyberEye-aiguard — rule Fibratus (Windows, ETW thời gian thực)
+# Bổ sung cho cybereye-aiguard.exe: bắt được cả tiến trình sống rất ngắn mà vòng quét 3 giây bỏ lỡ.
+# Cài: copy các file *.yml vào %PROGRAMFILES%\Fibratus\Rules\ ; bật alertsenders.eventlog trong fibratus.yml
+#      → Wazuh đọc kênh Application (provider Fibratus) → rule 100370.
+# Lưu ý: CHƯA kiểm thử trên Windows 11 thật — chạy `fibratus rules validate` trước khi triển khai.
+# Không đưa %ps.child.cmdline vào output để tránh lộ prompt người dùng.
+
+name: CyberEye-aiguard - AI agent spawned high-risk LOLBin
+id: 27c107ec-97fd-4474-850d-5f2e283a1b13
+version: 1.0.0
+description: |
+  AI Agent (hoặc shell do AI Agent mở) chạy công cụ tải/gửi dữ liệu hay thực thi gián tiếp —
+  dấu hiệu prompt injection, agent bị lợi dụng hoặc rò rỉ dữ liệu.
+labels:
+  tactic.id: TA0010
+  tactic.name: Exfiltration
+  tactic.ref: https://attack.mitre.org/tactics/TA0010/
+condition: >
+  spawn_process
+    and
+  ps.child.name iin
+    (
+      'certutil.exe', 'bitsadmin.exe', 'mshta.exe', 'rundll32.exe', 'regsvr32.exe',
+      'wscript.exe', 'cscript.exe', 'curl.exe', 'scp.exe', 'sftp.exe', 'ftp.exe'
+    )
+    and
+  (
+    ps.cmdline imatches ('*@anthropic-ai*', '*@openai\\codex*', '*@google\\gemini-cli*', '*opencode*')
+      or
+    ps.parent.cmdline imatches ('*@anthropic-ai*', '*@openai\\codex*', '*@google\\gemini-cli*', '*opencode*')
+      or
+    ps.name iin ('claude.exe', 'codex.exe', 'opencode.exe', 'aider.exe', 'gemini.exe')
+      or
+    ps.parent.name iin ('claude.exe', 'codex.exe', 'opencode.exe', 'aider.exe', 'gemini.exe')
+  )
+output: >
+  CyberEye-aiguard: AI Agent %ps.name chạy %ps.child.name (%ps.child.exe)
+severity: high
+min-engine-version: 2.0.0

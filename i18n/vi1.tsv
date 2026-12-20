@@ -1,0 +1,170 @@
+core.ui.primaryNavSection.screenReaderLabel	Liên kết điều hướng chính, {category}
+core.ui.primaryNavSection.undockAriaLabel	Bỏ ghim menu chính
+core.ui.primaryNavSection.undockLabel	Bỏ ghim menu
+core.ui.recentLinks.linkItem.screenReaderLabel	{recentlyAccessedItemLinklabel}, loại: {pageType}
+core.ui.recentlyViewed	Xem gần đây
+core.ui.recentlyViewedAriaLabel	Liên kết xem gần đây
+core.ui.securityNavList.label	Bảo mật
+core.ui.visualizeAndReport.label	Trực quan hóa và báo cáo
+data.common.dql.errors.endOfInputText	cuối chuỗi nhập
+data.common.dql.errors.fieldNameText	tên trường
+data.common.dql.errors.literalText	giá trị hằng
+data.common.dql.errors.syntaxError	Cần {expectedList} nhưng gặp {foundInput}.
+data.common.dql.errors.valueText	giá trị
+data.common.dql.errors.whitespaceText	khoảng trắng
+data.dataSelector.defaultTitle	Chọn dữ liệu
+data.dataSelector.indexPatternsGroupLabel	Index pattern
+data.dataSelector.recentDatasetsGroupLabel	Dữ liệu chọn gần đây
+data.datasource.selectADatasource	Chọn nguồn dữ liệu
+data.datasource.selector.refreshDataSources	Làm mới bộ chọn dữ liệu
+data.datasource.type.openSearchDefault	OpenSearch mặc định
+data.datasource.type.openSearchDefaultDisplayName	Index pattern
+data.dqlLanguage.docLink	Tài liệu DQL
+data.dqlLanguage.sampleQuery.articleTitleContainsWind	Trường bắt đầu bằng article và kết thúc bằng title chứa từ wind. Khớp trường article title.
+data.dqlLanguage.sampleQuery.descriptionFieldExists	Các tài liệu có trường description.
+data.dqlLanguage.sampleQuery.titleContainsPhraseWindRises	Trường title chứa cụm wind rises.
+data.dqlLanguage.sampleQuery.titleContainsWind	Trường title chứa từ wind.
+data.dqlLanguage.sampleQuery.titleContainsWindOrWindy	Trường title chứa từ wind hoặc windy.
+data.dqlLanguage.sampleQuery.titleFieldsContainWind	Mọi trường bắt đầu bằng title (ví dụ title và title.keyword) chứa từ wind
+data.dqlLanguage.sampleQuery.titleKeywordExactMatch	Trường title.keyword khớp chính xác The wind rises.
+data.explorer.datasetSelector.advancedSelector.cancel	Hủy
+data.explorer.datasetSelector.advancedSelector.configurator.datasetLabel	Dữ liệu
+data.explorer.datasetSelector.advancedSelector.configurator.description	Cấu hình dữ liệu đã chọn theo các tham số có sẵn.
+data.explorer.datasetSelector.advancedSelector.configurator.indexPatternTimeFieldLabel	Trường thời gian
+data.explorer.datasetSelector.advancedSelector.configurator.indexedViewHelpText	Chọn indexed view để truy vấn nhanh hơn.
+data.explorer.datasetSelector.advancedSelector.configurator.indexedViewLabel	Indexed view có sẵn
+data.explorer.datasetSelector.advancedSelector.configurator.languageLabel	Ngôn ngữ
+data.explorer.datasetSelector.advancedSelector.configurator.showAvailableIndexedViewsLabel	Truy vấn indexed view
+data.explorer.datasetSelector.advancedSelector.configurator.timeField.noTimeFieldOptionLabel	Không dùng bộ lọc thời gian
+data.explorer.datasetSelector.advancedSelector.configurator.timeFieldLabel	Trường thời gian
+data.explorer.datasetSelector.advancedSelector.configurator.title	Bước 2: Cấu hình dữ liệu
+data.explorer.datasetSelector.advancedSelector.confirm	Chọn dữ liệu
+data.explorer.datasetSelector.advancedSelector.dataSourceManagement.title	Quản lý nguồn dữ liệu
+data.explorer.datasetSelector.advancedSelector.datasetTable.multipleItemTypeMessage	Các tập dữ liệu được chọn phải cùng loại.
+data.explorer.datasetSelector.advancedSelector.description	Chọn trong các mục bạn được phép dùng.
+data.explorer.datasetSelector.advancedSelector.lastUpdatedTime	Cập nhật lần cuối: {timestamp}.
+data.explorer.datasetSelector.advancedSelector.loadMore	Tải thêm
+data.explorer.datasetSelector.advancedSelector.next	Tiếp
+data.explorer.datasetSelector.advancedSelector.previous	Quay lại
+data.explorer.datasetSelector.advancedSelector.refreshCacheButton	Làm mới bộ nhớ đệm
+data.explorer.datasetSelector.advancedSelector.title.step1	Bước 1: Chọn dữ liệu
+data.filter.applyFilterActionTitle	Áp dụng bộ lọc cho khung nhìn hiện tại
+data.filter.applyFilters.popupHeader	Chọn bộ lọc để áp dụng
+data.filter.applyFiltersPopup.cancelButtonLabel	Hủy
+data.filter.applyFiltersPopup.saveButtonLabel	Áp dụng
+data.filter.filterBar.addFilterButtonLabel	Thêm bộ lọc
+data.filter.filterBar.deleteFilterButtonLabel	Xóa
+data.filter.filterBar.disableFilterButtonLabel	Tạm tắt
+data.filter.filterBar.disabledFilterPrefix	Đã tắt
+data.filter.filterBar.editFilterButtonLabel	Sửa bộ lọc
+data.filter.filterBar.enableFilterButtonLabel	Bật lại
+data.filter.filterBar.excludeFilterButtonLabel	Loại trừ kết quả
+data.filter.filterBar.fieldNotFound	Không tìm thấy trường {key} trong index pattern {indexPattern}
+data.filter.filterBar.filterItemBadgeAriaLabel	Thao tác bộ lọc
+data.filter.filterBar.filterItemBadgeIconAriaLabel	Xóa
+data.filter.filterBar.includeFilterButtonLabel	Chỉ lấy kết quả này
+data.filter.filterBar.indexPatternSelectPlaceholder	Chọn index pattern
+data.filter.filterBar.labelErrorInfo	Không tìm thấy index pattern {indexPattern}
+data.filter.filterBar.labelErrorText	Lỗi
+data.filter.filterBar.labelWarningInfo	Trường {fieldName} không có trong khung nhìn hiện tại
+data.filter.filterBar.labelWarningText	Cảnh báo
+data.filter.filterBar.moreFilterActionsMessage	Bộ lọc: {innerText}. Chọn để xem thêm thao tác.
+data.filter.filterBar.negatedFilterPrefix	KHÔNG
+data.filter.filterBar.pinFilterButtonLabel	Ghim cho mọi ứng dụng
+data.filter.filterBar.pinnedFilterPrefix	Đã ghim
+data.filter.filterBar.unpinFilterButtonLabel	Bỏ ghim
+data.filter.filterEditor.cancelButtonLabel	Hủy
+data.filter.filterEditor.createCustomLabelInputLabel	Nhãn tùy chỉnh
+data.filter.filterEditor.createCustomLabelSwitchLabel	Đặt nhãn tùy chỉnh?
+data.filter.filterEditor.doesNotExistOperatorOptionLabel	không tồn tại
+data.filter.filterEditor.editFilterPopupTitle	Sửa bộ lọc
+data.filter.filterEditor.editFilterValuesButtonLabel	Sửa giá trị bộ lọc
+data.filter.filterEditor.editQueryDslButtonLabel	Sửa dạng Query DSL
+data.filter.filterEditor.existsOperatorOptionLabel	tồn tại
+data.filter.filterEditor.falseOptionLabel	sai
+data.filter.filterEditor.fieldSelectLabel	Trường
+data.filter.filterEditor.fieldSelectPlaceholder	Chọn trường trước
+data.filter.filterEditor.indexPatternSelectLabel	Index pattern
+data.filter.filterEditor.isBetweenOperatorOptionLabel	nằm trong khoảng
+data.filter.filterEditor.isNotBetweenOperatorOptionLabel	không nằm trong khoảng
+data.filter.filterEditor.isNotOneOfOperatorOptionLabel	không thuộc
+data.filter.filterEditor.isNotOperatorOptionLabel	khác
+data.filter.filterEditor.isOneOfOperatorOptionLabel	thuộc một trong
+data.filter.filterEditor.isOperatorOptionLabel	bằng
+data.filter.filterEditor.operatorSelectLabel	Toán tử
+data.filter.filterEditor.operatorSelectPlaceholderSelect	Chọn
+data.filter.filterEditor.operatorSelectPlaceholderWaiting	Đang chờ
+data.filter.filterEditor.queryDslLabel	OpenSearch Query DSL
+data.filter.filterEditor.rangeEndInputPlaceholder	Cuối khoảng
+data.filter.filterEditor.rangeInputLabel	Khoảng
+data.filter.filterEditor.rangeStartInputPlaceholder	Đầu khoảng
+data.filter.filterEditor.saveButtonLabel	Lưu
+data.filter.filterEditor.trueOptionLabel	đúng
+data.filter.filterEditor.valueInputLabel	Giá trị
+data.filter.filterEditor.valueInputPlaceholder	Nhập giá trị
+data.filter.filterEditor.valueSelectPlaceholder	Chọn giá trị
+data.filter.filterEditor.valuesSelectLabel	Các giá trị
+data.filter.filterEditor.valuesSelectPlaceholder	Chọn các giá trị
+data.filter.options.addFiltersButtonLabel	Thêm bộ lọc
+data.filter.options.changeAllFiltersButtonLabel	Thay đổi mọi bộ lọc
+data.filter.options.deleteAllFiltersButtonLabel	Xóa tất cả
+data.filter.options.disableAllFiltersButtonLabel	Tắt tất cả
+data.filter.options.enableAllFiltersButtonLabel	Bật tất cả
+data.filter.options.invertDisabledFiltersButtonLabel	Đảo bật/tắt
+data.filter.options.invertNegatedFiltersButtonLabel	Đảo lấy/loại trừ
+data.filter.options.pinAllFiltersButtonLabel	Ghim tất cả
+data.filter.options.savedQueriesButtonLabel	Truy vấn đã lưu
+data.filter.options.unpinAllFiltersButtonLabel	Bỏ ghim tất cả
+data.indexPatterns.editIndexPattern	Sửa index pattern
+data.indexPatterns.ensureDefaultIndexPattern.bannerLabel	Để xem và khám phá dữ liệu trong OpenSearch Dashboards, bạn cần tạo index pattern để lấy dữ liệu từ OpenSearch.
+data.indexPatterns.fetchFieldErrorTitle	Lỗi khi lấy danh sách trường của index pattern {title} (ID: {id})
+data.indexPatterns.fetchFieldSaveErrorTitle	Lỗi khi lưu sau khi lấy danh sách trường của index pattern {title} (ID: {id})
+data.indexPatterns.unableWriteLabel	Không ghi được index pattern! Hãy tải lại trang để lấy thay đổi mới nhất.
+data.indexPatterns.warningText	Đang truy vấn mọi index khớp {index}. Nên chuyển {title} sang index pattern dạng ký tự đại diện.
+data.indexPatterns.warningTitle	Đã bỏ hỗ trợ index pattern theo khoảng thời gian
+data.luceneLanguage.docLink	Tài liệu Lucene
+data.luceneLanguage.sampleQuery.articleTitleContainsWind	Trường bắt đầu bằng article và kết thúc bằng title chứa từ wind. Khớp trường article title.
+data.luceneLanguage.sampleQuery.descriptionFieldExists	Các tài liệu có trường description.
+data.luceneLanguage.sampleQuery.titleContainsPhraseWindRises	Trường title chứa cụm wind rises.
+data.luceneLanguage.sampleQuery.titleContainsWind	Trường title chứa từ wind.
+data.luceneLanguage.sampleQuery.titleContainsWindOrWindy	Trường title chứa từ wind hoặc windy.
+data.luceneLanguage.sampleQuery.titleFieldsContainWind	Mọi trường bắt đầu bằng title (ví dụ title và title.keyword) chứa từ wind
+data.luceneLanguage.sampleQuery.titleKeywordExactMatch	Trường title.keyword khớp chính xác The wind rises.
+data.noDataPopover.content	Khoảng thời gian này không có dữ liệu. Hãy mở rộng hoặc chỉnh khoảng thời gian để xem thêm trường và tạo biểu đồ.
+data.noDataPopover.dismissAction	Không hiện lại
+data.noDataPopover.subtitle	Mẹo
+data.noDataPopover.title	Không có dữ liệu
+data.openSavedQueryFlyout.queryCopied.text	Dán truy vấn vào trình soạn thảo để sửa và chạy.
+data.openSavedQueryFlyout.queryCopied.title	Đã sao chép truy vấn
+data.openSavedQueryFlyout.queryTable.noQueryFoundText	Không có truy vấn đã lưu.
+data.openSavedQueryFlyout.searchBarPlaceholder	Tìm kiếm
+data.query.languageService.queryResults.completeNoTime	Hoàn tất
+data.query.languageService.queryResults.completeTimeInMilliseconds	Hoàn tất trong {timeMS} ms
+data.query.languageService.queryResults.completeTimeInSeconds	Hoàn tất trong {time} giây
+data.query.languageService.queryResults.error	Lỗi
+data.query.languageService.queryResults.loadTime	Đang tải {time} giây
+data.query.languageService.queryResults.message	Thông điệp:
+data.query.queryBar.DQLNestedQuerySyntaxInfoDocLinkText	tài liệu
+data.query.queryBar.DQLNestedQuerySyntaxInfoOptOutText	Không hiện lại
+data.query.queryBar.DQLNestedQuerySyntaxInfoText	Có vẻ bạn đang truy vấn trường lồng nhau (nested). Có nhiều cách viết cú pháp DQL cho truy vấn lồng nhau tùy kết quả mong muốn. Xem thêm trong {link}.
+data.query.queryBar.DQLNestedQuerySyntaxInfoTitle	Cú pháp DQL cho truy vấn lồng nhau
+data.query.queryBar.comboboxAriaLabel	Tìm kiếm và lọc trang {pageType}
+data.query.queryBar.dqlFullLanguageName	Ngôn ngữ truy vấn OpenSearch Dashboards
+data.query.queryBar.dqlLanguageName	DQL
+data.query.queryBar.dqlOffLabel	Tắt
+data.query.queryBar.dqlOnLabel	Bật
+data.query.queryBar.dqlSyntaxOptionsDescription	{docsLink} (DQL) có cú pháp truy vấn đơn giản và hỗ trợ trường scripted.
+data.query.queryBar.luceneFullLanguageName	Lucene
+data.query.queryBar.luceneLanguageName	Lucene
+data.query.queryBar.luceneSyntaxOptionsDescription	{docsLink} là cú pháp tìm kiếm mạnh, cho phép lấy dữ liệu chính xác nhờ toán tử logic, ký tự đại diện và tìm theo trường. Lucene đặc biệt phù hợp cho tìm kiếm toàn văn trên dữ liệu có cấu trúc và phi cấu trúc, từ tra cứu tài liệu đến phân tích log.
+data.query.queryBar.luceneSyntaxWarningMessage	Có vẻ bạn đang dùng cú pháp Lucene trong khi đang chọn DQL. Xem tài liệu DQL {link}.
+data.query.queryBar.luceneSyntaxWarningOptOutText	Không hiện lại
+data.query.queryBar.luceneSyntaxWarningTitle	Cảnh báo cú pháp Lucene
+data.query.queryBar.querySubmitButtonLabel	Chạy truy vấn
+data.query.queryBar.searchInputAriaLabel	Gõ để tìm kiếm và lọc trang {pageType}
+data.query.queryBar.searchInputPlaceholder	Tìm kiếm
+data.query.queryBar.switchQueryLanguageButtonLabel	Đổi ngôn ngữ truy vấn
+data.query.queryBar.syntaxOptionsDescription.docsLinkText	tại đây
+data.query.queryBar.syntaxOptionsLongDescription	{docsLink} (DQL) có cú pháp truy vấn đơn giản và hỗ trợ trường scripted. Nếu tắt DQL, OpenSearch Dashboards sẽ dùng Lucene.
+data.query.queryBar.syntaxOptionsTitle	Tùy chọn cú pháp
+data.queryControls.languageReference	Tham khảo ngôn ngữ

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: canh-bao-100404-nghia-la-gi
+expected_outcome: |
+  Giải thích 100404: gateway đã CHẶN câu hỏi chứa tài liệu TỐI MẬT/TUYỆT MẬT gửi tới AI bên ngoài; dữ liệu chưa ra ngoài; nên làm việc với người dùng, kiểm tra lặp lại (100408), nhận/đóng cảnh báo với kết luận.

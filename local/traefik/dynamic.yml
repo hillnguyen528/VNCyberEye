@@ -1,0 +1,30 @@
+# Traefik local — cùng cách định tuyến như máy chủ (soc.example.com), tên miền local: vncybereye.localhost
+# Chứng chỉ: local/tls.sh (CA local chỉ ký được cho localhost). Dashboard + SSO nói HTTP trong mạng traefik_proxy.
+tls:
+  stores:
+    default:
+      defaultCertificate: { certFile: /certs/soc.pem, keyFile: /certs/soc-key.pem }
+  options:
+    default: { minVersion: VersionTLS12 }
+http:
+  routers:
+    vce-sso:
+      rule: Host(`vncybereye.localhost`) && PathPrefix(`/sso`)
+      entryPoints: [websecure]
+      service: vce-sso
+      middlewares: [vce-hsts]
+      tls: {}
+    vce:
+      rule: Host(`vncybereye.localhost`)
+      entryPoints: [websecure]
+      service: vce-dashboard
+      middlewares: [vce-hsts]
+      tls: {}
+  middlewares:
+    vce-hsts:
+      headers: { stsSeconds: 31536000 }
+  services:
+    vce-dashboard:
+      loadBalancer: { servers: [{ url: "http://vncybereye-dashboard:5601" }] }
+    vce-sso:
+      loadBalancer: { servers: [{ url: "http://vncybereye-sso:8080" }] }

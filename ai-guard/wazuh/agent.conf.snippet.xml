@@ -1,0 +1,55 @@
+<!--
+  CyberEye-aiguard — thêm vào /var/ossec/etc/shared/<nhóm>/agent.conf trên Wazuh manager.
+  Thuộc tính os khớp chuỗi uname của agent (Windows / Darwin / Linux).
+  Đặt kèm aiguard-policy.yml + aiguard-policy.yml.sig vào cùng thư mục shared/<nhóm>/
+  → manager tự đồng bộ chính sách về mọi agent trong nhóm.
+-->
+<agent_config os="Windows">
+  <localfile>
+    <log_format>json</log_format>
+    <location>C:\ProgramData\VNCyberEye\aiguard\events.json</location>
+  </localfile>
+  <!-- Fibratus (ETW) ghi cảnh báo vào Application log -->
+  <localfile>
+    <location>Application</location>
+    <log_format>eventchannel</log_format>
+    <query>Event/System[Provider[@Name='Fibratus']]</query>
+  </localfile>
+  <!-- WDAC: 3076 = audit, 3077 = đã chặn -->
+  <localfile>
+    <location>Microsoft-Windows-CodeIntegrity/Operational</location>
+    <log_format>eventchannel</log_format>
+    <query>Event/System[EventID=3076 or EventID=3077]</query>
+  </localfile>
+</agent_config>
+
+<agent_config os="Darwin">
+  <localfile>
+    <log_format>json</log_format>
+    <location>/Library/Logs/VNCyberEye/aiguard-events.json</location>
+  </localfile>
+  <!-- Santa: sự kiện chặn thực thi -->
+  <localfile>
+    <log_format>syslog</log_format>
+    <location>/var/db/santa/santa.log</location>
+  </localfile>
+</agent_config>
+
+<agent_config os="Linux">
+  <localfile>
+    <log_format>json</log_format>
+    <location>/var/log/vncybereye-aiguard/events.json</location>
+  </localfile>
+  <localfile>
+    <log_format>audit</log_format>
+    <location>/var/log/audit/audit.log</location>
+  </localfile>
+</agent_config>
+
+<!-- Nhóm "ai-gateway": máy chạy CyberEye-aiguard Gateway -->
+<agent_config>
+  <localfile>
+    <location>/var/log/cybereye-aiguard-gateway/events.json</location>
+    <log_format>json</log_format>
+  </localfile>
+</agent_config>

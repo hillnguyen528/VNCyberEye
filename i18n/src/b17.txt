@@ -1,0 +1,68 @@
+1	comparison operator to use for comparison, valid operators are eq (equal), 
+2	The value the point will be set to if the comparison is true. If you pass a seriesList here the first series will be used
+3	Compares each point to a number, or the same point in another series using an operator, 
+4	Number to start at. Basically just adds this to the beginning of the series
+5	Plot the change in values over time.
+6	Number or series to divide by. SeriesList with multiple series will be applied label-wise.
+7	This is an internal function that simply returns the input seriesList. Don't use this
+8	The algorithm to use for fitting the series to the target. One of: {fitFunctions}
+9	Fills null values using a defined fit function
+10	Graphite metric to pull, e.g., {metricExample}
+11	[experimental] Pull data from graphite. Configure your graphite server in OpenSearch Dashboards's Advanced Settings
+12	Hide or unhide the series
+13	\n        Smoothing weight from 0 to 1.\n        Increasing alpha will make the new series more closely follow the original.\n        Lowering it will make the series smoother
+14	\n        Trending weight from 0 to 1.\n        Increasing beta will make rising/falling lines continue to rise/fall longer.\n        Lowering it will make the function learn the new trend faster
+15	\n        Seasonal weight from 0 to 1. Does your data look like a wave?\n        Increasing this will give recent seasons more importance, thus changing the wave form faster.\n        Lowering it will reduce the importance of new seasons, making history more important.\n        
+16	\n      The number of seasons to sample before starting to "predict" in a seasonal series.\n      (Only useful with gamma, Default: all)
+17	How long is the season, e.g., 1w if your pattern repeats weekly. (Only useful with gamma)
+18	\n    Sample the beginning of a series and use it to forecast what should happen\n    via several optional parameters. In general, this doesn't really predict the\n    future, but predicts what should be happening right now according to past data,\n    which can be useful for anomaly detection. Note that nulls will be filled with forecasted values.
+19	The Graphite URL provided by you is invalid. Please update your config from OpenSearch Dashboards' Advanced Settings.
+20	Legend value for series. You can use $1, $2, etc, in the string to match up with the regex capture groups
+21	A regex with capture group support
+22	Number of columns to divide the legend into
+23	disable legend
+24	place legend in south east corner
+25	place legend in north east corner
+26	place legend in south west corner
+27	Corner to place the legend in: nw, ne, se, or sw. You can also pass false to disable the legend
+28	moment.js format pattern. Default: {defaultTimeFormat}
+29	Set the position and style of the legend on the plot
+30	Stack lines, often misleading. At least use some fill if you use this.
+31	Show or hide lines
+32	Show the seriesList as lines
+33	Line thickness
+34	Set logarithmic base, 10 by default
+35	Sets the point to whichever is higher, the existing value, or the one passed. 
+36	Maximum values of one or more series in a seriesList to each position, in each series, of the input seriesList
+37	Sets the point to whichever is lower, the existing value, or the one passed. 
+38	Minimum values of one or more series in a seriesList to each position, in each series, of the input seriesList
+39	Please configure on the opensearch_dashboards.yml file. You can always enable the default allowlist configuration.
+40	Position of the averaged points relative to the result time. One of: {validPositions}
+41	Number of points, or a date math expression (eg 1d, 1M) to average over. If a date math expression 
+42	Calculate the moving average over a given window. Nice for smoothing noisy series
+43	Position of the window slice relative to the result time. Options are {positions}. Default: {defaultPosition}
+44	Number of points to compute the standard deviation over.
+45	Calculate the moving standard deviation over a given window. Uses naive two-pass algorithm. 
+46	Number or series by which to multiply. SeriesList with multiple series will be applied label-wise.
+47	Specify a data source to query from. This will only work if multiple data sources is enabled
+48	Index to query, wildcards accepted. Provide Index Pattern name for scripted fields and 
+49	**DO NOT USE THIS**. It's fun for debugging fit functions, but you really should use the interval picker
+50	An opensearch metric agg: avg, sum, min, max, percentiles or cardinality, followed by a field. 
+51	Respect filters on OpenSearch Dashboards dashboards. Only has an effect when using on OpenSearch Dashboards dashboards
+52	Query in lucene query string syntax
+53	An opensearch field to split the series on and a limit. E.g., "{hostnameSplitArg}" to get the top 10 hostnames
+54	Field of type "date" to use for x-axis
+55	Color with which to fill point
+56	Size of points
+57	Show points or not
+58	Number between 0 and 10 representing opacity of fill
+59	The number of digits to truncate each value to
+60	Set props on the seriesList vs on each series
+61	Use at your own risk, sets arbitrary properties on the series. For example {example}
+62	The quandl code to plot. You can find these on quandl.com.
+63	Some quandl sources return multiple series, which one should I use? 1 based index.
+64	Changes the max and min of a series while keeping the same shape
+65	New minimum value
+66	The new interval in date math notation, e.g., 1s for 1 second. 1m, 5m, 1M, 1w, 1y, etc.
+67	A quick way to set the label for the series. You could also use the .label() function
+68	The single value to to display, you can also pass several values and I will interpolate them evenly across your time range.

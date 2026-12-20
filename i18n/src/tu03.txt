@@ -1,0 +1,198 @@
+1	Hãy bỏ thay đổi trước khi hoàn tất
+2	Khám phá và truy vấn dữ liệu dễ dàng
+3	Tài liệu Discover
+4	Discover giúp truy vấn, lọc và trực quan hóa dữ liệu dễ dàng để phân tích trực quan và sâu.
+5	Ẩn mục bắt đầu trên trang tổng quan phân tích
+6	Ẩn mục bắt đầu trên trang tổng quan thiết yếu
+7	Ẩn mục bắt đầu trên trang tổng quan tìm kiếm
+8	Hiện trang khác khi đăng nhập
+9	Hiện lưới
+10	Hiện tooltip khi rê chuột
+11	Hiện cảnh báo
+12	Hàm khoảng cách: {operators}
+13	Đi sâu vào trace và span
+14	Làm được nhiều hơn với OpenSearch
+15	Đổi mức truy cập của {numCollaborators} cộng tác viên{pluralSuffix} thành "{accessLevel}"?
+16	Số tài liệu (mặc định)
+17	Không hiện
+18	Đừng dùng phương thức fit 'carry' để giảm mẫu, hãy dùng 'scale' hoặc 'average'
+19	Xong
+20	Bánh vòng
+21	Không hiện
+22	Kích thước điểm
+23	Tỉ lệ kích thước điểm
+24	Chấm-gạch
+25	Tải CSV
+26	Tải PDF
+27	Tải PNG
+28	Lỗi tải về
+29	Tải dữ liệu nguyên dạng, ví dụ ngày ở dạng timestamp
+30	Tải dữ liệu ở dạng bảng
+31	Kéo một trường vào panel cấu hình để tạo biểu đồ.
+32	Kéo để sắp xếp
+33	Vẽ đường xu hướng bằng thuật toán hồi quy chỉ định
+34	Bỏ nhóm cuối?
+35	Bỏ các nhóm chưa đầy đủ
+36	Nguồn dữ liệu trùng lặp
+37	Giá trị trùng lặp.
+38	Tùy chọn động
+39	Mỗi khoảng phải có ít nhất một ngày hợp lệ.
+40	Sửa định nghĩa báo cáo
+41	Sửa tiêu đề panel
+42	Sửa định nghĩa báo cáo
+43	Sửa workspace
+44	Sửa {fieldName}
+45	Sửa {savedObjectType}
+46	Sửa {title}
+47	Sửa {value}
+48	Elastic Cloud
+49	Mã nhúng
+50	Mã nhúng
+51	Nhấn mạnh đại lượng bên dưới đường biểu đồ
+52	Nhấn mạnh xu hướng
+53	Bật phép gộp nhóm
+54	Bật biểu đồ thử nghiệm
+55	Bật bổ sung từ plugin
+56	Bật tooltip
+57	Bật chuyển đổi vega trong visbuilder
+58	Bật dải màu.
+59	Cuối khoảng
+60	Endpoint
+61	URL endpoint
+62	Nâng cao tư thế bảo mật bằng phân tích nâng cao
+63	Kiểm tra tìm kiếm đã lưu được liên kết đúng…
+64	Hãy chắc chắn mỗi giá trị term khớp với một hình trên trường nối của hình đó: {mismatches}
+65	Nhập ID nhóm
+66	Nhập ID người dùng
+67	Nhập tiêu đề tùy chỉnh cho panel
+68	Nhập tên
+69	Nhập tên.
+70	Nhập câu hỏi bằng ngôn ngữ tự nhiên để tự sinh truy vấn và xem kết quả.
+71	Nhập khoảng
+72	Nhập chi tiết
+73	Nhập tên hoặc ID nhóm
+74	Nhập nhãn
+75	Nhập thông tin xác thực để truy cập endpoint.
+76	Nhập thông tin xác thực để truy cập endpoint. Nếu không cần xác thực, chọn {buttonLabel}.
+77	Nhập tên workspace
+78	Nhập tên hoặc ID người dùng
+79	Toàn bộ khoảng thời gian
+80	Lỗi khi tạo định nghĩa báo cáo.
+81	Lỗi khi xóa bản đồ
+82	Lỗi khi xóa định nghĩa báo cáo theo lịch cũ.
+83	Lỗi khi xóa định nghĩa báo cáo.
+84	Lỗi khi xóa biểu đồ
+85	Lỗi khi tắt lịch.
+86	Lỗi khi tải báo cáo.
+87	Lỗi khi tải dữ liệu vector
+88	Lỗi khi bật lịch.
+89	Lỗi khi phân tích {fieldName} của index pattern {indexName}: {errorMessage}
+90	Lỗi khi lấy index pattern: {error}
+91	Lỗi khi định dạng đặc tả
+92	Lỗi khi tạo bảng định nghĩa báo cáo.
+93	Lỗi khi tạo báo cáo.
+94	Lỗi khi tạo bảng báo cáo.
+95	Lỗi khi lấy danh sách ngôn ngữ script từ OpenSearch
+96	Lỗi trong biểu đồ
+97	Lỗi khi tải dữ liệu cho biểu đồ {visTitle}
+98	Lỗi khi tải chi tiết định nghĩa báo cáo.
+99	Lỗi khi tải giá trị định nghĩa báo cáo.
+100	Lỗi khi tải chi tiết báo cáo.
+101	Lỗi khi xóa các bản ghi nguồn dữ liệu đã chọn. Hãy thử lại
+102	Lỗi khi lấy bản ghi nguồn dữ liệu.
+103	Lỗi khi lưu '{visTitle}'
+104	Lỗi khi lưu {newTitle}
+105	Lỗi khi xử lý markdown
+106	Lỗi khi hiển thị nội dung portal
+107	Lỗi khi khôi phục trạng thái từ URL
+108	Lỗi khi lưu trạng thái vào URL
+109	Lỗi khi đặt bộ lọc thời gian: cả hai mốc phải cùng là ngày tương đối hoặc tuyệt đối. {start}, {end}
+110	Lỗi khi cập nhật định nghĩa báo cáo.
+111	Lỗi khi cập nhật kiểu quyền riêng tư của workspace
+112	Lỗi {errStatus} {errStatusText}: {errMessage}
+113	Lỗi: {errorMessage}\n      {errorStack}
+114	Cần sửa lỗi trong các trường được tô sáng.
+115	Mỗi
+116	Mọi thứ
+117	Ví dụ: 0 12 * * * (chạy lúc 12:00 trưa mỗi ngày)
+118	Ví dụ
+119	Ví dụ
+120	Ví dụ: auto, 1m, 1d, 7d, 1y, >=1m
+121	Chấm than trong hình tròn
+122	Chấm than trong tam giác
+123	Có workspace không hợp lệ
+124	Có trong {exists}
+125	Thoát toàn màn hình
+126	Thoát chế độ toàn màn hình
+127	Mở rộng {rowDescription}
+128	Cần: {expectedDescription} tại ký tự {column}
+129	Thử nghiệm
+130	Giải thích kích thước ô
+131	Khám phá dữ liệu
+132	Khám phá dữ liệu để tìm ra nhận định.
+133	Xem ảnh
+134	Trải nghiệm môi trường demo tại playground.opensearch.org
+135	Tự khám phá
+136	Khám phá số liệu prometheus
+137	Khám phá dữ liệu mẫu, biểu đồ và dashboard.
+138	Khám phá khả năng tìm kiếm của OpenSearch.
+139	Khám phá các ứng dụng này
+140	Trọng số mũ
+141	Xuất tất cả
+142	Xuất mọi tài nguyên
+143	Xuất mọi đối tượng
+144	Xuất {useUpdatedUX, select, true {{filteredItemCount, plural, one{# tài nguyên} other {# tài nguyên}}} other {{filteredItemCount, plural, one{# đối tượng} other {# đối tượng}}}}
+145	Biểu thức
+146	Mở rộng giới hạn
+147	Mở rộng khoảng tới giá trị lớn nhất trong dữ liệu.
+148	Chưa bật URL ngoài. Thêm   {enableExternalUrls}   vào {opensearchDashboardsConfigFileName}
+149	Không kết nối được tới endpoint bằng phương thức xác thực đã chọn.
+150	Không liên kết được {failedCount, plural, one {# nguồn dữ liệu} other {# nguồn dữ liệu}} với workspace
+151	Không tạo được workspace
+152	Không xóa được workspace
+153	Không lấy được nguồn dữ liệu
+154	Không lấy được tập dữ liệu:
+155	Nhập thất bại {failedImportCount} / {totalImportCount} {useUpdatedUX, select, true {tài nguyên} other {đối tượng}}. Nhập thất bại
+156	Không tải được danh sách index
+157	Không tải được danh sách cụm từ xa
+158	Không tải được biểu đồ
+159	Không đặt được workspace {name} làm workspace mặc định.
+160	Không cập nhật được workspace
+161	Không cập nhật được cộng tác viên của workspace
+162	Sai
+163	Tính năng gồm:
+164	Tháng 2
+165	Lấy danh sách thất bại
+166	Độ dài trường
+167	Trường kiểu "date" dùng cho trục x
+168	Xung đột kiểu trường
+169	Các trường (bắt buộc - đường dẫn phân tách bằng dấu phẩy)
+170	Các trường bị loại khỏi _source khi lấy dữ liệu
+171	Định dạng tệp
+172	Tạo tệp có thể mất một hai phút tùy dung lượng dữ liệu nguồn.
+173	Độ phủ (0 đến 1)
+174	Màu tô
+175	Tô tới:
+176	Điền giá trị null bằng hàm fit đã chọn
+177	Tỉ lệ lọc
+178	Lọc theo kiểu biểu đồ
+179	Lọc theo giá trị {legendDataLabel}
+180	Lọc theo giá trị: {filterContent}
+181	Lọc theo {fieldName}: "{value}"
+182	Nhãn bộ lọc
+183	Loại trừ giá trị {legendDataLabel}
+184	Loại trừ giá trị: {filterContent}
+185	Loại trừ {fieldName}: "{value}"
+186	Bộ lọc {index}
+187	Nhãn bộ lọc {index}
+188	Lọc, làm giàu, biến đổi, chuẩn hóa và gộp dữ liệu để phân tích và trực quan hóa.
+189	Bộ lọc: {valueLabel}. Chọn để xem thêm thao tác.
+190	Lọc trên trường "{fieldName}", trường này không có trong tài liệu nào thuộc index pattern "{indexPatternName}". Hãy chọn trường khác hoặc đánh chỉ mục tài liệu có giá trị cho trường này.
+191	Kết thúc sửa visBuilder và quay lại ứng dụng trước
+192	Kết thúc sửa biểu đồ và quay lại ứng dụng trước
+193	Lửa
+194	Đầu tiên
+195	10 kết quả đầu
+196	Vừa khung dữ liệu
+197	Cố định
+198	Cờ

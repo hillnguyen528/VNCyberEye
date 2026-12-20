@@ -1,0 +1,509 @@
+<!-- Việt hoá mô tả các rule có sẵn hay gặp của Wazuh (overwrite giữ nguyên điều kiện gốc). Sinh tự động từ ruleset 4.14.11. -->
+
+<group name="ossec,">
+  <rule id="501" overwrite="yes" level="3">
+    <if_sid>500</if_sid>
+    <if_fts />
+    <match>Agent started</match>
+    <description>Agent Wazuh mới kết nối.</description>
+    <group>pci_dss_10.6.1,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="502" overwrite="yes" level="3">
+    <if_sid>500</if_sid>
+    <match>Manager started</match>
+    <description>Máy chủ Wazuh đã khởi động.</description>
+    <group>pci_dss_10.6.1,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="503" overwrite="yes" level="3">
+    <if_sid>500</if_sid>
+    <match>Agent started</match>
+    <description>Agent Wazuh đã khởi động.</description>
+    <group>pci_dss_10.6.1,pci_dss_10.2.6,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,nist_800_53_AU.14,nist_800_53_AU.5,tsc_CC7.2,tsc_CC7.3,tsc_CC6.8,</group>
+  </rule>
+  <rule id="504" overwrite="yes" level="3">
+    <if_sid>500</if_sid>
+    <match>Agent disconnected</match>
+    <description>Agent Wazuh mất kết nối.</description>
+    <mitre>
+      <id>T1562.001</id>
+    </mitre>
+    <group>pci_dss_10.6.1,pci_dss_10.2.6,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,nist_800_53_AU.14,nist_800_53_AU.5,tsc_CC7.2,tsc_CC7.3,tsc_CC6.8,</group>
+  </rule>
+  <rule id="506" overwrite="yes" level="3">
+    <if_sid>500</if_sid>
+    <match>Agent stopped</match>
+    <description>Agent Wazuh đã dừng.</description>
+    <mitre>
+      <id>T1562.001</id>
+    </mitre>
+    <group>pci_dss_10.6.1,pci_dss_10.2.6,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,nist_800_53_AU.14,nist_800_53_AU.5,tsc_CC7.2,tsc_CC7.3,tsc_CC6.8,</group>
+  </rule>
+  <rule id="591" overwrite="yes" level="3">
+    <if_sid>500</if_sid>
+    <match>^ossec: File rotated </match>
+    <description>Tệp log đã được xoay vòng.</description>
+    <group>pci_dss_10.5.2,pci_dss_10.5.5,gpg13_10.1,gdpr_II_5.1.f,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.9,tsc_CC6.1,tsc_CC7.2,tsc_CC7.3,tsc_PI1.4,tsc_PI1.5,tsc_CC7.1,tsc_CC8.1,</group>
+  </rule>
+  <rule id="530" overwrite="yes" level="0">
+    <if_sid>500</if_sid>
+    <match>^ossec: output: </match>
+    <description>Giám sát tiến trình Wazuh.</description>
+    <group>process_monitor,</group>
+  </rule>
+  <rule id="531" overwrite="yes" level="7" ignore="7200">
+    <if_sid>530</if_sid>
+    <match>ossec: output: 'df -P': /dev/</match>
+    <regex>100%</regex>
+    <description>Phân vùng đĩa đầy 100% (giám sát dung lượng).</description>
+    <group>low_diskspace,pci_dss_10.6.1,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="533" overwrite="yes" level="7">
+    <if_sid>530</if_sid>
+    <match>ossec: output: 'netstat listening ports</match>
+    <check_diff />
+    <description>Trạng thái cổng đang lắng nghe thay đổi (mở hoặc đóng cổng mới).</description>
+    <group>pci_dss_10.2.7,pci_dss_10.6.1,gpg13_10.1,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AU.6,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="550" overwrite="yes" level="7">
+    <category>ossec</category>
+    <decoded_as>syscheck_integrity_changed</decoded_as>
+    <description>Tệp bị thay đổi (checksum toàn vẹn khác).</description>
+    <mitre>
+      <id>T1565.001</id>
+    </mitre>
+    <group>syscheck,syscheck_entry_modified,syscheck_file,pci_dss_11.5,gpg13_4.11,gdpr_II_5.1.f,hipaa_164.312.c.1,hipaa_164.312.c.2,nist_800_53_SI.7,tsc_PI1.4,tsc_PI1.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="553" overwrite="yes" level="7">
+    <category>ossec</category>
+    <decoded_as>syscheck_deleted</decoded_as>
+    <description>Tệp bị xóa.</description>
+    <mitre>
+      <id>T1070.004</id>
+      <id>T1485</id>
+    </mitre>
+    <group>syscheck,syscheck_entry_deleted,syscheck_file,pci_dss_11.5,gpg13_4.11,gdpr_II_5.1.f,hipaa_164.312.c.1,hipaa_164.312.c.2,nist_800_53_SI.7,tsc_PI1.4,tsc_PI1.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="554" overwrite="yes" level="5">
+    <category>ossec</category>
+    <decoded_as>syscheck_new_entry</decoded_as>
+    <description>Tệp mới được thêm vào hệ thống.</description>
+    <group>syscheck,syscheck_entry_added,syscheck_file,pci_dss_11.5,gpg13_4.11,gdpr_II_5.1.f,hipaa_164.312.c.1,hipaa_164.312.c.2,nist_800_53_SI.7,tsc_PI1.4,tsc_PI1.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="594" overwrite="yes" level="5">
+    <category>ossec</category>
+    <decoded_as>syscheck_registry_key_modified</decoded_as>
+    <group>syscheck,syscheck_entry_modified,syscheck_registry,pci_dss_11.5,gpg13_4.13,gdpr_II_5.1.f,hipaa_164.312.c.1,hipaa_164.312.c.2,nist_800_53_SI.7,tsc_PI1.4,tsc_PI1.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+    <description>Khóa registry bị thay đổi.</description>
+    <mitre>
+      <id>T1565.001</id>
+      <id>T1112</id>
+    </mitre>
+  </rule>
+  <rule id="597" overwrite="yes" level="5">
+    <category>ossec</category>
+    <decoded_as>syscheck_registry_key_deleted</decoded_as>
+    <group>syscheck,syscheck_entry_deleted,syscheck_registry,pci_dss_11.5,gpg13_4.13,gdpr_II_5.1.f,hipaa_164.312.c.1,hipaa_164.312.c.2,nist_800_53_SI.7,tsc_PI1.4,tsc_PI1.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+    <description>Mục registry bị xóa.</description>
+    <mitre>
+      <id>T1070.004</id>
+      <id>T1485</id>
+      <id>T1112</id>
+    </mitre>
+  </rule>
+  <rule id="598" overwrite="yes" level="5">
+    <category>ossec</category>
+    <decoded_as>syscheck_registry_key_added</decoded_as>
+    <group>syscheck,syscheck_entry_added,syscheck_registry,pci_dss_11.5,gpg13_4.13,gdpr_II_5.1.f,hipaa_164.312.c.1,hipaa_164.312.c.2,nist_800_53_SI.7,tsc_PI1.4,tsc_PI1.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+    <description>Mục registry mới được thêm.</description>
+    <mitre>
+      <id>T1112</id>
+    </mitre>
+  </rule>
+</group>
+
+<group name="syslog,access_control,">
+  <rule id="2501" overwrite="yes" level="5">
+    <match>FAILED LOGIN |authentication failure|</match>
+    <match>Authentication failed for|invalid password for|</match>
+    <match>LOGIN FAILURE|auth failure: |authentication error|</match>
+    <match>authinternal failed|Failed to authorize|</match>
+    <match>Wrong password given for|login failed|Auth: Login incorrect|</match>
+    <match>Failed to authenticate user</match>
+    <group>authentication_failed,pci_dss_10.2.4,pci_dss_10.2.5,gpg13_7.8,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+    <description>syslog: Xác thực người dùng thất bại.</description>
+  </rule>
+  <rule id="2502" overwrite="yes" level="10">
+    <match>more authentication failures;|REPEATED login failures</match>
+    <description>syslog: Người dùng nhập sai mật khẩu nhiều lần.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failed,pci_dss_10.2.4,pci_dss_10.2.5,gpg13_7.8,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+</group>
+
+<group name="syslog,sudo,">
+  <rule id="5402" overwrite="yes" level="3">
+    <if_sid>5400</if_sid>
+    <regex> ; USER=root ; COMMAND=| ; USER=root ; TSID=\S+ ; COMMAND=</regex>
+    <description>Thực thi sudo lên ROOT thành công.</description>
+    <mitre>
+      <id>T1548.003</id>
+    </mitre>
+    <group>pci_dss_10.2.5,pci_dss_10.2.2,gpg13_7.6,gpg13_7.8,gpg13_7.13,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,nist_800_53_AC.6,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5403" overwrite="yes" level="4">
+    <if_sid>5400</if_sid>
+    <if_fts />
+    <description>Người dùng dùng sudo lần đầu.</description>
+    <mitre>
+      <id>T1548.003</id>
+    </mitre>
+  </rule>
+</group>
+
+<group name="pam,syslog,">
+  <rule id="5501" overwrite="yes" level="3">
+    <if_sid>5500</if_sid>
+    <match>session opened for user </match>
+    <description>PAM: Mở phiên đăng nhập.</description>
+    <mitre>
+      <id>T1078</id>
+    </mitre>
+    <group>authentication_success,pci_dss_10.2.5,gpg13_7.8,gpg13_7.9,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5502" overwrite="yes" level="3">
+    <if_sid>5500</if_sid>
+    <match>session closed for user </match>
+    <description>PAM: Đóng phiên đăng nhập.</description>
+    <group>pci_dss_10.2.5,gpg13_7.8,gpg13_7.9,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5503" overwrite="yes" level="5">
+    <if_sid>5500</if_sid>
+    <match>authentication failure; logname=</match>
+    <description>PAM: Đăng nhập thất bại.</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+    <group>authentication_failed,pci_dss_10.2.4,pci_dss_10.2.5,gpg13_7.8,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5551" overwrite="yes" level="10" frequency="8" timeframe="180">
+    <if_matched_sid>5503</if_matched_sid>
+    <same_source_ip />
+    <description>PAM: Nhiều lần đăng nhập thất bại trong thời gian ngắn.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,pci_dss_10.2.4,pci_dss_10.2.5,pci_dss_11.4,gpg13_7.8,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,nist_800_53_SI.4,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+</group>
+
+<group name="syslog,sshd,">
+  <rule id="5710" overwrite="yes" level="5">
+    <if_sid>5700</if_sid>
+    <match>illegal user|invalid user</match>
+    <description>sshd: Đăng nhập bằng tài khoản không tồn tại.</description>
+    <mitre>
+      <id>T1110.001</id>
+      <id>T1021.004</id>
+    </mitre>
+    <group>authentication_failed,gdpr_IV_35.7.d,gdpr_IV_32.2,gpg13_7.1,hipaa_164.312.b,invalid_login,nist_800_53_AU.14,nist_800_53_AC.7,nist_800_53_AU.6,pci_dss_10.2.4,pci_dss_10.2.5,pci_dss_10.6.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5711" overwrite="yes" level="0">
+    <if_sid>5700</if_sid>
+    <match>authentication failure; logname= uid=0 euid=0 tty=ssh|</match>
+    <match>input_userauth_request: invalid user|</match>
+    <match>PAM: User not known to the underlying authentication module for illegal user|</match>
+    <match>error retrieving information about user</match>
+    <description>sshd: Thông điệp SSHD trùng lặp/không có user, IP.</description>
+  </rule>
+  <rule id="5712" overwrite="yes" level="10" frequency="8" timeframe="120" ignore="60">
+    <if_matched_sid>5710</if_matched_sid>
+    <same_source_ip />
+    <description>sshd: Dò mật khẩu (brute force) - tài khoản không tồn tại.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_SI.4,nist_800_53_AU.14,nist_800_53_AC.7,pci_dss_11.4,pci_dss_10.2.4,pci_dss_10.2.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5715" overwrite="yes" level="3">
+    <if_sid>5700</if_sid>
+    <match>^Accepted|authenticated.$</match>
+    <description>sshd: Đăng nhập thành công.</description>
+    <mitre>
+      <id>T1078</id>
+      <id>T1021</id>
+    </mitre>
+    <group>authentication_success,gdpr_IV_32.2,gpg13_7.1,gpg13_7.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,pci_dss_10.2.5,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5716" overwrite="yes" level="5">
+    <if_sid>5700</if_sid>
+    <match>^Failed|^error: PAM: Authentication</match>
+    <description>sshd: Xác thực thất bại.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failed,gdpr_IV_35.7.d,gdpr_IV_32.2,gpg13_7.1,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,pci_dss_10.2.4,pci_dss_10.2.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5718" overwrite="yes" level="5">
+    <if_sid>5700</if_sid>
+    <match>not allowed because</match>
+    <description>sshd: Đăng nhập bằng tài khoản bị cấm.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>gdpr_IV_35.7.d,gdpr_IV_32.2,gpg13_7.1,hipaa_164.312.b,invalid_login,nist_800_53_AU.14,nist_800_53_AC.7,pci_dss_10.2.4,pci_dss_10.2.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5720" overwrite="yes" level="10" frequency="8">
+    <if_matched_sid>5716</if_matched_sid>
+    <same_source_ip />
+    <description>sshd: Nhiều lần xác thực thất bại.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,gdpr_IV_35.7.d,gdpr_IV_32.2,gpg13_7.1,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,nist_800_53_SI.4,pci_dss_10.2.4,pci_dss_10.2.5,pci_dss_11.4,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5758" overwrite="yes" level="8">
+    <if_sid>5700,5710</if_sid>
+    <match>^error: maximum authentication attempts exceeded </match>
+    <description>sshd: Vượt quá số lần thử xác thực tối đa.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failed,gpg13_7.1,</group>
+  </rule>
+  <rule id="5760" overwrite="yes" level="5">
+    <if_sid>5700,5716</if_sid>
+    <match>Failed password|Failed keyboard|authentication error</match>
+    <description>sshd: Xác thực thất bại.</description>
+    <mitre>
+      <id>T1110.001</id>
+      <id>T1021.004</id>
+    </mitre>
+    <group>authentication_failed,gdpr_IV_35.7.d,gdpr_IV_32.2,gpg13_7.1,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,pci_dss_10.2.4,pci_dss_10.2.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="5762" overwrite="yes" level="4">
+    <if_sid>5700</if_sid>
+    <match>Connection reset</match>
+    <description>sshd: kết nối bị đặt lại (ngắt đột ngột).</description>
+  </rule>
+  <rule id="5763" overwrite="yes" level="10" frequency="8" timeframe="120" ignore="60">
+    <if_matched_sid>5760</if_matched_sid>
+    <same_source_ip/>
+    <description>sshd: Dò mật khẩu (brute force) - xác thực thất bại.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_SI.4,nist_800_53_AU.14,nist_800_53_AC.7,pci_dss_11.4,pci_dss_10.2.4,pci_dss_10.2.5,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+</group>
+
+<group name="syslog,attacks,">
+  <rule id="40111" overwrite="yes" level="10" frequency="12" timeframe="160">
+    <if_matched_group>authentication_failed</if_matched_group>
+    <same_source_ip />
+    <description>Nhiều lần xác thực thất bại.</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,pci_dss_10.2.4,pci_dss_10.2.5,gpg13_7.1,gpg13_7.8,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="40112" overwrite="yes" level="12" timeframe="240">
+    <if_group>authentication_success</if_group>
+    <if_matched_group>authentication_failures</if_matched_group>
+    <same_source_ip />
+    <!-- bản gốc có 2 thẻ <description> (Wazuh ghép nối): dịch thì phải gộp làm một, nếu không đuôi tiếng Anh vẫn còn -->
+    <description>Nhiều lần xác thực thất bại rồi THÀNH CÔNG - nghi bị dò trúng mật khẩu.</description>
+    <mitre>
+      <id>T1078</id>
+      <id>T1110</id>
+    </mitre>
+    <group>pci_dss_10.2.4,pci_dss_10.2.5,pci_dss_11.4,gpg13_7.1,gpg13_7.8,gdpr_IV_35.7.d,gdpr_IV_32.2,hipaa_164.312.b,nist_800_53_AU.14,nist_800_53_AC.7,nist_800_53_SI.4,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+</group>
+
+<group name="web,accesslog,">
+  <rule id="31100" overwrite="yes" level="0">
+    <category>web-log</category>
+    <description>Nhóm thông điệp access log.</description>
+  </rule>
+  <rule id="31101" overwrite="yes" level="5">
+    <if_sid>31100</if_sid>
+    <id>^4</id>
+    <description>Web server trả mã lỗi 400.</description>
+    <group>attack,pci_dss_6.5,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31103" overwrite="yes" level="7">
+    <if_sid>31100,31108</if_sid>
+    <url>=select%20|select+|insert%20|%20from%20|%20where%20|union%20|</url>
+    <url>union+|where+|null,null|xp_cmdshell</url>
+    <description>Thử tấn công SQL Injection.</description>
+    <mitre>
+      <id>T1190</id>
+    </mitre>
+    <group>attack,sql_injection,pci_dss_6.5,pci_dss_11.4,pci_dss_6.5.1,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31104" overwrite="yes" level="6">
+    <if_sid>31100</if_sid>
+
+    
+    <url>%027|%00|%01|%7f|%2E%2E|%0A|%0D|../..|..\..|echo;|</url>
+    <url>cmd.exe|root.exe|_mem_bin|msadc|/winnt/|/boot.ini|</url>
+    <url>/x90/|default.ida|/sumthin|nsiislog.dll|chmod%|wget%|cd%20|</url>
+    <url>exec%20|../..//|%5C../%5C|././././|2e%2e%5c%2e|\x5C\x5C</url>
+    <description>Tấn công web phổ biến.</description>
+    <mitre>
+      <id>T1055</id>
+      <id>T1083</id>
+      <id>T1190</id>
+    </mitre>
+    <group>attack,pci_dss_6.5,pci_dss_11.4,pci_dss_6.5.1,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31106" overwrite="yes" level="6">
+    <if_sid>31103, 31104, 31105</if_sid>
+    <id>^200</id>
+    <description>Tấn công web được trả mã 200 (thành công).</description>
+    <mitre>
+      <id>T1190</id>
+    </mitre>
+    <group>attack,pci_dss_6.5,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31108" overwrite="yes" level="0">
+    <if_sid>31100</if_sid>
+    <id>^2|^3</id>
+    <compiled_rule>is_simple_http_request</compiled_rule>
+    <description>URL bỏ qua (truy vấn đơn giản).</description>
+  </rule>
+  <rule id="31151" overwrite="yes" level="10" frequency="14" timeframe="90">
+    <if_matched_sid>31101</if_matched_sid>
+    <same_source_ip />
+    <description>Nhiều mã lỗi 400 từ web server, cùng một IP nguồn.</description>
+    <mitre>
+      <id>T1595.002</id>
+    </mitre>
+    <group>web_scan,recon,pci_dss_6.5,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31152" overwrite="yes" level="10" frequency="8" timeframe="120">
+    <if_matched_sid>31103</if_matched_sid>
+    <same_source_ip />
+    <description>Nhiều lần thử SQL Injection từ cùng một IP.</description>
+    <mitre>
+      <id>T1055</id>
+    </mitre>
+    <group>attack,sql_injection,pci_dss_6.5,pci_dss_11.4,pci_dss_6.5.1,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31153" overwrite="yes" level="10" frequency="10" timeframe="120">
+    <if_matched_sid>31104</if_matched_sid>
+    <same_source_ip />
+    <description>Nhiều tấn công web phổ biến từ cùng một IP.</description>
+    <mitre>
+      <id>T1055</id>
+      <id>T1083</id>
+    </mitre>
+    <group>attack,pci_dss_6.5,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31164" overwrite="yes" level="6">
+    <if_sid>31100</if_sid>
+    <url>=%27|select%2B|insert%2B|%2Bfrom%2B|%2Bwhere%2B|%2Bunion%2B</url>
+    <description>Thử tấn công SQL Injection.</description>
+    <mitre>
+      <id>T1055</id>
+      <id>T1190</id>
+    </mitre>
+    <group>attack,sqlinjection,attack,pci_dss_6.5,pci_dss_11.4,pci_dss_6.5.1,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+  <rule id="31166" overwrite="yes" level="6">
+    <if_sid>31101, 31120</if_sid>
+    <regex>"\(\)\s*{\s*\w*:;\s*}\s*;|"\(\)\s*{\s*\w*;\s*}\s*;</regex>
+    <description>Thử tấn công Shellshock.</description>
+    <mitre>
+      <id>T1068</id>
+      <id>T1190</id>
+    </mitre>
+    <info type="cve">CVE-2014-6271</info>
+    <info type="link">https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6271</info>
+    <group>attack,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SI.4,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+  </rule>
+</group>
+
+<group name="web,appsec,attack,">
+  <rule id="31516" overwrite="yes" level="6">
+    <if_sid>31100</if_sid>
+    <url>.swp$|.bak$|/.htaccess|/server-status|/.ssh|/.history|/wallet.dat</url>
+    <description>Truy cập URL đáng ngờ.</description>
+    <mitre>
+      <id>T1055</id>
+    </mitre>
+   <group>pci_dss_6.5,pci_dss_11.4,gdpr_IV_35.7.d,nist_800_53_SA.11,nist_800_53_SI.4,tsc_CC6.6,tsc_CC7.1,tsc_CC8.1,tsc_CC6.1,tsc_CC6.8,tsc_CC7.2,tsc_CC7.3,</group>
+   </rule>
+</group>
+
+<group name="sca,gdpr_IV_35.7.d,pci_dss_2.2,nist_800_53_CM.1,tsc_CC7.1,tsc_CC7.2,">
+  <rule id="19003" overwrite="yes" level="5">
+    <if_sid>19001</if_sid>
+    <field name="sca.score">^7\d|^6\d|^5\d</field>
+    <options>no_full_log</options>
+    <description>Đánh giá cấu hình: $(sca.policy) đạt dưới 80% ($(sca.score))</description>
+  </rule>
+  <rule id="19004" overwrite="yes" level="7">
+    <if_sid>19001</if_sid>
+    <field name="sca.score">^4\d|^3\d</field>
+    <options>no_full_log</options>
+    <description>Đánh giá cấu hình: $(sca.policy) đạt dưới 50% ($(sca.score))</description>
+  </rule>
+  <rule id="19005" overwrite="yes" level="9">
+    <if_sid>19001</if_sid>
+    <field name="sca.score">^2\d|^1\d$|^\d$</field>
+    <options>no_full_log</options>
+    <description>Đánh giá cấu hình: $(sca.policy) đạt dưới 30% ($(sca.score))</description>
+  </rule>
+  <rule id="19007" overwrite="yes" level="7">
+    <if_sid>19006</if_sid>
+    <field name="sca.check.result">^failed</field>
+    <options>no_full_log</options>
+    <description>Cấu hình KHÔNG ĐẠT: $(sca.check.title)</description>
+  </rule>
+  <rule id="19008" overwrite="yes" level="3">
+    <if_sid>19006</if_sid>
+    <field name="sca.check.result">^passed</field>
+    <options>no_full_log</options>
+    <description>Cấu hình đạt: $(sca.check.title)</description>
+  </rule>
+  <rule id="19009" overwrite="yes" level="3">
+    <if_sid>19006</if_sid>
+    <field name="sca.check.result">^not applicable</field>
+    <options>no_full_log</options>
+    <description>Không áp dụng: $(sca.check.title)</description>
+  </rule>
+</group>
+
+<group name="vulnerability-detector,gdpr_IV_35.7.d,pci_dss_11.2.1,pci_dss_11.2.3,tsc_CC7.1,tsc_CC7.2,">
+  <rule id="23503" overwrite="yes" level="5">
+      <if_sid>23501</if_sid>
+      <options>no_full_log</options>
+      <field name="vulnerability.status">Active</field>
+      <field name="vulnerability.severity">Low</field>
+      <description>Lỗ hổng $(vulnerability.cve) ảnh hưởng gói $(vulnerability.package.name)</description>
+  </rule>
+  <rule id="23504" overwrite="yes" level="7">
+      <if_sid>23501</if_sid>
+      <options>no_full_log</options>
+      <field name="vulnerability.status">Active</field>
+      <field name="vulnerability.severity">Medium|Untriaged</field>
+      <description>Lỗ hổng $(vulnerability.cve) ảnh hưởng gói $(vulnerability.package.name)</description>
+  </rule>
+  <rule id="23505" overwrite="yes" level="10">
+      <if_sid>23501</if_sid>
+      <options>no_full_log</options>
+      <field name="vulnerability.status">Active</field>
+      <field name="vulnerability.severity">High</field>
+      <description>Lỗ hổng $(vulnerability.cve) ảnh hưởng gói $(vulnerability.package.name)</description>
+  </rule>
+  <rule id="23506" overwrite="yes" level="13">
+      <if_sid>23501</if_sid>
+      <options>no_full_log</options>
+      <field name="vulnerability.status">Active</field>
+      <field name="vulnerability.severity">Critical</field>
+      <description>Lỗ hổng $(vulnerability.cve) ảnh hưởng gói $(vulnerability.package.name)</description>
+  </rule>
+</group>

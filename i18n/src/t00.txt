@@ -1,0 +1,113 @@
+1	Thiết lập nâng cao
+2	Chỉ đọc
+3	Không lưu được thiết lập nâng cao
+4	Hãy cẩn thận: các thiết lập này chỉ dành cho người dùng rất am hiểu. Thay đổi ở đây có thể làm hỏng phần lớn Wazuh dashboard. Một số thiết lập có thể chưa có tài liệu, không được hỗ trợ hoặc đang thử nghiệm. Nếu trường có giá trị mặc định, xóa trống trường sẽ đưa về mặc định, điều này có thể không phù hợp với các cấu hình khác. Xóa thiết lập tùy chỉnh sẽ gỡ nó vĩnh viễn khỏi cấu hình Wazuh Dashboard.
+5	Cảnh báo: thay đổi ở đây có thể gây hỏng hệ thống
+6	Timeline
+7	Báo cáo
+8	Dashboard
+9	Chung
+10	Trực quan hóa
+11	Tìm kiếm
+12	Giải pháp bảo mật
+13	Giải pháp bảo mật
+14	Thông báo
+15	Discover
+16	VisBuilder
+17	Tùy chỉnh giao diện và cách hoạt động của OpenSearch Dashboards.
+18	Tùy chỉnh trải nghiệm OpenSearch Dashboards — đổi định dạng ngày, bật giao diện tối và hơn thế.
+19	Đổi {ariaName}
+20	Đổi ảnh
+21	Cú pháp JSON không hợp lệ
+22	Thiết lập tùy chỉnh
+23	Thiết lập tùy chỉnh
+24	Mặc định: {value}
+25	Mặc định: {value}
+26	Bấm để xem tài liệu ngừng hỗ trợ của {settingName}.
+27	Thiết lập này bị máy chủ OpenSearch Dashboards ghi đè nên không thể thay đổi.
+28	Không lưu được ảnh
+29	Ảnh quá lớn, kích thước tối đa là {maxSizeDescription}
+30	Không hợp lệ
+31	Tắt
+32	Bật
+33	Đặt lại {ariaName} về mặc định
+34	Đặt lại mặc định
+35	Thiết lập chưa được lưu.
+36	Chưa lưu
+37	Hủy thay đổi
+38	(xóa tìm kiếm)
+39	(xóa tìm kiếm)
+40	{unsavedCount} {unsavedCount, plural, one {thiết lập} other {thiết lập} } chưa lưu{hiddenCount, plural, =0 {} other {, # đang ẩn} }
+41	Không tìm thấy thiết lập nào {clearSearch}
+42	Tải lại trang
+43	Một hoặc nhiều thiết lập cần tải lại trang để có hiệu lực.
+44	Lưu thay đổi
+45	Hãy sửa các thiết lập không hợp lệ trước khi lưu.
+46	Không lưu được
+47	Từ khóa tìm kiếm đang ẩn {settingsCount} thiết lập {clearSearch}
+48	Thiết lập ứng dụng
+49	Cài đặt
+50	Không phân tích được truy vấn
+51	Tìm trong thiết lập nâng cao
+52	Cấu hình tùy chọn cá nhân của bạn.
+53	Thiết lập người dùng
+54	Thông tin kết quả thiết lập nâng cao
+55	Có {optionLenght, plural, one {# tùy chọn} other {# tùy chọn}} trong {sectionLenght, plural, one {# mục} other {# mục}}
+56	Bạn đã tìm {query}. Có {optionLenght, plural, one {# tùy chọn} other {# tùy chọn}} trong {sectionLenght, plural, one {# mục} other {# mục}}
+57	Đã nhận dữ liệu từ một hoặc nhiều agent
+58	Chưa nhận được dữ liệu nào từ agent
+59	Kiểm tra trạng thái agent
+60	Trạng thái agent
+61	Agent APM
+62	Hãy chắc chắn APM Server đã được nâng cấp lên 7.0 trở lên. \n            Bạn cũng có thể chuyển dữ liệu 6.x bằng trợ lý chuyển đổi trong mục quản lý của OpenSearch Dashboards.
+63	Bạn đã cài đặt APM Server đúng
+64	Không phát hiện APM Server. Hãy chắc chắn nó đang chạy và đã nâng cấp lên 7.0 trở lên.
+65	Kiểm tra trạng thái APM Server
+66	Trạng thái APM Server
+67	APM Server
+68	Thêm agent vào danh sách ứng dụng đã cài
+69	Để gửi số liệu hiệu năng, hãy thêm middleware tracing:
+70	Dùng khi APM Server yêu cầu token
+71	Đặt URL APM Server tùy chỉnh (mặc định: {defaultApmServerUrl})
+72	Đặt tên dịch vụ (bắt buộc). Ký tự cho phép:
+73	Xem [tài liệu]({documentationLink}) để dùng nâng cao.
+74	Agent là thư viện chạy bên trong tiến trình ứng dụng. \nDịch vụ APM được tạo tự động dựa trên `SERVICE_NAME`.
+75	Cấu hình agent
+76	Cài đặt agent APM
+77	Nếu không truyền một instance `IConfiguration` cho agent (ví dụ với ứng dụng không phải ASP.NET Core) \n      bạn cũng có thể cấu hình agent qua biến môi trường. \n \n      Xem [tài liệu]({documentationLink}) để dùng nâng cao.
+78	Tệp appsettings.json mẫu:
+79	Truyền một instance `IConfiguration` là tùy chọn; khi đó agent sẽ đọc cấu hình qua \n      instance `IConfiguration` này (ví dụ từ tệp `appsettings.json`).
+80	Thêm agent vào ứng dụng
+81	Tải agent APM
+82	Tải và giải nén APM Server
+83	Cần gói 32-bit? Xem [trang tải về]({downloadPageLink}).
+84	Cần gói 32-bit? Xem [trang tải về]({downloadPageLink}).
+85	Sửa cấu hình
+86	Dùng khi APM Server yêu cầu token
+87	hoặc cấu hình dùng ELASTIC_APM trong thiết lập của ứng dụng
+88	khởi tạo bằng biến môi trường
+89	Đặt URL APM Server tùy chỉnh (mặc định: {defaultApmServerUrl})
+90	Đặt tên dịch vụ (bắt buộc). Ký tự cho phép:
+91	Xem [tài liệu]({documentationLink}) để dùng nâng cao.
+92	Agent là thư viện chạy bên trong tiến trình ứng dụng. \nDịch vụ APM được tạo tự động dựa trên `SERVICE_NAME`.
+93	Cấu hình agent
+94	Cài đặt agent APM
+95	Khởi tạo bằng biến môi trường:
+96	Đặt URL APM Server tùy chỉnh (mặc định: {defaultApmServerUrl})
+97	Nếu không đặt ELASTIC_APM_SERVICE_NAME, tên tệp thực thi sẽ được dùng.
+98	Dùng khi APM Server yêu cầu token
+99	Agent là thư viện chạy bên trong tiến trình ứng dụng. \nDịch vụ APM được tạo tự động dựa trên tên tệp \nthực thi, hoặc biến môi trường `ELASTIC_APM_SERVICE_NAME`.
+100	Cấu hình agent
+101	Cài đặt agent APM
+102	Xem [tài liệu]({documentationLink}) để có hướng dẫn \nchi tiết cách đo đạc mã nguồn Go.
+103	Đo đạc ứng dụng
+104	Thu thập chi tiết số liệu hiệu năng và lỗi từ bên trong ứng dụng.
+105	Tải agent APM
+106	Xem [tài liệu]({documentationLink}) để biết tùy chọn cấu hình và cách dùng \nnâng cao.
+107	Khởi động ứng dụng với cờ javaagent
+108	Bật hỗ trợ Real User Monitoring trong APM Server
+109	Đặt URL APM Server tùy chỉnh (mặc định: {defaultApmServerUrl})
+110	Đặt tên dịch vụ (bắt buộc; ký tự cho phép: a-z, A-Z, 0-9, -, _ và khoảng trắng)
+111	Đặt phiên bản dịch vụ (bắt buộc cho tính năng source map)
+112	Các tích hợp framework như React hay Angular có phụ thuộc riêng. \nXem [tài liệu tích hợp]({docLink}) để biết thêm.
+113	Cài agent như một phụ thuộc
